@@ -2,7 +2,7 @@
 <!--
   SKINTENSE — ROUTINESAMENSTELLER
   URL: /routine-samensteller/
-  Doel: bezoeker matchen met bestaande Skintense routine via 7-stappen quiz
+  Doel: bezoeker matchen met bestaande Skintense routine via max-5-vraag quiz (conditioneel)
   Paste in Elementor HTML-widget
 -->
 <html lang="nl">
@@ -10,7 +10,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Routinesamensteller | Vind jouw Skintense routine | Skintense België</title>
-  <meta name="description" content="Ontdek welke Korean skincare routine bij jou past. Beantwoord 7 korte vragen en krijg een persoonlijk advies van Skintense — Belgische expertise vanuit Belleline Beautysalon.">
+  <meta name="description" content="Ontdek welke Korean skincare routine bij jou past. Beantwoord max 5 vragen — leeftijd, huidtype en doel — en krijg een persoonlijk routineadvies van Skintense België.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -88,15 +88,17 @@
   text-decoration: none; transition: all 0.3s ease;
   border: 1.5px solid transparent; white-space: nowrap; line-height: 1;
 }
-.sk-btn { background: var(--sk-green); color: #fff; border-color: var(--sk-green); }
-.sk-btn:hover { background: var(--sk-green-hover); border-color: var(--sk-green-hover); color: #fff; }
+.sk-btn { background: var(--sk-green); color: #fff !important; border-color: var(--sk-green); }
+.sk-btn:hover { background: var(--sk-green-hover); border-color: var(--sk-green-hover); color: #fff !important; }
 .sk-btn:disabled { background: #c9d8d0; border-color: #c9d8d0; cursor: not-allowed; }
-.sk-btn-outline { background: transparent; color: var(--sk-green); border-color: var(--sk-green); }
-.sk-btn-outline:hover { background: var(--sk-green); color: #fff; }
-.sk-btn-white { background: #fff; color: var(--sk-green); border-color: #fff; }
-.sk-btn-white:hover { box-shadow: var(--sk-shadow-hover); }
-.sk-btn-ghost { background: transparent; color: var(--sk-muted); border-color: var(--sk-border); }
-.sk-btn-ghost:hover { color: var(--sk-black); border-color: var(--sk-muted); }
+.sk-btn-outline { background: transparent; color: var(--sk-green) !important; border-color: var(--sk-green); }
+.sk-btn-outline:hover { background: var(--sk-green); border-color: var(--sk-green); color: #fff !important; }
+.sk-btn-white { background: #fff; color: var(--sk-green) !important; border-color: #fff; }
+.sk-btn-white:hover { box-shadow: var(--sk-shadow-hover); color: var(--sk-green) !important; }
+.sk-btn-ghost { background: transparent; color: var(--sk-muted) !important; border-color: var(--sk-border); }
+.sk-btn-ghost:hover { color: var(--sk-black) !important; border-color: var(--sk-muted); }
+.sk-btn-outline-white { background: transparent; color: #fff !important; border-color: rgba(255,255,255,0.7); }
+.sk-btn-outline-white:hover { background: #fff; color: var(--sk-green) !important; }
 .sk-btn-group { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
 
 /* HERO */
@@ -311,8 +313,8 @@
 <div class="sk-hero">
   <div class="sk-container">
     <span class="sk-eyebrow">Routinesamensteller</span>
-    <h1>Vind in 7 stappen<br>jouw Skintense routine.</h1>
-    <p>Beantwoord een paar korte vragen en we matchen je met een routine die past bij jouw huid, doel en ervaring — samengesteld vanuit Belgische salon-expertise.</p>
+    <h1>Vind in 5 vragen<br>jouw Skintense routine.</h1>
+    <p>Jouw leeftijd, huidtype en doel bepalen welke vragen je krijgt. Tieners zien andere opties dan vrouwen van 40+ — want goede huidzorg is persoonlijk.</p>
     <div class="sk-hero-meta">
       <span>Circa 1 minuut</span>
       <span>Belgisch advies vanuit Belleline Beautysalon</span>
@@ -330,7 +332,7 @@
         <div class="sk-quiz-progress-bar">
           <div class="sk-quiz-progress-fill" id="sk-progress-fill"></div>
         </div>
-        <div class="sk-quiz-progress-label" id="sk-progress-label">Vraag 1 van 7</div>
+        <div class="sk-quiz-progress-label" id="sk-progress-label">Vraag 1 van 5</div>
       </div>
       <form id="sk-quiz-form" novalidate></form>
       <div class="sk-info-box" id="sk-tip">
@@ -356,6 +358,10 @@
           <ol class="sk-steps-list" id="sk-routine-steps"></ol>
         </div>
         <div class="sk-result-side">
+          <div id="sk-routine-img-wrap" style="margin-bottom:18px; display:none;">
+            <img id="sk-routine-img" src="" alt="" style="width:100%; max-width:220px; border-radius:5px; border:1px solid var(--sk-border); display:block; margin:0 auto;">
+            <p id="sk-routine-price" style="text-align:center; font-size:15px; font-weight:700; color:var(--sk-green); margin:8px 0 0;"></p>
+          </div>
           <h4>Productcategorieën</h4>
           <ul class="sk-cat-links" id="sk-routine-cats"></ul>
           <div class="sk-result-actions">
@@ -409,391 +415,568 @@
   var root = document.querySelector('.sk');
   if (!root) return;
 
-  var questions = [
-    {
-      key: 'huidtype',
-      title: 'Wat is je huidtype?',
-      sub: 'Kies wat het meest herkenbaar voelt op een gewone dag.',
+  /* ── QUESTION BANK ── */
+  var QUESTIONS = {
+    leeftijd: {
+      key: 'leeftijd',
+      title: 'Hoe oud ben je?',
+      sub: 'Je leeftijdsgroep bepaalt welke vragen je hierna krijgt.',
+      tip: 'Tieners krijgen andere vragen dan vrouwen van 40+ — want goede huidzorg is leeftijdsspecifiek.',
       options: [
-        { v: 'droog',    label: 'Droog' },
-        { v: 'vet',      label: 'Vet' },
-        { v: 'gemengd',  label: 'Gemengd' },
-        { v: 'gevoelig', label: 'Gevoelig' },
-        { v: 'normaal',  label: 'Normaal' },
-        { v: 'onbekend', label: 'Ik weet het niet' }
+        { v: 'tiener',     label: '13 – 19 jaar' },
+        { v: 'jong',       label: '20 – 30 jaar' },
+        { v: 'volwassene', label: '30 – 50 jaar' },
+        { v: 'rijpe',      label: '50+' }
       ]
     },
-    {
+    huidtype: {
+      key: 'huidtype',
+      title: 'Hoe voelt jouw huid op een gewone dag?',
+      sub: 'Kies wat het meest herkenbaar is.',
+      tip: 'Je huid kan veranderen door seizoen of stress — kies wat je het vaakst herkent.',
+      options: [
+        { v: 'droog',    label: 'Droog of trekkerig' },
+        { v: 'vet',      label: 'Vet of acne-gevoelig' },
+        { v: 'gemengd',  label: 'Gemengd (T-zone vettig)' },
+        { v: 'gevoelig', label: 'Gevoelig of snel rood' },
+        { v: 'normaal',  label: 'Normaal' }
+      ]
+    },
+    doel_tiener: {
+      key: 'doel',
+      title: 'Wat wil je aanpakken?',
+      sub: 'Kies het thema dat bij jou past.',
+      tip: 'Je hebt als tiener echt niet veel nodig. Kies je grootste pijnpunt.',
+      options: [
+        { v: 'acne',     label: 'Acne of puistjes' },
+        { v: 'beginnen', label: 'Gewoon goed beginnen' },
+        { v: 'gevoelig', label: 'Gevoelige of rode huid' }
+      ]
+    },
+    doel_jong: {
       key: 'doel',
       title: 'Wat is je grootste huiddoel?',
-      sub: 'Het ene ding waar je écht resultaat op wil zien.',
+      sub: '',
+      tip: 'Focus op één doel — een gerichte routine werkt beter dan alles tegelijk aanpakken.',
       options: [
-        { v: 'acne',       label: 'Acne of puistjes' },
-        { v: 'pigment',    label: 'Pigment of vlekjes' },
-        { v: 'roodheid',   label: 'Roodheid of gevoeligheid' },
-        { v: 'antiaging',  label: 'Anti-aging / fijne lijntjes' },
-        { v: 'hydratatie', label: 'Hydratatie' },
-        { v: 'glow',       label: 'Glow / doffe huid' },
-        { v: 'porien',     label: 'Poriën / talg' }
+        { v: 'acne',       label: 'Acne aanpakken' },
+        { v: 'hormoonacne', label: 'Hormoonacne of breakouts' },
+        { v: 'glow',       label: 'Glow & hydratatie' },
+        { v: 'gevoelig',   label: 'Gevoeligheid verminderen' }
       ]
     },
-    {
-      key: 'omvang',
-      title: 'Hoe uitgebreid mag je routine zijn?',
-      sub: 'Kies wat je realistisch kan volhouden.',
+    doel_volwassene: {
+      key: 'doel',
+      title: 'Waar wil je het meest op focussen?',
+      sub: '',
+      tip: 'Vanaf 30 loont het om preventief te werken — ook kleine routinestappen maken verschil op lange termijn.',
       options: [
-        { v: 'basis',     label: 'Basisroutine' },
-        { v: 'compleet',  label: 'Complete routine' },
-        { v: 'minimal',   label: 'Zo weinig mogelijk stappen' },
-        { v: 'resultaat', label: 'Resultaatgericht werken' }
+        { v: 'antiaging',  label: 'Anti-aging & fijne lijntjes' },
+        { v: 'pigment',    label: 'Pigment & egale huid' },
+        { v: 'hydratatie', label: 'Hydratatie & barrière' },
+        { v: 'gevoelig',   label: 'Roodheid of gevoeligheid' }
       ]
     },
-    {
+    doel_rijpe: {
+      key: 'doel',
+      title: 'Wat heeft jouw huid het meest nodig?',
+      sub: '',
+      tip: 'Rijpe huid profiteert van actieve ingrediënten — maar ook van intensieve hydratatie als basis.',
+      options: [
+        { v: 'antiaging',  label: 'Intensief anti-aging' },
+        { v: 'hydratatie', label: 'Hydratatie & comfort' },
+        { v: 'stevigheid', label: 'Stevigheid & glow' }
+      ]
+    },
+    ervaring: {
       key: 'ervaring',
       title: 'Wat is je ervaring met skincare?',
-      sub: 'Zo bouwen we je routine in het juiste tempo op.',
+      sub: 'We bouwen je routine in het juiste tempo op.',
+      tip: 'Beginners starten met een basisroutine — zo weet je welk product wat doet.',
       options: [
-        { v: 'beginner',  label: 'Beginner' },
-        { v: 'gemiddeld', label: 'Ik gebruik al skincare' },
+        { v: 'beginner',  label: 'Ik begin net' },
+        { v: 'gemiddeld', label: 'Ik gebruik al wat producten' },
         { v: 'gevorderd', label: 'Gevorderd' }
       ]
     },
-    {
-      key: 'moment',
-      title: 'Wanneer gebruik je vooral skincare?',
-      sub: '',
-      options: [
-        { v: 'ochtend', label: 'Ochtend' },
-        { v: 'avond',   label: 'Avond' },
-        { v: 'beide',   label: 'Beide' }
-      ]
-    },
-    {
-      key: 'gevoeligheden',
-      title: 'Zijn er gevoeligheden?',
-      sub: 'We passen het advies hierop aan.',
+    extra_gevoelig: {
+      key: 'extra',
+      title: 'Zijn er ingrediënten die je liever vermijdt?',
+      sub: 'We passen je routine hierop aan.',
+      tip: 'Bij gevoelige huid is parfumvrij een goede standaard.',
       options: [
         { v: 'parfum', label: 'Parfum vermijden' },
-        { v: 'rustig', label: 'Actieve ingrediënten rustig opbouwen' },
-        { v: 'geen',   label: 'Geen voorkeur' }
+        { v: 'rustig',  label: 'Actieve stoffen rustig opbouwen' },
+        { v: 'geen',    label: 'Geen voorkeur' }
       ]
     },
-    {
-      key: 'budget',
-      title: 'Wat is je budgetvoorkeur?',
-      sub: 'We tonen je routines die binnen dit kader passen.',
+    extra_omvang: {
+      key: 'extra',
+      title: 'Hoe uitgebreid mag je routine zijn?',
+      sub: 'Kies wat je realistisch kan volhouden.',
+      tip: 'Een routine die je volhoudt werkt beter dan een perfecte routine die je vergeet.',
       options: [
-        { v: 'starter',      label: 'Starter' },
-        { v: 'gebalanceerd', label: 'Gebalanceerd' },
-        { v: 'premium',      label: 'Premium' }
-      ]
-    }
-  ];
-
-  var routines = {
-    starter_gevoelig: {
-      name: 'Starter routine voor gevoelige huid',
-      why: 'Een rustige, kalmerende opbouw met milde texturen. Ideaal om vertrouwen op te bouwen zonder de huid te overprikkelen.',
-      steps: [
-        { t: 'Milde reiniger', d: 'Parfumvrij, zonder agressieve sulfaten.' },
-        { t: 'Hydraterende toner', d: 'Herstelt het vochtgehalte zacht.' },
-        { t: 'Kalmerende moisturizer', d: 'Met centella- of panthenol-achtige ingrediënten.' },
-        { t: 'SPF (ochtend)', d: 'Lichte, niet-comedogene zonbescherming.' }
-      ],
-      cats: [
-        { l: 'Reinigers', h: 'https://skintense.be/product-category/huidverzorging/reinigers/' },
-        { l: 'Toners', h: 'https://skintense.be/product-category/huidverzorging/toners/' },
-        { l: 'Dag- & nachtcrème', h: 'https://skintense.be/product-category/huidverzorging/dag-nachtcreme/' },
-        { l: 'Zonbescherming', h: 'https://skintense.be/product-category/huidverzorging/zonbescherming/' }
-      ],
-      shopUrl: 'https://skintense.be/product/gevoelige-huid-routine/',
-      related: [
-        { l: 'Skincare voor gevoelige huid', h: '/skincare-gevoelige-huid/' },
-        { l: 'Roodheid en gevoeligheid', h: '/skincare-roodheid-gevoelige-huid/' },
-        { l: 'Lees meer in Skintense Academy', h: 'https://skintense.be/skintense-academy/' }
-      ]
-    },
-    acne: {
-      name: 'Acne routine',
-      why: 'Mild en geruststellend opgebouwd. Te agressief scrubben werkt vaak averechts — deze routine kalmeert en ondersteunt bij onzuiverheden.',
-      steps: [
-        { t: 'Zachte gel cleanser', d: 'Reinigt zonder de barrière te beschadigen.' },
-        { t: 'Lichte toner', d: 'Brengt rust en ondersteunt het vochtgehalte.' },
-        { t: 'Serum gericht op talg', d: 'Met niacinamide-achtige ingrediënten.' },
-        { t: 'Lichte moisturizer', d: 'Hydrateert zonder een vet gevoel.' },
-        { t: 'SPF (ochtend)', d: 'Helpt pigmentvlekjes na puistjes voorkomen.' }
-      ],
-      cats: [
-        { l: 'Reinigers voor onzuivere huid', h: 'https://skintense.be/product-category/huidverzorging/reinigers/' },
-        { l: 'Serums', h: 'https://skintense.be/product-category/huidverzorging/serums/' },
-        { l: 'Peelings & Exfolianten', h: 'https://skintense.be/product-category/huidverzorging/peelings-exfolianten/' },
-        { l: 'Zonbescherming', h: 'https://skintense.be/product-category/huidverzorging/zonbescherming/' }
-      ],
-      shopUrl: 'https://skintense.be/product/acne-routine/',
-      related: [
-        { l: 'Korean skincare bij acne', h: '/korean-skincare-acne/' },
-        { l: 'Skincare voor tieners', h: '/skincare-tieners/' },
-        { l: 'Skincare voor vette huid', h: '/skincare-vette-huid/' }
-      ]
-    },
-    hydratatie_droog: {
-      name: 'Hydratatie routine voor droge huid',
-      why: 'Diepe hydratatie en comfort als hoofddoel. Ideaal wanneer je huid trekkerig of dof aanvoelt.',
-      steps: [
-        { t: 'Crème reiniger', d: 'Zacht en voedend — geen schuimende formule.' },
-        { t: 'Hydraterende toner of essence', d: 'Bouwt een vochtreserve op.' },
-        { t: 'Hydraterend serum', d: 'Met hyaluronzuur-achtige ingrediënten.' },
-        { t: 'Rijke moisturizer', d: 'Sluit hydratatie en lipiden in.' },
-        { t: 'SPF (ochtend)', d: 'Hydraterende SPF voor extra comfort.' }
-      ],
-      cats: [
-        { l: 'Hydraterende serums', h: 'https://skintense.be/product-category/huidverzorging/serums/' },
-        { l: 'Rijke moisturizers', h: 'https://skintense.be/product-category/huidverzorging/dag-nachtcreme/' },
-        { l: 'Toners & Essences', h: 'https://skintense.be/product-category/huidverzorging/toners/' }
-      ],
-      shopUrl: 'https://skintense.be/product/droge-huid-routine/',
-      related: [
-        { l: 'Skincare voor droge huid', h: '/skincare-droge-huid/' },
-        { l: 'Winter skincare routine', h: '/winter-skincare-routine/' },
-        { l: 'Huidbarrière herstellen', h: '/skincare-droge-gedehydrateerde-huid/' }
-      ]
-    },
-    glow: {
-      name: 'Glow routine voor doffe huid',
-      why: 'Gericht op een frissere uitstraling via zachte exfoliatie, brightening en goede hydratatie.',
-      steps: [
-        { t: 'Reiniger', d: 'Verwijdert dode huidcellen en make-up grondig.' },
-        { t: 'Brightening toner', d: 'Frist het huidtinttje op.' },
-        { t: 'Vitamine C-achtig serum', d: 'Voor een egaler en lichter beeld.' },
-        { t: 'Lichte moisturizer', d: 'Houdt de glow zichtbaar.' },
-        { t: 'SPF (ochtend)', d: 'Onmisbaar bij brightening — beschermt je resultaat.' }
-      ],
-      cats: [
-        { l: 'Brightening serums', h: 'https://skintense.be/product-category/huidverzorging/serums/' },
-        { l: 'Toners', h: 'https://skintense.be/product-category/huidverzorging/toners/' },
-        { l: 'Zonbescherming', h: 'https://skintense.be/product-category/huidverzorging/zonbescherming/' }
-      ],
-      shopUrl: 'https://skintense.be/product/brightening-routine/',
-      related: [
-        { l: 'Skincare voor doffe huid', h: '/skincare-doffe-huid-glow/' },
-        { l: 'Pigmentvlekken aanpakken', h: '/skincare-pigmentvlekken/' },
-        { l: 'Lente skincare glow', h: '/lente-skincare-glow/' }
-      ]
-    },
-    antiaging: {
-      name: 'Anti-aging routine voor 30+',
-      why: 'Focus op huidkwaliteit, preventie en hydratatie. Geen overdreven beloftes, wél een consistente opbouw die zichtbaar is na weken.',
-      steps: [
-        { t: 'Zachte reiniger', d: 'Behoudt de huidbarrière.' },
-        { t: 'Toner of essence', d: 'Voor extra hydratatie en absorptie.' },
-        { t: 'Anti-aging serum', d: 'Met peptiden of antioxidanten.' },
-        { t: 'Voedende moisturizer', d: 'Voor comfort en stevigheid.' },
-        { t: 'SPF (ochtend)', d: 'De belangrijkste anti-aging stap die bestaat.' }
-      ],
-      cats: [
-        { l: 'Anti-aging serums', h: 'https://skintense.be/product-category/huidverzorging/serums/' },
-        { l: 'Boosters & Ampoules', h: 'https://skintense.be/product-category/huidverzorging/boosters-ampoules/' },
-        { l: 'Dag- & nachtcrème', h: 'https://skintense.be/product-category/huidverzorging/dag-nachtcreme/' }
-      ],
-      shopUrl: 'https://skintense.be/product/anti-aging-routine/',
-      related: [
-        { l: 'Anti-aging skincare routine', h: '/anti-aging-skincare-routine/' },
-        { l: 'Skincare voor 30+', h: '/skincare-30-plus/' },
-        { l: 'Pigmentvlekken', h: '/skincare-pigmentvlekken/' }
-      ]
-    },
-    barriere: {
-      name: 'Huidbarrière herstel routine',
-      why: 'Wanneer de huid reactief, rood of overprikkeld aanvoelt. Een korte, zachte routine om de huidbarrière opnieuw rust te geven.',
-      steps: [
-        { t: 'Milde reiniger', d: 'Geen parfum, geen scrub.' },
-        { t: 'Kalmerende essence', d: 'Voor rust en vocht.' },
-        { t: 'Barrière crème', d: 'Met ceramides of panthenol-achtigen.' },
-        { t: 'SPF (ochtend)', d: 'Bescherming is extra belangrijk tijdens herstel.' }
-      ],
-      cats: [
-        { l: 'Kalmerende maskers', h: 'https://skintense.be/product-category/huidverzorging/maskers/' },
-        { l: 'Dag- & nachtcrème', h: 'https://skintense.be/product-category/huidverzorging/dag-nachtcreme/' },
-        { l: 'Reinigers', h: 'https://skintense.be/product-category/huidverzorging/reinigers/' }
-      ],
-      shopUrl: 'https://skintense.be/product/huidbarriere-routine/',
-      related: [
-        { l: 'Roodheid en gevoeligheid', h: '/skincare-roodheid-gevoelige-huid/' },
-        { l: 'Droge en gedehydrateerde huid', h: '/skincare-droge-gedehydrateerde-huid/' },
-        { l: 'Herfst barrière herstel', h: '/herfst-skincare-barriere-herstel/' }
-      ]
-    },
-    olie_vet: {
-      name: 'Oliecontrole routine voor vette huid',
-      why: 'Lichte texturen, talgregulatie en toch voldoende hydratatie. Vette huid heeft ook vocht nodig.',
-      steps: [
-        { t: 'Schuimende reiniger', d: 'Zacht maar grondig.' },
-        { t: 'Balancerende toner', d: 'Verfijnt het huidbeeld.' },
-        { t: 'Niacinamide-achtig serum', d: 'Helpt talgproductie te ondersteunen.' },
-        { t: 'Lichte gel-moisturizer', d: 'Hydrateert zonder vet gevoel.' },
-        { t: 'Matterende SPF', d: 'Lichte finish, geen glans overdag.' }
-      ],
-      cats: [
-        { l: 'Reinigers', h: 'https://skintense.be/product-category/huidverzorging/reinigers/' },
-        { l: 'Serums', h: 'https://skintense.be/product-category/huidverzorging/serums/' },
-        { l: 'Lichte moisturizers', h: 'https://skintense.be/product-category/huidverzorging/dag-nachtcreme/' }
-      ],
-      shopUrl: 'https://skintense.be/product/acne-routine/',
-      related: [
-        { l: 'Skincare voor vette huid', h: '/skincare-vette-huid/' },
-        { l: 'Grove poriën aanpakken', h: '/skincare-grove-porien/' },
-        { l: 'Korean skincare bij acne', h: '/korean-skincare-acne/' }
-      ]
-    },
-    winter: {
-      name: 'Winter comfort routine',
-      why: 'Warmere binnenlucht en koude buiten vragen om extra hydratatie en bescherming van de huidbarrière.',
-      steps: [
-        { t: 'Crème reiniger', d: 'Behoudt de natuurlijke lipiden.' },
-        { t: 'Hydraterende essence', d: 'Bouwt een vochtreserve op.' },
-        { t: 'Voedend serum', d: 'Extra comfort in droge periodes.' },
-        { t: 'Rijke moisturizer', d: 'Beschermt tegen droge winterlucht.' },
-        { t: 'SPF (ochtend)', d: 'Ook in de winter essentieel.' }
-      ],
-      cats: [
-        { l: 'Rijke moisturizers', h: 'https://skintense.be/product-category/huidverzorging/dag-nachtcreme/' },
-        { l: 'Serums', h: 'https://skintense.be/product-category/huidverzorging/serums/' },
-        { l: 'Maskers', h: 'https://skintense.be/product-category/huidverzorging/maskers/' }
-      ],
-      shopUrl: 'https://skintense.be/product/droge-huid-routine/',
-      related: [
-        { l: 'Winter skincare routine', h: '/winter-skincare-routine/' },
-        { l: 'Skincare voor droge huid', h: '/skincare-droge-huid/' },
-        { l: 'Herfst barrière herstel', h: '/herfst-skincare-barriere-herstel/' }
-      ]
-    },
-    zomer: {
-      name: 'Zomer SPF routine',
-      why: 'Lichte texturen, extra reiniging na zon en zweet, en stevige bescherming. Voor een huid die fris blijft.',
-      steps: [
-        { t: 'Lichte reiniger', d: 'Verwijdert SPF en zweet \'s avonds grondig.' },
-        { t: 'Frisse toner', d: 'Verkoelend en balancerend.' },
-        { t: 'Hydraterend serum', d: 'Houdt de huid in balans bij warmte.' },
-        { t: 'Lichte moisturizer', d: 'Ideaal onder SPF.' },
-        { t: 'SPF (ochtend)', d: 'De meest belangrijke stap van het seizoen.' }
-      ],
-      cats: [
-        { l: 'Zonbescherming SPF', h: 'https://skintense.be/product-category/huidverzorging/zonbescherming/' },
-        { l: 'Reinigers', h: 'https://skintense.be/product-category/huidverzorging/reinigers/' },
-        { l: 'Lichte moisturizers', h: 'https://skintense.be/product-category/huidverzorging/dag-nachtcreme/' }
-      ],
-      shopUrl: 'https://skintense.be/product-category/routines/',
-      related: [
-        { l: 'Zomer skincare routine', h: '/zomer-skincare-routine/' },
-        { l: 'SPF kiezen', h: '/spf-koreaanse-skincare/' },
-        { l: 'Pigmentvlekken', h: '/skincare-pigmentvlekken/' }
+        { v: 'minimaal',  label: 'Zo compact mogelijk' },
+        { v: 'uitgebreid', label: 'Uitgebreide aanpak' }
       ]
     }
   };
 
-  function pickRoutine(a) {
-    var scores = { starter_gevoelig:0, acne:0, hydratatie_droog:0, glow:0, antiaging:0, barriere:0, olie_vet:0, winter:0, zomer:0 };
-    switch (a.doel) {
-      case 'acne':       scores.acne += 5; scores.olie_vet += 2; break;
-      case 'pigment':    scores.glow += 3; scores.antiaging += 2; break;
-      case 'roodheid':   scores.starter_gevoelig += 4; scores.barriere += 4; break;
-      case 'antiaging':  scores.antiaging += 5; break;
-      case 'hydratatie': scores.hydratatie_droog += 5; scores.winter += 2; break;
-      case 'glow':       scores.glow += 5; break;
-      case 'porien':     scores.olie_vet += 5; break;
+  /* ── ROUTINES ── */
+  var ROUTINES = {
+    teen_acne_basis: {
+      name: 'Acne-routine voor tieners met vette huid',
+      shopUrl: 'https://skintense.be/product/acne-routine-voor-tieners-met-vette-huid/',
+      img: 'https://skintense.be/wp-content/uploads/2026/04/skintense-routine-e5531e72-80af-4c7e-a3a4-11cb61a29596-1-406x406.png',
+      price: '€125,06',
+      why: 'Speciaal samengesteld voor een tienerhuid met acne of vette zones. Mild maar doelgericht — geen overkill.',
+      steps: [
+        { t: 'BHA-rijke reiniger', d: 'Reinigt de poriën zonder de barrière te beschadigen.' },
+        { t: 'Kalmerende toner', d: 'Brengt balans en vermindert roodheid.' },
+        { t: 'Lichte moisturizer', d: 'Hydrateert zonder poriën te verstoppen.' },
+        { t: 'SPF 40 (ochtend)', d: 'Voorkomt dat acnelittekens donkerder worden.' }
+      ],
+      cats: [
+        { l: 'Reinigers', h: 'https://skintense.be/product-category/huidverzorging/reinigers/' },
+        { l: 'Serums & ampoules', h: 'https://skintense.be/product-category/huidverzorging/serums/' },
+        { l: 'Zonbescherming', h: 'https://skintense.be/product-category/huidverzorging/zonbescherming/' }
+      ],
+      related: [
+        { l: 'Skincare voor tieners met acne', h: 'https://skintense.be/doelgroep/skincare-tieners-acne/' },
+        { l: 'Korean skincare bij acne', h: 'https://skintense.be/huidprobleem/korean-skincare-acne/' }
+      ]
+    },
+    teen_acne_compleet: {
+      name: 'Teen Clear Routine',
+      shopUrl: 'https://skintense.be/product/teen-clear-routine/',
+      img: 'https://skintense.be/wp-content/uploads/2026/05/skintense-routine-b61677f0-7101-4887-994a-8b9ece0c3dc7-1-406x406.png',
+      price: '€262,68',
+      why: 'Complete aanpak voor tieners die al wat ervaring hebben. BHA, centella en SPF werken samen voor een heldere huid.',
+      steps: [
+        { t: 'Reiniger', d: 'Grondig maar mild — geen beschadiging van de barrière.' },
+        { t: 'Toner', d: 'Kalmerend en talgbalancerend.' },
+        { t: 'Serum', d: 'Gericht op acne, poriën en talgregulatie.' },
+        { t: 'Lichte moisturizer', d: 'Hydrateert zonder vettigheid.' },
+        { t: 'SPF (ochtend)', d: 'Essentieel bij actieve ingrediënten.' }
+      ],
+      cats: [
+        { l: 'Reinigers', h: 'https://skintense.be/product-category/huidverzorging/reinigers/' },
+        { l: 'Serums', h: 'https://skintense.be/product-category/huidverzorging/serums/' },
+        { l: 'Zonbescherming', h: 'https://skintense.be/product-category/huidverzorging/zonbescherming/' }
+      ],
+      related: [
+        { l: 'Skincare voor tieners met acne', h: 'https://skintense.be/doelgroep/skincare-tieners-acne/' },
+        { l: 'Grove poriën aanpakken', h: 'https://skintense.be/huidprobleem/skincare-grove-porien/' }
+      ]
+    },
+    teen_gevoelig: {
+      name: 'Routine voor gevoelige tienerhuid',
+      shopUrl: 'https://skintense.be/product/routine-voor-gevoelige-tienerhuid/',
+      img: 'https://skintense.be/wp-content/uploads/2026/05/skintense-routine-89194c3d-669c-4753-8275-ca7f106d7f9c-1-406x406.png',
+      price: '€139,04',
+      why: 'Mild en parfumvrij — speciaal voor tieners met gevoelige of reactieve huid. Kalmeert zonder te overprikkelen.',
+      steps: [
+        { t: 'Milde reiniger', d: 'Parfumvrij, zachte formule.' },
+        { t: 'Kalmerende toner', d: 'Azuleen of centella voor rust.' },
+        { t: 'Lichte moisturizer', d: 'Kalmerend en barrière-ondersteunend.' },
+        { t: 'SPF (ochtend)', d: 'Lichte bescherming voor een gevoelige huid.' }
+      ],
+      cats: [
+        { l: 'Reinigers', h: 'https://skintense.be/product-category/huidverzorging/reinigers/' },
+        { l: 'Dag- & nachtcrème', h: 'https://skintense.be/product-category/huidverzorging/dag-nachtcreme/' }
+      ],
+      related: [
+        { l: 'Skincare voor tieners', h: 'https://skintense.be/doelgroep/skincare-tieners/' },
+        { l: 'Roodheid aanpakken', h: 'https://skintense.be/huidprobleem/skincare-roodheid-gevoelige-huid/' }
+      ]
+    },
+    teen_basis: {
+      name: 'Teen Sensitive Clear Routine',
+      shopUrl: 'https://skintense.be/product/teen-sensitive-clear-routine/',
+      img: 'https://skintense.be/wp-content/uploads/2026/05/skintense-routine-79180bf3-e0d7-4a38-9a8a-ad2169453d36-1-406x406.png',
+      price: '€189,42',
+      why: '3 stappen, milde producten — de perfecte manier om te starten met skincare als tiener.',
+      steps: [
+        { t: 'Zachte reiniger', d: "Eenmaal 's ochtends en 's avonds." },
+        { t: 'Lichte moisturizer', d: 'Hydrateert zonder overbelasting.' },
+        { t: 'SPF (ochtend)', d: 'De beste preventieve stap die bestaat.' }
+      ],
+      cats: [
+        { l: 'Reinigers', h: 'https://skintense.be/product-category/huidverzorging/reinigers/' },
+        { l: 'Dag- & nachtcrème', h: 'https://skintense.be/product-category/huidverzorging/dag-nachtcreme/' },
+        { l: 'Zonbescherming', h: 'https://skintense.be/product-category/huidverzorging/zonbescherming/' }
+      ],
+      related: [
+        { l: 'Skincare voor tieners', h: 'https://skintense.be/doelgroep/skincare-tieners/' },
+        { l: 'Beginnersgids K-beauty', h: 'https://skintense.be/skintense-academy/' }
+      ]
+    },
+    young_acne_basis: {
+      name: 'Young Adult Acne Baseline',
+      shopUrl: 'https://skintense.be/product/young-adult-acne-baseline/',
+      img: 'https://skintense.be/wp-content/uploads/2026/05/skintense-routine-658db6b7-2a5d-4817-a436-c9f152e501ee-1-406x406.png',
+      price: '€163,33',
+      why: 'Een basisopbouw voor jonge volwassenen met acne-gevoelige huid. Effectief zonder te overweldigen.',
+      steps: [
+        { t: 'BHA reiniger', d: 'Reinigt grondig en poriënzuiverend.' },
+        { t: 'Balancerende toner', d: 'pH en talgbalans.' },
+        { t: 'Lichte moisturizer', d: 'Niet-comedogeen, lichte textuur.' },
+        { t: 'SPF (ochtend)', d: 'Voorkomt donkere acnelittekens.' }
+      ],
+      cats: [
+        { l: 'Reinigers', h: 'https://skintense.be/product-category/huidverzorging/reinigers/' },
+        { l: 'Zonbescherming', h: 'https://skintense.be/product-category/huidverzorging/zonbescherming/' }
+      ],
+      related: [
+        { l: 'Korean skincare bij acne', h: 'https://skintense.be/huidprobleem/korean-skincare-acne/' },
+        { l: 'Skincare voor 20+', h: 'https://skintense.be/doelgroep/skincare-20-plus/' }
+      ]
+    },
+    young_acne: {
+      name: 'Young Adult Acne Routine',
+      shopUrl: 'https://skintense.be/product/young-adult-acne-routine/',
+      img: 'https://skintense.be/wp-content/uploads/2026/02/dermo-pure-cleansing-foam-2-2-600x796-1-406x406.jpg',
+      price: '€117,88',
+      why: 'Compact en doelgericht — voor een jonge huid met acne-neiging die resultaat wil zonder overbelasting.',
+      steps: [
+        { t: 'Schuimende reiniger', d: 'Diep reinigend, BHA-gebaseerd.' },
+        { t: 'Serum', d: 'Salicylzuur voor onzuiverheden.' },
+        { t: 'Lichte moisturizer', d: 'Niet-plakkerig en barrière-ondersteunend.' },
+        { t: 'SPF (ochtend)', d: 'Essentieel bij actieve aanpak.' }
+      ],
+      cats: [
+        { l: 'Reinigers', h: 'https://skintense.be/product-category/huidverzorging/reinigers/' },
+        { l: 'Serums', h: 'https://skintense.be/product-category/huidverzorging/serums/' }
+      ],
+      related: [
+        { l: 'Korean skincare bij acne', h: 'https://skintense.be/huidprobleem/korean-skincare-acne/' },
+        { l: 'Grove poriën', h: 'https://skintense.be/huidprobleem/skincare-grove-porien/' }
+      ]
+    },
+    hormoonacne: {
+      name: 'Hormonaal Breakout Basisroutine',
+      shopUrl: 'https://skintense.be/product/hormonaal-breakout-basisroutine/',
+      img: 'https://skintense.be/wp-content/uploads/2026/06/skintense-routine-1b7cc346-3bec-4139-9ecb-71f0c44f6599-1-406x406.png',
+      price: '€169,63',
+      why: 'Speciaal voor hormonale breakouts. Kalmerend, antibacterieel en herstelgericht — zonder de huid uit te drogen.',
+      steps: [
+        { t: 'Milde reiniger', d: 'Geen scrub of agressieve formule.' },
+        { t: 'Kalmerend serum', d: 'Tea-tree of centella voor onzuiverheden.' },
+        { t: 'Lichte moisturizer', d: 'Hydrateert zonder talg te vergroten.' },
+        { t: 'SPF (ochtend)', d: 'Beschermt ook post-acne zones.' }
+      ],
+      cats: [
+        { l: 'Serums & Ampoules', h: 'https://skintense.be/product-category/huidverzorging/serums/' },
+        { l: 'Reinigers', h: 'https://skintense.be/product-category/huidverzorging/reinigers/' }
+      ],
+      related: [
+        { l: 'Korean skincare bij acne', h: 'https://skintense.be/huidprobleem/korean-skincare-acne/' },
+        { l: 'Post-acne herstel', h: 'https://skintense.be/huidprobleem/skincare-pigmentvlekken/' }
+      ]
+    },
+    gevoelig_kalm: {
+      name: 'Complete kalmerende routine voor de gevoelige huid',
+      shopUrl: 'https://skintense.be/product/complete-kalmerende-routine-voor-de-gevoelige-huid/',
+      img: 'https://skintense.be/wp-content/uploads/2026/04/skintense-routine-32741fbb-2bdc-46d4-88c0-b0a500e30bf7-1-406x406.png',
+      price: '€354,12',
+      why: 'Volledige routine voor reactieve, rode of gevoelige huid — zonder parfum, met kalm opgebouwde actieve stoffen.',
+      steps: [
+        { t: 'Milde reiniger', d: 'Parfumvrij en zachte formule.' },
+        { t: 'Kalmerende toner', d: 'Azuleen of centella voor rust.' },
+        { t: 'Barrière-serum', d: 'Versterkt de huidbarrière.' },
+        { t: 'Kalmerend crème', d: 'Rijke maar niet-irriterende textuur.' },
+        { t: 'SPF (ochtend)', d: 'Brede-spectrum bescherming.' }
+      ],
+      cats: [
+        { l: 'Dag- & nachtcrème', h: 'https://skintense.be/product-category/huidverzorging/dag-nachtcreme/' },
+        { l: 'Reinigers', h: 'https://skintense.be/product-category/huidverzorging/reinigers/' }
+      ],
+      related: [
+        { l: 'Skincare voor gevoelige huid', h: 'https://skintense.be/huidtype/skincare-gevoelige-huid/' },
+        { l: 'Roodheid aanpakken', h: 'https://skintense.be/huidprobleem/skincare-roodheid-gevoelige-huid/' }
+      ]
+    },
+    glow: {
+      name: 'Post-acne Egaliteit & Herstel',
+      shopUrl: 'https://skintense.be/product/post-acne-egaliteit-herstel/',
+      img: 'https://skintense.be/wp-content/uploads/2026/06/skintense-routine-d1ba5e0d-b63b-4793-a848-db2e18baab6f-1-406x406.png',
+      price: '€163,33',
+      why: 'Gericht op egalisering, glow en post-acne herstel. Vitamine C, LHA exfoliatie en SPF als basiscombi.',
+      steps: [
+        { t: 'Reiniger', d: 'Grondig voor een heldere basis.' },
+        { t: 'Brightening serum', d: 'Vitamine C voor een egaler huidtinttje.' },
+        { t: 'Lichte moisturizer', d: 'Ondersteunt de herstelfase.' },
+        { t: 'SPF50+ (ochtend)', d: 'Beschermt je resultaat en voorkomt pigmentatie.' }
+      ],
+      cats: [
+        { l: 'Serums', h: 'https://skintense.be/product-category/huidverzorging/serums/' },
+        { l: 'Zonbescherming', h: 'https://skintense.be/product-category/huidverzorging/zonbescherming/' }
+      ],
+      related: [
+        { l: 'Doffe huid en glow', h: 'https://skintense.be/huidprobleem/skincare-doffe-huid-glow/' },
+        { l: 'Pigmentvlekken', h: 'https://skintense.be/huidprobleem/skincare-pigmentvlekken/' }
+      ]
+    },
+    glow_pigment: {
+      name: 'Post-acne Egaliteit & Herstel',
+      shopUrl: 'https://skintense.be/product/post-acne-egaliteit-herstel/',
+      img: 'https://skintense.be/wp-content/uploads/2026/06/skintense-routine-d1ba5e0d-b63b-4793-a848-db2e18baab6f-1-406x406.png',
+      price: '€163,33',
+      why: 'Vitamine C, exfolierende pads en SPF50+ als trio voor pigmentvlekken en een stralende, egale huid.',
+      steps: [
+        { t: 'Reiniger', d: 'Zacht — behoud de huidbarrière.' },
+        { t: 'Peeling pads (2×/week)', d: 'LHA voor egale textuur.' },
+        { t: 'Vitamine C serum', d: 'Verlicht donkere vlekken en geeft glow.' },
+        { t: 'Moisturizer', d: 'Ondersteunend en hydratisch.' },
+        { t: 'SPF50+ (ochtend)', d: 'Absoluut verplicht bij brightening.' }
+      ],
+      cats: [
+        { l: 'Serums', h: 'https://skintense.be/product-category/huidverzorging/serums/' },
+        { l: 'Peelings', h: 'https://skintense.be/product-category/huidverzorging/peelings-exfolianten/' },
+        { l: 'Zonbescherming', h: 'https://skintense.be/product-category/huidverzorging/zonbescherming/' }
+      ],
+      related: [
+        { l: 'Pigmentvlekken', h: 'https://skintense.be/huidprobleem/skincare-pigmentvlekken/' },
+        { l: 'Lente skincare glow', h: 'https://skintense.be/seizoen/lente-skincare-glow/' }
+      ]
+    },
+    antiaging_basis: {
+      name: 'Essential Anti-Aging Basis',
+      shopUrl: 'https://skintense.be/product/essential-anti-aging-basis/',
+      img: 'https://skintense.be/wp-content/uploads/2026/06/skintense-routine-1f3c1c8b-3b45-43bd-b1f1-346c021777e4-1-406x406.png',
+      price: '€202,04',
+      why: 'Een heldere anti-aging basis — reiniger, serum, oogcrème en SPF. Geschikt als eerste gerichte aanpak voor fijne lijntjes.',
+      steps: [
+        { t: 'Zachte reiniger', d: 'Behoudt de huidbarrière.' },
+        { t: 'Hydraterende toner', d: 'Betere absorptie van actieve stoffen.' },
+        { t: 'Anti-aging serum', d: 'Peptiden of vitamine C.' },
+        { t: 'Rijke moisturizer', d: 'Voedt en ondersteunt stevigheid.' },
+        { t: 'SPF50+ (ochtend)', d: 'De belangrijkste anti-aging stap.' }
+      ],
+      cats: [
+        { l: 'Anti-aging serums', h: 'https://skintense.be/product-category/huidverzorging/serums/' },
+        { l: 'Dag- & nachtcrème', h: 'https://skintense.be/product-category/huidverzorging/dag-nachtcreme/' },
+        { l: 'Oogverzorging', h: 'https://skintense.be/product-category/oogverzorging/' }
+      ],
+      related: [
+        { l: 'Anti-aging skincare routine', h: 'https://skintense.be/huidprobleem/anti-aging-skincare-routine/' },
+        { l: 'Skincare voor 30+', h: 'https://skintense.be/doelgroep/skincare-30-plus/' }
+      ]
+    },
+    antiaging_50plus: {
+      name: 'Intense Anti-Aging voor vrouwen van 40 tot 60',
+      shopUrl: 'https://skintense.be/product/intense-anti-aging-30-50-3/',
+      img: 'https://skintense.be/wp-content/uploads/2026/06/skintense-routine-bc1f60d2-4cd7-4ffe-8b63-67d72ebe2920-3-1-406x406.png',
+      price: '€288,97',
+      why: 'Complete anti-aging aanpak voor een rijpere huid — retinol, oogverzorging, hydratatie en SPF samengebundeld.',
+      steps: [
+        { t: 'Crème of olie reiniger', d: 'Zacht en voedend.' },
+        { t: 'Anti-aging toner', d: 'Bereidt voor op actieve ingrediënten.' },
+        { t: 'Intensief serum', d: 'Retinol, peptiden of groeifactoren.' },
+        { t: 'Rijke crème', d: 'Stevigheid en comfort.' },
+        { t: 'Oogcrème + SPF', d: 'Ogen aanpakken en alles beschermen.' }
+      ],
+      cats: [
+        { l: 'Anti-aging serums', h: 'https://skintense.be/product-category/huidverzorging/serums/' },
+        { l: 'Oogverzorging', h: 'https://skintense.be/product-category/oogverzorging/' },
+        { l: 'Rijke moisturizers', h: 'https://skintense.be/product-category/huidverzorging/dag-nachtcreme/' }
+      ],
+      related: [
+        { l: 'Skincare voor 40+', h: 'https://skintense.be/doelgroep/skincare-40-plus/' },
+        { l: 'Skincare voor 50+', h: 'https://skintense.be/doelgroep/skincare-50-plus/' }
+      ]
+    },
+    hydratatie_rijp: {
+      name: 'Complete kalmerende routine voor de gevoelige huid',
+      shopUrl: 'https://skintense.be/product/complete-kalmerende-routine-voor-de-gevoelige-huid/',
+      img: 'https://skintense.be/wp-content/uploads/2026/04/skintense-routine-32741fbb-2bdc-46d4-88c0-b0a500e30bf7-1-406x406.png',
+      price: '€354,12',
+      why: 'Diep hydraterende routine voor comfort en zachtheid — voor een rijpe huid die meer aandacht en voeding nodig heeft.',
+      steps: [
+        { t: 'Voedende reiniger', d: 'Crème of olie — geen uitdroging.' },
+        { t: 'Hydraterende essence', d: 'Bouwt vochtreserve op.' },
+        { t: 'Rijke crème', d: 'Comfort en barrièreondersteuning.' },
+        { t: 'SPF (ochtend)', d: 'Beschermt rijpe huid optimaal.' }
+      ],
+      cats: [
+        { l: 'Dag- & nachtcrème', h: 'https://skintense.be/product-category/huidverzorging/dag-nachtcreme/' },
+        { l: 'Maskers', h: 'https://skintense.be/product-category/huidverzorging/maskers/' }
+      ],
+      related: [
+        { l: 'Skincare voor 50+', h: 'https://skintense.be/doelgroep/skincare-50-plus/' },
+        { l: 'Winter skincare routine', h: 'https://skintense.be/seizoen/winter-skincare-routine/' }
+      ]
+    },
+    young_basis: {
+      name: 'Essential Anti-Aging Basis',
+      shopUrl: 'https://skintense.be/product/essential-anti-aging-basis/',
+      img: 'https://skintense.be/wp-content/uploads/2026/06/skintense-routine-1f3c1c8b-3b45-43bd-b1f1-346c021777e4-1-406x406.png',
+      price: '€202,04',
+      why: 'Een heldere basisroutine voor jonge volwassenen — hydratatie, preventie en een goede SPF als fundament.',
+      steps: [
+        { t: 'Zachte reiniger', d: "Dagelijks, 's ochtends en 's avonds." },
+        { t: 'Hydraterende toner', d: 'Basisstap voor vochtbalans.' },
+        { t: 'Lichte moisturizer', d: 'Hydratatie zonder vettigheid.' },
+        { t: 'SPF (ochtend)', d: 'De investering die je terugverdient.' }
+      ],
+      cats: [
+        { l: 'Reinigers', h: 'https://skintense.be/product-category/huidverzorging/reinigers/' },
+        { l: 'Toners', h: 'https://skintense.be/product-category/huidverzorging/toners/' }
+      ],
+      related: [
+        { l: 'Skincare voor 20+', h: 'https://skintense.be/doelgroep/skincare-20-plus/' },
+        { l: 'Skintense Academy', h: 'https://skintense.be/skintense-academy/' }
+      ]
     }
-    switch (a.huidtype) {
-      case 'droog':    scores.hydratatie_droog += 3; scores.winter += 2; break;
-      case 'vet':      scores.olie_vet += 3; scores.acne += 1; break;
-      case 'gemengd':  scores.olie_vet += 1; scores.glow += 1; break;
-      case 'gevoelig': scores.starter_gevoelig += 3; scores.barriere += 2; break;
-      case 'normaal':  scores.glow += 1; scores.antiaging += 1; break;
-      case 'onbekend': scores.starter_gevoelig += 2; break;
+  };
+
+  /* ── FLOW LOGIC ── */
+  function getFlow(a) {
+    var leeftijd = a.leeftijd;
+    var huidtype = a.huidtype;
+    var flow = ['leeftijd', 'huidtype'];
+    if (leeftijd === 'tiener')     flow.push('doel_tiener');
+    else if (leeftijd === 'jong')  flow.push('doel_jong');
+    else if (leeftijd === 'volwassene') flow.push('doel_volwassene');
+    else                           flow.push('doel_rijpe');
+    flow.push('ervaring');
+    if (leeftijd !== 'tiener') {
+      flow.push(huidtype === 'gevoelig' ? 'extra_gevoelig' : 'extra_omvang');
     }
-    if (a.gevoeligheden === 'parfum' || a.gevoeligheden === 'rustig') {
-      scores.starter_gevoelig += 2; scores.barriere += 1;
-    }
-    if (a.ervaring === 'beginner' || a.omvang === 'basis' || a.omvang === 'minimal') {
-      scores.starter_gevoelig += 1;
-    }
-    if (a.ervaring === 'gevorderd' && a.omvang === 'resultaat') {
-      scores.antiaging += 1; scores.glow += 1;
-    }
-    var best = null, bestScore = -1;
-    Object.keys(scores).forEach(function(k){ if (scores[k] > bestScore) { bestScore = scores[k]; best = k; } });
-    return { key: best || 'starter_gevoelig', score: bestScore };
+    return flow;
   }
 
+  function pickRoutine(a) {
+    var l = a.leeftijd, h = a.huidtype, d = a.doel, e = a.ervaring;
+    if (l === 'tiener') {
+      if (d === 'gevoelig' || h === 'gevoelig') return 'teen_gevoelig';
+      if (d === 'acne' || h === 'vet') return e === 'beginner' ? 'teen_acne_basis' : 'teen_acne_compleet';
+      return 'teen_basis';
+    }
+    if (l === 'jong') {
+      if (d === 'hormoonacne') return 'hormoonacne';
+      if (d === 'gevoelig' || h === 'gevoelig') return 'gevoelig_kalm';
+      if (d === 'acne' || h === 'vet') return e === 'beginner' ? 'young_acne_basis' : 'young_acne';
+      if (d === 'glow') return 'glow';
+      return 'young_basis';
+    }
+    if (l === 'volwassene') {
+      if (d === 'pigment') return 'glow_pigment';
+      if (d === 'gevoelig' || h === 'gevoelig') return 'gevoelig_kalm';
+      if (d === 'hydratatie' && h === 'droog') return 'hydratatie_rijp';
+      return 'antiaging_basis';
+    }
+    // rijpe
+    if (d === 'hydratatie') return 'hydratatie_rijp';
+    return 'antiaging_50plus';
+  }
+
+  /* ── ENGINE ── */
   var answers = {}, current = 0;
-  var form = root.querySelector('#sk-quiz-form');
-  var progressFill = root.querySelector('#sk-progress-fill');
-  var progressLabel = root.querySelector('#sk-progress-label');
-  var btnNext = root.querySelector('#sk-next');
-  var btnBack = root.querySelector('#sk-back');
+  var form     = root.querySelector('#sk-quiz-form');
+  var progFill = root.querySelector('#sk-progress-fill');
+  var progLabel= root.querySelector('#sk-progress-label');
+  var btnNext  = root.querySelector('#sk-next');
+  var btnBack  = root.querySelector('#sk-back');
   var quizCard = root.querySelector('#sk-quiz-card');
   var resultEl = root.querySelector('#sk-result');
+  var tipBox   = root.querySelector('#sk-tip p');
 
-  questions.forEach(function(q, i) {
-    var step = document.createElement('div');
-    step.className = 'sk-quiz-step' + (i === 0 ? ' is-active' : '');
-    step.setAttribute('data-step', String(i));
-    step.innerHTML = '<h2 class="sk-quiz-q">' + q.title + '</h2>' +
-      (q.sub ? '<p class="sk-quiz-sub">' + q.sub + '</p>' : '') +
-      '<div class="sk-quiz-options" role="radiogroup"></div>';
-    var opts = step.querySelector('.sk-quiz-options');
+  function buildStep(qKey) {
+    var q = QUESTIONS[qKey];
+    var div = document.createElement('div');
+    div.className = 'sk-quiz-step';
+    div.setAttribute('data-qkey', qKey);
+    var html = '<h2 class="sk-quiz-q">' + q.title + '</h2>';
+    if (q.sub) html += '<p class="sk-quiz-sub">' + q.sub + '</p>';
+    html += '<div class="sk-quiz-options" role="radiogroup">';
     q.options.forEach(function(o) {
-      var b = document.createElement('button');
-      b.type = 'button'; b.className = 'sk-quiz-option';
-      b.setAttribute('data-key', q.key); b.setAttribute('data-value', o.v);
-      b.setAttribute('role', 'radio'); b.setAttribute('aria-checked', 'false');
-      b.textContent = o.label;
-      opts.appendChild(b);
+      html += '<button type="button" class="sk-quiz-option" data-key="' + q.key + '" data-value="' + o.v + '" role="radio" aria-checked="false">' + o.label + '</button>';
     });
-    form.appendChild(step);
-  });
-
-  function updateProgress() {
-    var pct = (current / questions.length) * 100;
-    progressFill.style.width = pct + '%';
-    progressLabel.textContent = 'Vraag ' + (current + 1) + ' van ' + questions.length;
-    btnBack.style.visibility = current === 0 ? 'hidden' : 'visible';
-    btnNext.textContent = current === questions.length - 1 ? 'Toon mijn routine →' : 'Volgende →';
-    btnNext.disabled = !answers[questions[current].key];
+    html += '</div>';
+    div.innerHTML = html;
+    return div;
   }
 
-  function showStep(i) {
-    form.querySelectorAll('.sk-quiz-step').forEach(function(s) { s.classList.remove('is-active'); });
-    form.querySelectorAll('.sk-quiz-step')[i].classList.add('is-active');
-    current = i; updateProgress();
+  function getFlowNow() { return getFlow(answers); }
+
+  function getTotalSteps() { return getFlow(Object.assign({}, answers, { leeftijd: answers.leeftijd || 'jong', huidtype: answers.huidtype || 'normaal' })).length; }
+
+  function render(idx) {
+    form.innerHTML = '';
+    var flow = getFlowNow();
+    var qKey = flow[idx];
+    if (!qKey) { finish(); return; }
+    var step = buildStep(qKey);
+    step.classList.add('is-active');
+    // restore selection if revisiting
+    if (answers[QUESTIONS[qKey].key]) {
+      step.querySelectorAll('.sk-quiz-option').forEach(function(b) {
+        if (b.getAttribute('data-value') === answers[QUESTIONS[qKey].key]) {
+          b.classList.add('is-selected'); b.setAttribute('aria-checked', 'true');
+        }
+      });
+    }
+    form.appendChild(step);
+    current = idx;
+    updateProgress(flow);
+    if (tipBox && QUESTIONS[qKey].tip) tipBox.innerHTML = '<strong>Tip van Eline:</strong> ' + QUESTIONS[qKey].tip;
+    btnNext.disabled = !answers[QUESTIONS[qKey].key];
+  }
+
+  function updateProgress(flow) {
+    var total = flow ? flow.length : getTotalSteps();
+    var pct = (current / total) * 100;
+    progFill.style.width = pct + '%';
+    progLabel.textContent = 'Vraag ' + (current + 1) + ' van ' + total;
+    btnBack.style.visibility = current === 0 ? 'hidden' : 'visible';
+    var flow2 = getFlowNow();
+    btnNext.textContent = current >= flow2.length - 1 ? 'Toon mijn routine →' : 'Volgende →';
   }
 
   form.addEventListener('click', function(e) {
     var btn = e.target.closest('.sk-quiz-option');
     if (!btn) return;
     var key = btn.getAttribute('data-key');
-    answers[key] = btn.getAttribute('data-value');
-    btn.parentNode.querySelectorAll('.sk-quiz-option').forEach(function(s) {
-      s.classList.remove('is-selected'); s.setAttribute('aria-checked', 'false');
+    var val = btn.getAttribute('data-value');
+    answers[key] = val;
+    btn.parentNode.querySelectorAll('.sk-quiz-option').forEach(function(b) {
+      b.classList.remove('is-selected'); b.setAttribute('aria-checked', 'false');
     });
     btn.classList.add('is-selected'); btn.setAttribute('aria-checked', 'true');
     btnNext.disabled = false;
+    updateProgress(getFlowNow());
   });
 
   btnNext.addEventListener('click', function() {
     if (btnNext.disabled) return;
-    if (current < questions.length - 1) showStep(current + 1);
+    var flow = getFlowNow();
+    if (current < flow.length - 1) render(current + 1);
     else finish();
   });
 
-  btnBack.addEventListener('click', function() { if (current > 0) showStep(current - 1); });
+  btnBack.addEventListener('click', function() {
+    if (current > 0) render(current - 1);
+  });
 
   function finish() {
     var match = pickRoutine(answers);
-    var r = routines[match.key];
+    var r = ROUTINES[match] || ROUTINES.young_basis;
 
     root.querySelector('#sk-routine-name').textContent = r.name;
-    root.querySelector('#sk-routine-why').textContent = r.why;
+    root.querySelector('#sk-routine-why').textContent  = r.why;
 
+    // image
+    var imgWrap  = root.querySelector('#sk-routine-img-wrap');
+    var imgEl    = root.querySelector('#sk-routine-img');
+    var priceEl  = root.querySelector('#sk-routine-price');
+    if (imgWrap && imgEl && r.img) {
+      imgEl.src = r.img; imgEl.alt = r.name;
+      if (priceEl) priceEl.textContent = r.price || '';
+      imgWrap.style.display = '';
+    }
+
+    // steps
     var stepsEl = root.querySelector('#sk-routine-steps');
     stepsEl.innerHTML = '';
     r.steps.forEach(function(s) {
@@ -802,6 +985,7 @@
       stepsEl.appendChild(li);
     });
 
+    // cats
     var catsEl = root.querySelector('#sk-routine-cats');
     catsEl.innerHTML = '';
     r.cats.forEach(function(c) {
@@ -810,6 +994,7 @@
       catsEl.appendChild(li);
     });
 
+    // related
     var relEl = root.querySelector('#sk-related-links');
     relEl.innerHTML = '';
     r.related.forEach(function(c) {
@@ -818,19 +1003,13 @@
       relEl.appendChild(li);
     });
 
+    // shop CTA
     var shopBtn = root.querySelector('#sk-cta-shop');
     if (shopBtn) shopBtn.href = r.shopUrl || 'https://skintense.be/product-category/routines/';
 
-    if (match.score < 4) {
-      root.querySelector('#sk-result-eyebrow').textContent = 'Beste match';
-      root.querySelector('#sk-match-label').textContent = 'Beste match op basis van je antwoorden';
-      root.querySelector('#sk-result-intro').textContent = 'Je antwoorden passen bij meerdere routines. Dit is de beste match — twijfel je? Vraag gerust persoonlijk advies.';
-    }
-
     quizCard.style.display = 'none';
     resultEl.classList.add('is-active');
-    try { resultEl.setAttribute('data-event', 'routine_quiz_complete'); resultEl.setAttribute('data-routine', match.key); } catch(e){}
-
+    try { resultEl.setAttribute('data-event', 'routine_quiz_complete'); resultEl.setAttribute('data-routine', match); } catch(e){}
     setTimeout(function() {
       var top = resultEl.getBoundingClientRect().top + window.pageYOffset - 20;
       window.scrollTo({ top: top, behavior: 'smooth' });
@@ -839,20 +1018,19 @@
 
   root.querySelector('#sk-restart').addEventListener('click', function() {
     answers = {}; current = 0;
-    form.querySelectorAll('.sk-quiz-option').forEach(function(s) {
-      s.classList.remove('is-selected'); s.setAttribute('aria-checked', 'false');
-    });
     resultEl.classList.remove('is-active');
     quizCard.style.display = '';
     root.querySelector('#sk-result-eyebrow').textContent = 'Jouw match';
     root.querySelector('#sk-match-label').textContent = 'Aanbevolen routine';
     root.querySelector('#sk-result-intro').textContent = 'Op basis van je antwoorden raden we de onderstaande routine aan. Je kan ze meteen shoppen of vrijblijvend advies vragen.';
-    showStep(0);
+    var imgWrap = root.querySelector('#sk-routine-img-wrap');
+    if (imgWrap) imgWrap.style.display = 'none';
+    render(0);
     var top = quizCard.getBoundingClientRect().top + window.pageYOffset - 20;
     window.scrollTo({ top: top, behavior: 'smooth' });
   });
 
-  updateProgress();
+  render(0);
 })();
 </script>
 

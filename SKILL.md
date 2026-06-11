@@ -1,6 +1,6 @@
 ---
 name: skintense-pages
-description: Generate on-brand, SEO-optimised, Elementor-ready HTML landing pages for skintense.be — a Belgian Korean skincare webshop. Use when asked to create a new page, landing page, product page, brand page, routine page, or blog-style article for Skintense. Covers design system, content strategy, internal linking, typography, colors, hover states, product catalog, routines, blog articles, and SEO keywords.
+description: Generate on-brand, SEO-optimised, Elementor-ready HTML landing pages for skintense.be — a Belgian Korean skincare webshop. Use when asked to create a new page, landing page, product page, brand page, routine page, or blog-style article for Skintense. Covers design system, content strategy, internal linking, typography, colors, hover states, synced WooCommerce product data (woo-products.json), WordPress media library (media-library.json), routines, blog articles, and SEO keywords.
 ---
 
 # Skintense — Page Generation Skill
@@ -20,22 +20,274 @@ Skintense is a Belgian online skincare store (WordPress + WooCommerce + Elemento
 
 ---
 
+## Data Sources — Products & Images
+
+Live shop data is synced from WooCommerce/WordPress into `knowledge/*.json`. **Always use synced files over static catalogs or guessed URLs.**
+
+### Source priority
+
+| What you need | Read first | Fallback | Never use |
+|---|---|---|---|
+| Product name, price, URL, categories | `knowledge/woo-products.json` | `knowledge/product-images-live.json` | Guessed slugs or URLs |
+| Product card image (406×406) | `woo-products.json` → `product.image.thumbnail_406` | `product-images-live.json` → `image_url` | Hero leaf images, URL patterns |
+| Pick products for a page topic | `woo-products.json` filtered by `categories`, `tags`, `brand` | `knowledge/products-catalog.md` | Random products |
+| Hero / UI / brand images | `knowledge/images-dictionary.json` | `knowledge/media-library.json` filtered by `type` | Product thumbnails as hero art |
+| Browse all uploaded images | `knowledge/media-library.json` | — | Invented CDN paths |
+| Routines / bundle products | `knowledge/routines-catalog.md` + `woo-products.json` (`categories` contains `routines`) | — | — |
+| Rich editorial context (ingredients, best_for) | `knowledge/products-catalog.md` / `.json` | `woo-products.json` → `attributes`, `short_description` | — |
+
+### Keeping data fresh
+
+```bash
+npm run sync:check     # test credentials + show what will work
+npm run sync:products  # pull all WooCommerce products → woo-products.json
+npm run sync:media     # pull WordPress media library → media-library.json
+npm run sync           # both
+```
+
+Files include a `synced_at` timestamp at the top. If products or prices look wrong, ask the user to re-run sync before generating pages.
+
+---
+
+### `knowledge/woo-products.json` — primary product source
+
+Synced from WooCommerce. **This is the source of truth for all product cards.**
+
+**File wrapper:**
+```json
+{
+  "synced_at": "2026-06-11T12:14:53.272Z",
+  "source": "https://skintense.be/wp-json/wc/v3/products",
+  "total": 99,
+  "products": [ /* array below */ ]
+}
+```
+
+**Each product object:**
+```json
+{
+  "id": 6169,
+  "name": "Complex AC Bubble Cleanser",
+  "slug": "complex-ac-bubble-cleanser",
+  "url": "https://skintense.be/product/complex-ac-bubble-cleanser/",
+  "brand": "ISOV",
+  "type": "simple",
+  "status": "publish",
+  "price": "51.99",
+  "regular_price": "51.99",
+  "sale_price": null,
+  "on_sale": false,
+  "short_description": "Zachte schuimreiniger voor vette en acnegevoelige huid.",
+  "categories": [{ "id": 382, "name": "Reinigers", "slug": "reinigers" }],
+  "tags": [{ "id": 331, "name": "acne-gevoelig", "slug": "acne-gevoelig" }],
+  "skin_types": [],
+  "attributes": [{ "name": "Inhoud", "options": ["150ml"] }],
+  "rating": "4.79",
+  "reviews": 14,
+  "image": {
+    "id": 7476,
+    "url": "https://skintense.be/wp-content/uploads/2026/02/product-full.jpg",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/product-406x406.jpg",
+    "alt": "Complex AC Bubble Cleanser"
+  },
+  "all_images": [
+    { "id": 7476, "url": "…full.jpg", "thumbnail_406": "…-406x406.jpg", "alt": "…" }
+  ]
+}
+```
+
+**Field guide:**
+
+| Field | Use when building pages |
+|---|---|
+| `slug` | Internal reference only — always use `url` for links |
+| `url` | `href` on product card links and CTAs |
+| `name` | Product card title, routine step labels |
+| `brand` | `.sk-product-card__brand` span — may be `null` for routines |
+| `price` | Display as `€{price}` with comma decimal (Belgian format: `€51,99`) |
+| `on_sale` + `sale_price` | Show strikethrough `regular_price` when `on_sale` is true |
+| `short_description` | Card subtitle or intro copy — already plain text |
+| `categories[].slug` | Filter products: `reinigers`, `toners`, `serums`, `routines`, `zonbescherming`, etc. |
+| `tags[].slug` | Filter by concern: `acne-gevoelig`, `droge-huid`, `anti-aging`, etc. |
+| `attributes` | Volume (`Inhoud`), full ingredient list (`Ingrediëntenlijst`) |
+| `rating` / `reviews` | Optional star display on cards |
+| `image.thumbnail_406` | **Always use for `.sk-product-card__image img src`** |
+| `image.url` | Full-size only — hero features, not product cards |
+| `all_images` | Gallery products with multiple angles |
+
+**How to pick products for a page:**
+
+```
+Acne page     → filter tags: acne-gevoelig, reiniging  OR categories: reinigers, serums
+Droge huid    → filter tags: droge-huid, hydratatie     OR categories: dag-nachtcreme
+ISOV brand    → filter brand: "ISOV"
+Routine page  → filter categories slug: "routines"
+SPF page      → filter categories slug: "zonbescherming"
+```
+
+**Product card HTML — always built from `woo-products.json`:**
+
+```html
+<div class="sk-product-card">
+  <div class="sk-product-card__image">
+    <img src="{product.image.thumbnail_406}" alt="{product.image.alt || product.name}">
+  </div>
+  <div class="sk-product-card__body">
+    <span class="sk-product-card__brand">{product.brand}</span>
+    <span class="sk-product-card__name">
+      <a href="{product.url}">{product.name}</a>
+    </span>
+    <div class="sk-product-card__price">
+      <span class="current">€{product.price with comma}</span>
+    </div>
+  </div>
+  <div class="sk-product-card__footer">
+    <a href="{product.url}" class="sk-btn">Bekijk product</a>
+  </div>
+</div>
+```
+
+**Never:**
+- Guess image URLs from slug patterns like `[slug]-406x406.jpg` — filenames are unpredictable
+- Use `Mask-Group-34/30/32.webp` or `Group-44.webp` as product thumbnails
+- Hardcode prices — always read from sync data
+
+---
+
+### `knowledge/product-images-live.json` — quick image lookup
+
+Flat array, regenerated on every product sync. Use when you only need slug → image + price without loading the full catalog.
+
+```json
+{
+  "slug": "complex-ac-bubble-cleanser",
+  "name": "Complex AC Bubble Cleanser",
+  "url": "https://skintense.be/product/complex-ac-bubble-cleanser/",
+  "image_url": "https://skintense.be/wp-content/uploads/2026/02/product-406x406.jpg",
+  "price_eur": "51.99"
+}
+```
+
+Prefer `woo-products.json` when you also need categories, brand, or descriptions.
+
+---
+
+### `knowledge/media-library.json` — full image catalog
+
+Synced from the WordPress media library (or built from products + dictionary when API unavailable).
+
+**File wrapper:**
+```json
+{
+  "synced_at": "2026-06-11T12:15:01.370Z",
+  "source": "https://skintense.be/wp-json/wp/v2/media",
+  "total": 558,
+  "images": [ /* array below */ ]
+}
+```
+
+**Each image object:**
+```json
+{
+  "id": 8654,
+  "filename": "skintense-routine-bc1f60d2.png",
+  "url": "https://skintense.be/wp-content/uploads/2026/06/skintense-routine-….png",
+  "alt": "Intense Anti-Aging 30, 50",
+  "caption": "",
+  "title": "skintense-routine-bc1f60d2.png",
+  "mime_type": "image/png",
+  "width": 2048,
+  "height": 2048,
+  "upload_date": "2026-06",
+  "type": "product-image",
+  "product_post_id": 8284,
+  "product_slug": "hormonaal-breakout-basisroutine",
+  "product_name": "Hormonaal Breakout Basisroutine",
+  "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/06/…-406x406.png",
+  "sizes": { "woocommerce_thumbnail": { "url": "…", "width": 406, "height": 406 } }
+}
+```
+
+**Image `type` values — where each may be used:**
+
+| `type` | Use on page | Never use for |
+|---|---|---|
+| `product-image` | Product cards (prefer `woo-products.json` instead) | Hero, backgrounds |
+| `product-thumbnail` | Product cards | Hero decorations |
+| `hero` | Hero slide backgrounds (CSS `background-image`) | Product cards |
+| `hero-mobile` | Hero at `@media (max-width: 768px)` | Product cards |
+| `hero-decoration` | `.sk-hero-v3__leaf--top/left/right` only, `aria-hidden` | Product cards, content |
+| `hero-product-image` | `.sk-hero-v3__product--1` or `--2` in hero slider | Product cards |
+| `logo` | Header, footer | Anything else |
+| `favicon` | `<link rel="icon">` | Anything else |
+| `cta-background` | CTA strip `background-image` with dark overlay | Product cards |
+| `content-image` | Split sections, lifestyle blocks | Product cards |
+| `font` | `@font-face src` only | `<img>` tags |
+| `uncategorized` | Inspect `alt`/`filename` before using | Assume nothing |
+
+**How to find the right image:**
+1. Product card → `woo-products.json` (not media-library)
+2. Hero leaves/frames → `images-dictionary.json` entries with `type: hero-decoration`
+3. Lifestyle/section background → `media-library.json` filtered by `type: content-image`, check `alt`
+4. Unknown image → search `media-library.json` by `product_slug`, `alt`, or `filename`
+
+---
+
+### `knowledge/images-dictionary.json` — curated UI reference
+
+Human- and AI-readable catalog of **site UI images** (hero, logo, fonts) plus synced product thumbnails. Entries have an `id` string (not numeric).
+
+```json
+{
+  "id": "hero-leaf-top",
+  "url": "https://skintense.be/wp-content/uploads/2026/06/Mask-Group-34.webp",
+  "description": "Decorative botanical leaf — top-center hero frame. ONLY .sk-hero-v3__leaf--top.",
+  "type": "hero-decoration",
+  "format": "webp",
+  "dimensions": "566x162",
+  "used_on": [".sk-hero-v3__leaf--top (all pages)"],
+  "css_token": null,
+  "notes": "aria-hidden=true, alt='' always. Decorative only."
+}
+```
+
+Synced product entries use `id: "wp-media-{id}"` and include `product_slug` + `thumbnail_406`.
+
+For hero/UI work, read `images-dictionary.json`. For product work, read `woo-products.json`.
+
+---
+
+### Legacy sources (secondary)
+
+| File | Status | When to use |
+|---|---|---|
+| `knowledge/products-catalog.json` | Static, may be stale | `best_for`, `key_ingredients`, `used_in_routines` not in woo sync |
+| `knowledge/products-catalog.md` | Static, human-readable | Editorial context, ingredient stories |
+| `knowledge/images-dictionary.md` | Static reference | Image usage rules in prose |
+| `knowledge/routines-catalog.md` | Static | Routine step descriptions, bundle slugs |
+
+Cross-reference legacy files with `woo-products.json` for current prices and image URLs.
+
+---
+
 ## Repository Map
 
 Read the files below for the specific task at hand. Do not read all files — only what the task requires.
 
 | Task | Read these files |
 |---|---|
-| New landing page (any topic) | `knowledge/MASTER.md` → `knowledge/layout-sections.md` → `knowledge/products-catalog.md` → `knowledge/seo-strategy.md` |
+| New landing page (any topic) | `knowledge/MASTER.md` → `knowledge/layout-sections.md` → `knowledge/woo-products.json` → `knowledge/seo-strategy.md` |
 | Writing Dutch copy | `knowledge/brand-identity.md` → `knowledge/seo-strategy.md` |
 | Styling / CSS | `knowledge/typography.md` → `knowledge/color-system.md` → `knowledge/interactive-states.md` |
-| Adding products | `knowledge/products-catalog.md` or `knowledge/products-catalog.json` |
+| Adding products (verified data) | `knowledge/woo-products.json` |
+| Adding products (rich context) | `knowledge/products-catalog.md` |
 | Adding routines | `knowledge/routines-catalog.md` |
-| Adding images | `knowledge/images-dictionary.md` |
+| Adding images | `knowledge/images-dictionary.json` (hero/UI) + `knowledge/woo-products.json` (product images) |
+| Finding a specific image | `knowledge/media-library.json` |
 | Internal links | `knowledge/navigation-links.md` |
 | Meta title / description | `knowledge/seo-strategy.md` |
 | Blog cross-links | `knowledge/blog-articles.md` |
-| Brand pages (ISOV/Corthe/Dermathod) | `knowledge/products-catalog.md` + `knowledge/brand-identity.md` |
+| Brand pages (ISOV/Corthe/Dermathod) | `knowledge/woo-products.json` filtered by `brand` + `knowledge/brand-identity.md` |
 
 ---
 
@@ -146,7 +398,7 @@ Hero slide 1 img: `https://skintense.be/wp-content/uploads/2026/06/Mask-Group-28
 Hero slide 2 img: `https://skintense.be/wp-content/uploads/2026/06/Group-44.webp`
 Hero slide 2 bg:  `https://skintense.be/wp-content/uploads/2026/06/Mask-Group-36.webp`
 Hero slide 2 mob: `https://skintense.be/wp-content/uploads/2026/06/mobile-second.webp`
-Product thumbnail: `https://skintense.be/wp-content/uploads/YYYY/MM/[slug]-406x406.jpg`
+Product thumbnail: read `thumbnail_406` from `woo-products.json` — never guess from slug
 CTA strip bg:     `https://skintense.be/wp-content/uploads/2026/02/ChatGPT-Image-13-feb-2026-17_40_47.png`
 
 ---
@@ -177,18 +429,33 @@ Instagram: @skintense_by_belleline
 
 ```
 knowledge/
-├── MASTER.md              ← Start here — full orientation + boilerplate
-├── brand-identity.md      ← Mission, Eline persona, tone, CTA patterns
-├── typography.md          ← Fonts, weights, type scale, @font-face snippet
-├── color-system.md        ← Every color with use case
-├── interactive-states.md  ← Hover/focus/transition specs for all components
-├── layout-sections.md     ← All section types with annotated HTML examples
-├── navigation-links.md    ← All site URLs + cross-sell strategy
-├── seo-strategy.md        ← Keywords, meta patterns, schema, content gaps
-├── blog-articles.md       ← All 35 Academy posts with keywords + products
-├── products-catalog.md    ← All 84 products by brand/category
-├── products-catalog.json  ← Machine-readable product data
-├── routines-catalog.md    ← All 14 routines
-├── images-dictionary.md   ← All known CDN image URLs
-└── images-dictionary.json ← Machine-readable image data
+├── MASTER.md                  ← Start here — full orientation + boilerplate
+├── brand-identity.md          ← Mission, Eline persona, tone, CTA patterns
+├── typography.md              ← Fonts, weights, type scale, @font-face snippet
+├── color-system.md            ← Every color with use case
+├── interactive-states.md      ← Hover/focus/transition specs for all components
+├── layout-sections.md         ← All section types with annotated HTML examples
+├── navigation-links.md        ← All site URLs + cross-sell strategy
+├── seo-strategy.md            ← Keywords, meta patterns, schema, content gaps
+├── blog-articles.md           ← All 35 Academy posts with keywords + products
+│
+│  ── Synced from WooCommerce/WordPress (run npm run sync) ──
+├── woo-products.json          ← ★ PRIMARY — all products, prices, verified images
+├── product-images-live.json   ← Quick slug → image_url + price lookup
+├── media-library.json         ← All WordPress media with type classification
+├── images-dictionary.json     ← Curated UI images + synced product thumbnails
+│
+│  ── Static / editorial (secondary) ──
+├── products-catalog.md        ← Product stories, ingredients, best_for
+├── products-catalog.json      ← Legacy machine-readable catalog (may be stale)
+├── routines-catalog.md        ← All 14 routines with step descriptions
+└── images-dictionary.md       ← Image usage rules in prose
+```
+
+**Sync scripts** (project root):
+
+```
+sync-woocommerce.js   → woo-products.json + product-images-live.json
+sync-media.js         → media-library.json + images-dictionary.json
+sync-check.js         → credential + connectivity diagnostics
 ```

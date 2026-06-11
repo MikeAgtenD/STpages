@@ -43,11 +43,16 @@
     .sk-section--white { background: var(--sk-white); }
     .sk-eyebrow { font-size: 12px; font-weight: 500; text-transform: uppercase; letter-spacing: 2px; color: var(--sk-green); display: block; margin-bottom: 10px; }
     .sk-btn, .sk-btn-outline, .sk-btn-white, .sk-btn-ghost { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font-family: var(--sk-font-body); font-size: 15px; font-weight: 500; height: 48px; padding: 0 28px; border-radius: 3px; cursor: pointer; text-decoration: none; transition: all 0.3s ease; border: 1.5px solid transparent; white-space: nowrap; line-height: 1; }
-    .sk-btn { background: var(--sk-green); color: #fff; border-color: var(--sk-green); }
-    .sk-btn:hover { background: var(--sk-green-hover); color: #fff; }
-    .sk-btn-outline { background: transparent; color: var(--sk-green); border-color: var(--sk-green); }
-    .sk-btn-outline:hover { background: var(--sk-green); color: #fff; }
-    .sk-btn-white { background: #fff; color: var(--sk-green); border-color: #fff; }
+    .sk-btn { background: var(--sk-green); color: #fff !important; border-color: var(--sk-green); }
+    .sk-btn:hover { background: var(--sk-green-hover); border-color: var(--sk-green-hover); color: #fff !important; }
+    .sk-btn-outline { background: transparent; color: var(--sk-green) !important; border-color: var(--sk-green); }
+    .sk-btn-outline:hover { background: var(--sk-green); border-color: var(--sk-green); color: #fff !important; }
+    .sk-btn-white { background: #fff; color: var(--sk-green) !important; border-color: #fff; }
+    .sk-btn-white:hover { box-shadow: 0 6px 24px rgba(0,0,0,0.14); color: var(--sk-green) !important; }
+    .sk-btn-ghost { background: transparent; color: var(--sk-muted) !important; border-color: var(--sk-border); }
+    .sk-btn-ghost:hover { color: var(--sk-black) !important; border-color: var(--sk-muted); }
+    .sk-btn-outline-white { background: transparent; color: #fff !important; border-color: rgba(255,255,255,0.8); }
+    .sk-btn-outline-white:hover { background: #fff; color: var(--sk-green) !important; }
     .sk-btn-group { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
     .sk-grid { display: grid; gap: 24px; }
     .sk-grid--2 { grid-template-columns: repeat(2, 1fr); }
@@ -79,7 +84,7 @@
     @media (max-width: 768px) { .sk h1 { font-size: 32px; } .sk h2 { font-size: 26px; } .sk-grid--2, .sk-grid--3, .sk-grid--4 { grid-template-columns: 1fr; } .sk-section { padding: 40px 0; } .sk-btn-group { flex-direction: column; align-items: stretch; } }
 
     /* Page-specific */
-    .sk-hero-region { background: var(--sk-white); border-bottom: 3px solid var(--sk-green); padding: 72px 24px; }
+    .sk-hero-region { position: relative; overflow: hidden; background-color: #1a3328; background-image: url('https://skintense.be/wp-content/uploads/2026/06/Mask-Group-36.webp'); background-size: cover; background-position: center; border-bottom: 3px solid var(--sk-green); padding: 72px 24px; }
     .sk-hero-region .sk-container { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
     .sk-hero-region__map { background: var(--sk-bg-mint); border-radius: 8px; padding: 32px; text-align: center; }
     .sk-hero-region__map .province-icon { font-size: 72px; display: block; margin-bottom: 8px; }
@@ -111,18 +116,19 @@
 
   <!-- HERO -->
   <section class="sk-hero-region">
-    <div class="sk-container">
+    <div style="position:absolute;inset:0;background:rgba(26,51,40,0.72);pointer-events:none;" aria-hidden="true"></div>
+    <div class="sk-container" style="position:relative;">
       <div>
-        <span class="sk-eyebrow">Limburg · Skintense</span>
-        <h1>Koreaanse skincare in Limburg — expertise vanuit Belleline Beautysalon in Pelt.</h1>
-        <p style="font-size:17px;max-width:500px;">Skintense is een Belgische webshop opgericht door een Limburgse huidtherapeute. Of je in Hasselt, Genk, Tongeren of ergens anders in de provincie woont — je bestelt online en ontvangt thuis.</p>
+        <span class="sk-eyebrow" style="color:rgba(255,255,255,0.8);">Limburg · Skintense</span>
+        <h1 style="color:#fff;">Koreaanse skincare in Limburg — expertise vanuit Belleline Beautysalon in Pelt.</h1>
+        <p style="font-size:17px;max-width:500px;color:rgba(255,255,255,0.85);">Skintense is een Belgische webshop opgericht door een Limburgse huidtherapeute. Of je in Hasselt, Genk, Tongeren of ergens anders in de provincie woont — je bestelt online en ontvangt thuis.</p>
         <div class="sk-btn-group">
           <a href="https://skintense.be/shop/" class="sk-btn">Webshop bekijken</a>
-          <a href="https://skintense.be/routine-samensteller/" class="sk-btn-outline">Advies op maat vragen</a>
+          <a href="https://skintense.be/routine-samensteller/" class="sk-btn-outline-white">Advies op maat vragen</a>
         </div>
-        <div style="margin-top:20px;font-size:13px;color:var(--sk-muted);">
+        <div style="margin-top:20px;font-size:13px;color:rgba(255,255,255,0.7);">
           📍 Expertise vanuit: Belleline Beautysalon, Astridlaan 242, Pelt ·
-          <a href="tel:+32471196073">+32 471 19 60 73</a>
+          <a href="tel:+32471196073" style="color:rgba(255,255,255,0.9);">+32 471 19 60 73</a>
         </div>
       </div>
       <div class="sk-hero-region__map">
@@ -207,7 +213,7 @@
       <div class="sk-grid sk-grid--4">
         <div class="sk-product-card">
           <div class="sk-product-card__image">
-            <img src="https://skintense.be/wp-content/uploads/2026/06/Mask-Group-34.webp" alt="ISOV Complex AC Bubble Cleanser" loading="lazy">
+            <img src="https://skintense.be/wp-content/uploads/2025/11/complexacbubblecleanser_1024x1024@2x.jpg-406x406.webp" alt="ISOV Complex AC Bubble Cleanser" loading="lazy">
           </div>
           <div class="sk-product-card__body">
             <span class="sk-product-card__brand">ISOV</span>
@@ -221,43 +227,43 @@
 
         <div class="sk-product-card">
           <div class="sk-product-card__image">
-            <img src="https://skintense.be/wp-content/uploads/2026/06/Mask-Group-28.webp" alt="ISOV Low pH Foam Cleanser" loading="lazy">
+            <img src="https://skintense.be/wp-content/uploads/2026/02/skin-hydration-kit-1-406x406.avif" alt="Skin Hydration Essential Kit" loading="lazy">
           </div>
           <div class="sk-product-card__body">
             <span class="sk-product-card__brand">ISOV</span>
-            <span class="sk-product-card__name"><a href="https://skintense.be/product/low-ph-foam-cleanser/">Low pH Foam Cleanser</a></span>
-            <div class="sk-product-card__price"><span class="current">Zie webshop</span></div>
-          </div>
-          <div class="sk-product-card__footer">
-            <a href="https://skintense.be/product/low-ph-foam-cleanser/" class="sk-btn">Bekijk product</a>
-          </div>
-        </div>
-
-        <div class="sk-product-card">
-          <div class="sk-product-card__image">
-            <img src="https://skintense.be/wp-content/uploads/2026/06/Mask-Group-32.webp" alt="Corthe Doux Nettoyant" loading="lazy">
-          </div>
-          <div class="sk-product-card__body">
-            <span class="sk-product-card__brand">Corthe</span>
-            <span class="sk-product-card__name"><a href="https://skintense.be/product/doux-nettoyant/">Doux Nettoyant</a></span>
+            <span class="sk-product-card__name"><a href="https://skintense.be/product/skin-hydration-essential-kit/">Skin Hydration Essential Kit</a></span>
             <div class="sk-product-card__price"><span class="current">€34,99</span></div>
           </div>
           <div class="sk-product-card__footer">
-            <a href="https://skintense.be/product/doux-nettoyant/" class="sk-btn">Bekijk product</a>
+            <a href="https://skintense.be/product/skin-hydration-essential-kit/" class="sk-btn">Bekijk product</a>
           </div>
         </div>
 
         <div class="sk-product-card">
           <div class="sk-product-card__image">
-            <img src="https://skintense.be/wp-content/uploads/2026/06/Mask-Group-36.webp" alt="ISOV Creamy Wash" loading="lazy">
+            <img src="https://skintense.be/wp-content/uploads/2026/02/CENTELLA-TC-CREAM-406x406.jpg" alt="Corthe Centella TC Cream" loading="lazy">
+          </div>
+          <div class="sk-product-card__body">
+            <span class="sk-product-card__brand">Corthe</span>
+            <span class="sk-product-card__name"><a href="https://skintense.be/product/7795/">Centella TC Cream</a></span>
+            <div class="sk-product-card__price"><span class="current">€44,99</span></div>
+          </div>
+          <div class="sk-product-card__footer">
+            <a href="https://skintense.be/product/7795/" class="sk-btn">Bekijk product</a>
+          </div>
+        </div>
+
+        <div class="sk-product-card">
+          <div class="sk-product-card__image">
+            <img src="https://skintense.be/wp-content/uploads/2026/02/IMG_8993-406x406.avif" alt="ISOV HD Serum Premium Edition" loading="lazy">
           </div>
           <div class="sk-product-card__body">
             <span class="sk-product-card__brand">ISOV</span>
-            <span class="sk-product-card__name"><a href="https://skintense.be/product/creamy-wash/">Creamy Wash</a></span>
-            <div class="sk-product-card__price"><span class="current">Zie webshop</span></div>
+            <span class="sk-product-card__name"><a href="https://skintense.be/product/hd-serum-premium-edition/">HD Serum Premium Edition</a></span>
+            <div class="sk-product-card__price"><span class="current">€69,99</span></div>
           </div>
           <div class="sk-product-card__footer">
-            <a href="https://skintense.be/product/creamy-wash/" class="sk-btn">Bekijk product</a>
+            <a href="https://skintense.be/product/hd-serum-premium-edition/" class="sk-btn">Bekijk product</a>
           </div>
         </div>
       </div>

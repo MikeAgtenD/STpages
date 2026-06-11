@@ -42,11 +42,14 @@
 .sk-eyebrow{font-size:12px;font-weight:500;text-transform:uppercase;letter-spacing:2px;color:var(--sk-green);display:block;margin-bottom:10px}
 .sk-btn,.sk-btn-outline,.sk-btn-white,.sk-btn-outline-white{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:var(--sk-font-body);font-size:15px;font-weight:500;height:48px;padding:0 28px;border-radius:3px;cursor:pointer;text-decoration:none!important;transition:all .3s ease;border:1.5px solid transparent;white-space:nowrap;line-height:1}
 .sk-btn{background:var(--sk-green);color:#fff!important;border-color:var(--sk-green)}
-.sk-btn:hover{background:var(--sk-green-hover);color:#fff!important}
+.sk-btn:hover{background:var(--sk-green-hover);border-color:var(--sk-green-hover);color:#fff!important}
 .sk-btn-outline{background:transparent;color:var(--sk-green)!important;border-color:var(--sk-green)}
-.sk-btn-outline:hover{background:var(--sk-green);color:#fff!important}
+.sk-btn-outline:hover{background:var(--sk-green);border-color:var(--sk-green);color:#fff!important}
 .sk-btn-white{background:#fff;color:var(--sk-green)!important;border-color:#fff}
-.sk-btn-outline-white{background:transparent;color:#fff!important;border-color:#fff}
+.sk-btn-white:hover{box-shadow:0 6px 24px rgba(0,0,0,0.14);color:var(--sk-green)!important}
+.sk-btn-ghost{background:transparent;color:var(--sk-muted)!important;border-color:var(--sk-border)}
+.sk-btn-ghost:hover{color:var(--sk-black)!important;border-color:var(--sk-muted)}
+.sk-btn-outline-white{background:transparent;color:#fff!important;border-color:rgba(255,255,255,0.8)}
 .sk-btn-outline-white:hover{background:#fff;color:var(--sk-green)!important}
 .sk-btn-group{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 .sk-grid{display:grid;gap:24px}
@@ -83,10 +86,10 @@
 .sk-page-footer a{color:var(--sk-green)!important;text-decoration:underline}
 
 /* Hero compact */
-.sk-hero-porie{background:var(--sk-bg-light);padding:56px 0;border-bottom:1px solid var(--sk-border)}
+.sk-hero-porie{position:relative;overflow:hidden;background-color:#1a3328;background-image:url('https://skintense.be/wp-content/uploads/2026/06/Mask-Group-36.webp');background-size:cover;background-position:center;padding:56px 0}
 .sk-hero-porie__inner{display:grid;grid-template-columns:2fr 1fr;gap:48px;align-items:center}
-.sk-hero-porie h1{margin-bottom:14px}
-.sk-hero-porie p{font-size:16px;color:var(--sk-body);margin-bottom:24px;max-width:560px}
+.sk-hero-porie h1{color:#fff;margin-bottom:14px}
+.sk-hero-porie p{font-size:16px;color:rgba(255,255,255,.85);margin-bottom:24px;max-width:560px}
 .sk-hero-porie__badge{background:var(--sk-bg-mint);border:1px solid rgba(76,175,124,.3);border-radius:5px;padding:24px;text-align:center}
 .sk-hero-porie__badge-label{font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:1px;color:var(--sk-muted);display:block;margin-bottom:8px}
 .sk-hero-porie__badge-text{font-family:var(--sk-font-heading);font-size:24px;color:var(--sk-black);line-height:1.3;margin-bottom:8px}
@@ -114,15 +117,16 @@
 
 <!-- HERO COMPACT -->
 <section class="sk-hero-porie">
+  <div style="position:absolute;inset:0;background:rgba(26,51,40,0.72);pointer-events:none;" aria-hidden="true"></div>
   <div class="sk-container">
     <div class="sk-hero-porie__inner">
       <div>
-        <span class="sk-eyebrow">Skintense — Huidprobleem</span>
+        <span class="sk-eyebrow" style="color:rgba(255,255,255,.8)">Skintense — Huidprobleem</span>
         <h1>Grotere poriën kleiner maken is een mythe — ze verfijnen is de realiteit.</h1>
         <p>Je kan de grootte van je poriën niet permanent veranderen. Maar je kan ze wél minder zichtbaar maken, verstoppingen voorkomen en de huidtextuur verfijnen.</p>
         <div class="sk-btn-group">
           <a href="https://skintense.be/product/acne-routine/" class="sk-btn">Bekijk de acne routine</a>
-          <a href="https://skintense.be/routine-samensteller/" class="sk-btn-outline">Stel mijn routine samen</a>
+          <a href="https://skintense.be/routine-samensteller/" class="sk-btn-outline-white">Stel mijn routine samen</a>
         </div>
       </div>
       <div class="sk-hero-porie__badge">
@@ -182,7 +186,35 @@
     <div class="sk-grid sk-grid--4">
       <div class="sk-product-card">
         <div class="sk-product-card__image">
-          <img src="https://skintense.be/wp-content/uploads/2026/06/Mask-Group-34.webp" alt="ISOV Complex AC Bubble Cleanser" loading="lazy">
+          <img src="https://skintense.be/wp-content/uploads/2026/02/radiance-peeling-pad-406x406.avif" alt="ISOV Radiance LHA Peel Pad 30 stuks" loading="lazy">
+        </div>
+        <div class="sk-product-card__body">
+          <span class="sk-product-card__brand">ISOV</span>
+          <p class="sk-product-card__name"><a href="https://skintense.be/product/radiance-lha-peel-pad-30-stuks/">Radiance LHA Peel Pad 30 stuks</a></p>
+          <p class="sk-product-card__desc">LHA peeling pads die dode huidcellen verwijderen en poriën verfijnen</p>
+          <div class="sk-product-card__price"><span class="current">€52,99</span></div>
+        </div>
+        <div class="sk-product-card__footer">
+          <a href="https://skintense.be/product/radiance-lha-peel-pad-30-stuks/" class="sk-btn">Bekijk product</a>
+        </div>
+      </div>
+      <div class="sk-product-card">
+        <div class="sk-product-card__image">
+          <img src="https://skintense.be/wp-content/uploads/2026/02/Smart-Form-1-406x406.jpg" alt="ISOV Smart Form Peeling Deep Cleanser" loading="lazy">
+        </div>
+        <div class="sk-product-card__body">
+          <span class="sk-product-card__brand">ISOV</span>
+          <p class="sk-product-card__name"><a href="https://skintense.be/product/smart-form-peeling-deep-cleanser/">Smart Form Peeling Deep Cleanser</a></p>
+          <p class="sk-product-card__desc">Diep reinigende peeling formule die poriën grondig vrijmaakt en textuur verfijnt</p>
+          <div class="sk-product-card__price"><span class="current">€51,99</span></div>
+        </div>
+        <div class="sk-product-card__footer">
+          <a href="https://skintense.be/product/smart-form-peeling-deep-cleanser/" class="sk-btn">Bekijk product</a>
+        </div>
+      </div>
+      <div class="sk-product-card">
+        <div class="sk-product-card__image">
+          <img src="https://skintense.be/wp-content/uploads/2025/11/complexacbubblecleanser_1024x1024@2x.jpg-406x406.webp" alt="ISOV Complex AC Bubble Cleanser" loading="lazy">
         </div>
         <div class="sk-product-card__body">
           <span class="sk-product-card__brand">ISOV</span>
@@ -196,44 +228,16 @@
       </div>
       <div class="sk-product-card">
         <div class="sk-product-card__image">
-          <img src="https://skintense.be/wp-content/uploads/2026/06/Mask-Group-28.webp" alt="ISOV Low pH Foam Cleanser" loading="lazy">
+          <img src="https://skintense.be/wp-content/uploads/2026/02/SKIN-HYDRATION-MOISTURE-GEL-TONER-406x406.jpg" alt="ISOV Skin Hydration Moisture Gel Toner" loading="lazy">
         </div>
         <div class="sk-product-card__body">
           <span class="sk-product-card__brand">ISOV</span>
-          <p class="sk-product-card__name"><a href="https://skintense.be/product/low-ph-foam-cleanser/">Low pH Foam Cleanser</a></p>
-          <p class="sk-product-card__desc">Schuimreiniger op lage pH — bereidt de huid voor op maximale opname van porie-verfijnende serums</p>
-          <div class="sk-product-card__price"><span class="current">Bekijk prijs</span></div>
+          <p class="sk-product-card__name"><a href="https://skintense.be/product/skin-hydration-moisture-gel-toner/">Skin Hydration Moisture Gel Toner</a></p>
+          <p class="sk-product-card__desc">Gel toner die de huid hydrateert en de porie-zichtbaarheid vermindert</p>
+          <div class="sk-product-card__price"><span class="current">€44,99</span></div>
         </div>
         <div class="sk-product-card__footer">
-          <a href="https://skintense.be/product/low-ph-foam-cleanser/" class="sk-btn">Bekijk product</a>
-        </div>
-      </div>
-      <div class="sk-product-card">
-        <div class="sk-product-card__image">
-          <img src="https://skintense.be/wp-content/uploads/2026/06/Mask-Group-30.webp" alt="Corthe Dermo Pure Cleansing Foam" loading="lazy">
-        </div>
-        <div class="sk-product-card__body">
-          <span class="sk-product-card__brand">Corthe</span>
-          <p class="sk-product-card__name"><a href="https://skintense.be/product/dermo-pure-cleansing-foam/">Dermo Pure Cleansing Foam</a></p>
-          <p class="sk-product-card__desc">Purifying schuimreiniger voor vette huid met zichtbare poriën</p>
-          <div class="sk-product-card__price"><span class="current">€26,99</span></div>
-        </div>
-        <div class="sk-product-card__footer">
-          <a href="https://skintense.be/product/dermo-pure-cleansing-foam/" class="sk-btn">Bekijk product</a>
-        </div>
-      </div>
-      <div class="sk-product-card">
-        <div class="sk-product-card__image">
-          <img src="https://skintense.be/wp-content/uploads/2026/06/Mask-Group-32.webp" alt="Corthe Doux Nettoyant" loading="lazy">
-        </div>
-        <div class="sk-product-card__body">
-          <span class="sk-product-card__brand">Corthe</span>
-          <p class="sk-product-card__name"><a href="https://skintense.be/product/doux-nettoyant/">Doux Nettoyant</a></p>
-          <p class="sk-product-card__desc">Zachte dagelijkse reiniger als alternatief bij gevoelige huid met zichtbare poriën</p>
-          <div class="sk-product-card__price"><span class="current">€34,99</span></div>
-        </div>
-        <div class="sk-product-card__footer">
-          <a href="https://skintense.be/product/doux-nettoyant/" class="sk-btn">Bekijk product</a>
+          <a href="https://skintense.be/product/skin-hydration-moisture-gel-toner/" class="sk-btn">Bekijk product</a>
         </div>
       </div>
     </div>

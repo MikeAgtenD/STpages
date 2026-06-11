@@ -46,18 +46,23 @@
     .sk-section--mint { background: var(--sk-bg-mint); }
     .sk-section--white { background: var(--sk-white); }
     .sk-eyebrow { font-size: 12px; font-weight: 500; text-transform: uppercase; letter-spacing: 2px; color: var(--sk-green); display: block; margin-bottom: 10px; }
-    .sk-btn, .sk-btn-outline, .sk-btn-white, .sk-btn-ghost {
+    .sk-btn, .sk-btn-outline, .sk-btn-white, .sk-btn-ghost, .sk-btn-outline-white {
       display: inline-flex; align-items: center; justify-content: center; gap: 8px;
       font-family: var(--sk-font-body); font-size: 15px; font-weight: 500;
       height: 48px; padding: 0 28px; border-radius: 3px; cursor: pointer;
       text-decoration: none; transition: all 0.3s ease;
       border: 1.5px solid transparent; white-space: nowrap; line-height: 1;
     }
-    .sk-btn { background: var(--sk-green); color: #fff; border-color: var(--sk-green); }
-    .sk-btn:hover { background: var(--sk-green-hover); color: #fff; }
-    .sk-btn-outline { background: transparent; color: var(--sk-green); border-color: var(--sk-green); }
-    .sk-btn-outline:hover { background: var(--sk-green); color: #fff; }
-    .sk-btn-white { background: #fff; color: var(--sk-green); border-color: #fff; }
+    .sk-btn { background: var(--sk-green); color: #fff !important; border-color: var(--sk-green); }
+    .sk-btn:hover { background: var(--sk-green-hover); border-color: var(--sk-green-hover); color: #fff !important; }
+    .sk-btn-outline { background: transparent; color: var(--sk-green) !important; border-color: var(--sk-green); }
+    .sk-btn-outline:hover { background: var(--sk-green); border-color: var(--sk-green); color: #fff !important; }
+    .sk-btn-white { background: #fff; color: var(--sk-green) !important; border-color: #fff; }
+    .sk-btn-white:hover { box-shadow: 0 6px 24px rgba(0,0,0,0.14); color: var(--sk-green) !important; }
+    .sk-btn-ghost { background: transparent; color: var(--sk-muted) !important; border-color: var(--sk-border); }
+    .sk-btn-ghost:hover { color: var(--sk-black) !important; border-color: var(--sk-muted); }
+    .sk-btn-outline-white { background: transparent; color: #fff !important; border-color: rgba(255,255,255,0.8); }
+    .sk-btn-outline-white:hover { background: #fff; color: var(--sk-green) !important; }
     .sk-btn-group { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
     .sk-grid { display: grid; gap: 24px; }
     .sk-grid--4 { grid-template-columns: repeat(4, 1fr); }
@@ -86,10 +91,16 @@
 
     /* Page-specific — frisse lente, brightening, glow */
     .sk-hero-lente {
-      background: linear-gradient(160deg, #F0FAF5 0%, #D8F2E5 50%, #EEF8F3 100%);
+      position: relative; overflow: hidden;
+      background-color: #1a3328;
+      background-image: url('https://skintense.be/wp-content/uploads/2026/06/Mask-Group-36.webp');
+      background-size: cover; background-position: center;
       padding: 80px 0 64px;
     }
     .sk-hero-lente__layout { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+    .sk-hero-lente h1 { color: #fff; }
+    .sk-hero-lente p { color: rgba(255,255,255,0.85); }
+    .sk-hero-lente .sk-eyebrow { color: rgba(255,255,255,0.8); }
     .sk-spring-checklist {
       background: var(--sk-white); border: 1px solid var(--sk-border);
       border-radius: 8px; padding: 28px;
@@ -145,20 +156,21 @@
 
   <!-- HERO -->
   <section class="sk-hero-lente">
-    <div class="sk-container">
+    <div style="position:absolute;inset:0;background:rgba(26,51,40,0.72);pointer-events:none;" aria-hidden="true"></div>
+    <div class="sk-container" style="position:relative;z-index:1;">
       <div class="sk-hero-lente__layout">
         <div>
-          <div style="display:inline-flex; align-items:center; gap:8px; background:rgba(76,175,124,0.1); border:1px solid rgba(76,175,124,0.25); border-radius:24px; padding:6px 16px; font-size:13px; color:var(--sk-green-forest); margin-bottom:20px;">
+          <div style="display:inline-flex; align-items:center; gap:8px; background:rgba(255,255,255,0.1); border:1px solid rgba(255,255,255,0.2); border-radius:24px; padding:6px 16px; font-size:13px; color:rgba(255,255,255,0.85); margin-bottom:20px;">
             🌱 Lente editie
           </div>
           <span class="sk-eyebrow">Seizoensroutine — Glow</span>
           <h1>Lente betekent:<br>reset. Voor je<br>huid ook.</h1>
-          <p style="font-size:17px; max-width:460px; color:var(--sk-body); margin-bottom:28px;">
+          <p style="font-size:17px; max-width:460px; margin-bottom:28px;">
             Na een lange winter is je huid toe aan verfrissing. Milde exfoliatie, brightening actieve ingrediënten en een goede SPF om die nieuwe glow te beschermen.
           </p>
           <div class="sk-btn-group">
             <a href="https://skintense.be/product-category/huidverzorging/serums/" class="sk-btn">Bekijk brightening serums</a>
-            <a href="https://skintense.be/routine-samensteller/" class="sk-btn-outline">Stel mijn routine samen</a>
+            <a href="https://skintense.be/routine-samensteller/" class="sk-btn-outline-white">Stel mijn routine samen</a>
           </div>
         </div>
         <div class="sk-spring-checklist">
@@ -270,54 +282,54 @@
       <div class="sk-grid sk-grid--4">
         <div class="sk-product-card">
           <div class="sk-product-card__image">
-            <img src="https://skintense.be/wp-content/uploads/2026/06/Mask-Group-28.webp" alt="ISOV Low pH Foam Cleanser" loading="lazy">
+            <img src="https://skintense.be/wp-content/uploads/2026/02/MULTI-VITAMIN-C-HD-SERUM1-406x406.jpg" alt="Multi Vitamin C HD Serum" loading="lazy">
           </div>
           <div class="sk-product-card__body">
             <span class="sk-product-card__brand">ISOV</span>
-            <span class="sk-product-card__name"><a href="https://skintense.be/product/low-ph-foam-cleanser/">Low pH Foam Cleanser</a></span>
-            <div class="sk-product-card__price"><span class="current">Bekijk prijs</span></div>
+            <span class="sk-product-card__name"><a href="https://skintense.be/product/multi-vitamin-c-hd-serum/">Multi Vitamin C HD Serum</a></span>
+            <div class="sk-product-card__price"><span class="current">€99,50</span></div>
           </div>
           <div class="sk-product-card__footer">
-            <a href="https://skintense.be/product/low-ph-foam-cleanser/" class="sk-btn">Bekijken</a>
+            <a href="https://skintense.be/product/multi-vitamin-c-hd-serum/" class="sk-btn">Bekijken</a>
           </div>
         </div>
         <div class="sk-product-card">
           <div class="sk-product-card__image">
-            <img src="https://skintense.be/wp-content/uploads/2026/06/Group-44.webp" alt="ISOV Cleansing Oil" loading="lazy">
+            <img src="https://skintense.be/wp-content/uploads/2026/02/SKIN-BRIGHTENING-ACT-SERUM1-406x406.jpg" alt="Skin Brightening Act Serum" loading="lazy">
           </div>
           <div class="sk-product-card__body">
             <span class="sk-product-card__brand">ISOV</span>
-            <span class="sk-product-card__name"><a href="https://skintense.be/product/cleansing-oil/">Cleansing Oil</a></span>
-            <div class="sk-product-card__price"><span class="current">Bekijk prijs</span></div>
+            <span class="sk-product-card__name"><a href="https://skintense.be/product/skin-brightening-act-serum/">Skin Brightening Act Serum</a></span>
+            <div class="sk-product-card__price"><span class="current">€99,50</span></div>
           </div>
           <div class="sk-product-card__footer">
-            <a href="https://skintense.be/product/cleansing-oil/" class="sk-btn">Bekijken</a>
+            <a href="https://skintense.be/product/skin-brightening-act-serum/" class="sk-btn">Bekijken</a>
           </div>
         </div>
         <div class="sk-product-card">
           <div class="sk-product-card__image">
-            <img src="https://skintense.be/wp-content/uploads/2026/06/Mask-Group-32.webp" alt="Corthe Doux Nettoyant" loading="lazy">
+            <img src="https://skintense.be/wp-content/uploads/2026/02/radiance-peeling-pad-406x406.avif" alt="Radiance LHA Peel Pad 30 stuks" loading="lazy">
           </div>
           <div class="sk-product-card__body">
-            <span class="sk-product-card__brand">Corthe</span>
-            <span class="sk-product-card__name"><a href="https://skintense.be/product/doux-nettoyant/">Doux Nettoyant</a></span>
-            <div class="sk-product-card__price"><span class="current">€34,99</span></div>
+            <span class="sk-product-card__brand">ISOV</span>
+            <span class="sk-product-card__name"><a href="https://skintense.be/product/radiance-lha-peel-pad-30-stuks/">Radiance LHA Peel Pad 30 stuks</a></span>
+            <div class="sk-product-card__price"><span class="current">€52,99</span></div>
           </div>
           <div class="sk-product-card__footer">
-            <a href="https://skintense.be/product/doux-nettoyant/" class="sk-btn">Bekijken</a>
+            <a href="https://skintense.be/product/radiance-lha-peel-pad-30-stuks/" class="sk-btn">Bekijken</a>
           </div>
         </div>
         <div class="sk-product-card">
           <div class="sk-product-card__image">
-            <img src="https://skintense.be/wp-content/uploads/2026/06/Mask-Group-34.webp" alt="ISOV Complex AC Bubble Cleanser" loading="lazy">
+            <img src="https://skintense.be/wp-content/uploads/2026/02/MESO-C-CREAM-1-1-406x406.jpg" alt="Meso C Cream" loading="lazy">
           </div>
           <div class="sk-product-card__body">
             <span class="sk-product-card__brand">ISOV</span>
-            <span class="sk-product-card__name"><a href="https://skintense.be/product/complex-ac-bubble-cleanser/">Complex AC Bubble Cleanser</a></span>
-            <div class="sk-product-card__price"><span class="current">€51,99</span></div>
+            <span class="sk-product-card__name"><a href="https://skintense.be/product/meso-c-cream/">Meso C Cream</a></span>
+            <div class="sk-product-card__price"><span class="current">€67,99</span></div>
           </div>
           <div class="sk-product-card__footer">
-            <a href="https://skintense.be/product/complex-ac-bubble-cleanser/" class="sk-btn">Bekijken</a>
+            <a href="https://skintense.be/product/meso-c-cream/" class="sk-btn">Bekijken</a>
           </div>
         </div>
       </div>

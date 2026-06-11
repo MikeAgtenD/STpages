@@ -77,6 +77,15 @@ function extractMetaDescription(html) {
   return m ? m[1].trim() : null;
 }
 
+function extractFocusKeyword(html) {
+  const m = html.match(/Target:\s*(.+)/i);
+  if (m) {
+    const first = m[1].split('|')[0].trim();
+    if (first) return first;
+  }
+  return null;
+}
+
 /**
  * Extracts everything inside <body>…</body>.
  * If no <body> tag is found, returns the full HTML as-is.
@@ -111,10 +120,10 @@ async function findPageBySlug(slug) {
   return pages.length > 0 ? pages[0] : null;
 }
 
-async function createPage(slug, title, content, status) {
+async function createPage(slug, title, content, status, meta) {
   const res = await wpFetch('/pages', {
     method: 'POST',
-    body: JSON.stringify({ slug, title, content, status }),
+    body: JSON.stringify({ slug, title, content, status, template: 'elementor_canvas', meta }),
   });
   if (!res.ok) {
     const text = await res.text();
@@ -123,10 +132,10 @@ async function createPage(slug, title, content, status) {
   return res.json();
 }
 
-async function updatePage(id, title, content, status) {
+async function updatePage(id, title, content, status, meta) {
   const res = await wpFetch(`/pages/${id}`, {
     method: 'POST',
-    body: JSON.stringify({ title, content, status }),
+    body: JSON.stringify({ title, content, status, template: 'elementor_canvas', meta }),
   });
   if (!res.ok) {
     const text = await res.text();
@@ -151,7 +160,11 @@ function findHtmlFiles(dir, results = []) {
 }
 
 function slugFromPath(filePath) {
-  return path.basename(filePath, '.html');
+  const base = path.basename(filePath, '.html');
+  if (base === 'index') {
+    return path.basename(path.dirname(filePath));
+  }
+  return base;
 }
 
 // ─── Main ─────────────────────────────────────────────────────────────────────
@@ -181,11 +194,18 @@ async function main() {
     const html = fs.readFileSync(filePath, 'utf8');
     const title = extractTitle(html) || slug;
     const content = extractBody(html);
+    const metaDesc = extractMetaDescription(html);
+    const focusKw = extractFocusKeyword(html);
+
+    const meta = {};
+    if (title) meta.rank_math_title = title;
+    if (metaDesc) meta.rank_math_description = metaDesc;
+    if (focusKw) meta.rank_math_focus_keyword = focusKw;
 
     process.stdout.write(`  • ${slug} … `);
 
     if (DRY_RUN) {
-      console.log(`[dry-run] title="${title}"`);
+      console.log(`[dry-run] title="${title}" kw="${focusKw || ''}"`);
       continue;
     }
 
@@ -193,11 +213,11 @@ async function main() {
       const existing = await findPageBySlug(slug);
 
       if (existing) {
-        await updatePage(existing.id, title, content, WP_STATUS);
+        await updatePage(existing.id, title, content, WP_STATUS, meta);
         console.log(`updated  (id=${existing.id})`);
         results.updated.push(slug);
       } else {
-        const created = await createPage(slug, title, content, WP_STATUS);
+        const created = await createPage(slug, title, content, WP_STATUS, meta);
         console.log(`created  (id=${created.id})`);
         results.created.push(slug);
       }

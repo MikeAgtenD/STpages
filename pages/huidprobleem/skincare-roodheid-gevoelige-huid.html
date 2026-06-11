@@ -42,13 +42,20 @@
 .sk-eyebrow{font-size:12px;font-weight:500;text-transform:uppercase;letter-spacing:2px;color:var(--sk-green);display:block;margin-bottom:10px}
 .sk-btn,.sk-btn-outline,.sk-btn-white,.sk-btn-outline-white{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:var(--sk-font-body);font-size:15px;font-weight:500;height:48px;padding:0 28px;border-radius:3px;cursor:pointer;text-decoration:none!important;transition:all .3s ease;border:1.5px solid transparent;white-space:nowrap;line-height:1}
 .sk-btn{background:var(--sk-green);color:#fff!important;border-color:var(--sk-green)}
-.sk-btn:hover{background:var(--sk-green-hover);color:#fff!important}
+.sk-btn:hover{background:var(--sk-green-hover);border-color:var(--sk-green-hover);color:#fff!important}
 .sk-btn-outline{background:transparent;color:var(--sk-green)!important;border-color:var(--sk-green)}
-.sk-btn-outline:hover{background:var(--sk-green);color:#fff!important}
+.sk-btn-outline:hover{background:var(--sk-green);border-color:var(--sk-green);color:#fff!important}
+.sk-btn-white{background:#fff;color:var(--sk-green)!important;border-color:#fff}
+.sk-btn-white:hover{box-shadow:0 6px 24px rgba(0,0,0,0.14);color:var(--sk-green)!important}
+.sk-btn-ghost{background:transparent;color:var(--sk-muted)!important;border-color:var(--sk-border)}
+.sk-btn-ghost:hover{color:var(--sk-black)!important;border-color:var(--sk-muted)}
+.sk-btn-outline-white{background:transparent;color:#fff!important;border-color:rgba(255,255,255,0.8)}
+.sk-btn-outline-white:hover{background:#fff;color:var(--sk-green)!important}
 .sk-btn-group{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 .sk-grid{display:grid;gap:24px}
 .sk-grid--2{grid-template-columns:repeat(2,1fr)}
 .sk-grid--3{grid-template-columns:repeat(3,1fr)}
+.sk-grid--4{grid-template-columns:repeat(4,1fr)}
 .sk-product-card{background:#fff;border:1px solid var(--sk-border);border-radius:5px;overflow:hidden;transition:box-shadow .3s,transform .3s;display:flex;flex-direction:column}
 .sk-product-card:hover{box-shadow:var(--sk-shadow-hover);transform:translateY(-2px)}
 .sk-product-card__image{position:relative;aspect-ratio:1/1;overflow:hidden;background:var(--sk-bg-light)}
@@ -78,10 +85,10 @@
 .sk-page-footer a{color:var(--sk-green)!important;text-decoration:underline}
 
 /* Hero licht/mint */
-.sk-hero-rood{background:linear-gradient(135deg,#EEF8F3 0%,#F5FFF9 100%);padding:72px 0;border-bottom:1px solid var(--sk-border)}
+.sk-hero-rood{position:relative;overflow:hidden;background-color:#1a3328;background-image:url('https://skintense.be/wp-content/uploads/2026/06/Mask-Group-36.webp');background-size:cover;background-position:center;padding:72px 0}
 .sk-hero-rood__inner{max-width:700px}
-.sk-hero-rood h1{margin-bottom:16px}
-.sk-hero-rood p{font-size:17px;color:var(--sk-body);margin-bottom:28px;max-width:560px}
+.sk-hero-rood h1{color:#fff;margin-bottom:16px}
+.sk-hero-rood p{font-size:17px;color:rgba(255,255,255,.85);margin-bottom:28px;max-width:560px}
 
 /* Herkenningsblok */
 .sk-herken-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px}
@@ -93,7 +100,7 @@
 
 @media(max-width:768px){
   .sk h1{font-size:30px}.sk h2{font-size:24px}
-  .sk-grid--2,.sk-grid--3{grid-template-columns:1fr}
+  .sk-grid--2,.sk-grid--3,.sk-grid--4{grid-template-columns:1fr}
   .sk-section{padding:40px 0}
   .sk-btn-group{flex-direction:column;align-items:stretch}
   .sk-hero-rood{padding:48px 0}
@@ -105,14 +112,15 @@
 
 <!-- HERO -->
 <section class="sk-hero-rood">
+  <div style="position:absolute;inset:0;background:rgba(26,51,40,0.72);pointer-events:none;" aria-hidden="true"></div>
   <div class="sk-container">
     <div class="sk-hero-rood__inner">
-      <span class="sk-eyebrow">Skintense — Huidprobleem</span>
+      <span class="sk-eyebrow" style="color:rgba(255,255,255,.8)">Skintense — Huidprobleem</span>
       <h1>Roodheid vraagt rust, geen agressieve aanpak.</h1>
       <p>Een gevoelige huid reageert sneller — op temperatuur, stress, verkeerde producten. De oplossing begint niet met meer, maar met minder en beter.</p>
       <div class="sk-btn-group">
         <a href="https://skintense.be/product/kalmerende-routine/" class="sk-btn">Bekijk de kalmerende routine</a>
-        <a href="https://skintense.be/contacteer-ons/" class="sk-btn-outline">Vraag advies aan Eline</a>
+        <a href="https://skintense.be/contacteer-ons/" class="sk-btn-outline-white">Vraag advies aan Eline</a>
       </div>
     </div>
   </div>
@@ -161,47 +169,61 @@
       <h2>Minder is meer — 3 producten om mee te beginnen</h2>
       <p>Geen lange lijst. Start met een goede reiniger en bouw van daaruit verder.</p>
     </div>
-    <div class="sk-grid sk-grid--3">
+    <div class="sk-grid sk-grid--4">
       <div class="sk-product-card">
         <div class="sk-product-card__image">
-          <img src="https://skintense.be/wp-content/uploads/2026/06/Mask-Group-32.webp" alt="Corthe Doux Nettoyant" loading="lazy">
+          <img src="https://skintense.be/wp-content/uploads/2026/02/CENTELLA-TC-CREAM-406x406.jpg" alt="ISOV Centella TC Cream" loading="lazy">
+        </div>
+        <div class="sk-product-card__body">
+          <span class="sk-product-card__brand">ISOV</span>
+          <p class="sk-product-card__name"><a href="https://skintense.be/product/7795/">Centella TC Cream</a></p>
+          <p class="sk-product-card__desc">Kalmerende crème met centella asiatica die roodheid verlicht en de huidbarrière versterkt</p>
+          <div class="sk-product-card__price"><span class="current">€44,99</span></div>
+        </div>
+        <div class="sk-product-card__footer">
+          <a href="https://skintense.be/product/7795/" class="sk-btn">Bekijk product</a>
+        </div>
+      </div>
+      <div class="sk-product-card">
+        <div class="sk-product-card__image">
+          <img src="https://skintense.be/wp-content/uploads/2026/02/cica-ampoule-1-406x406.jpeg" alt="Corthe Dermo Sensitive Cica Ampoule" loading="lazy">
         </div>
         <div class="sk-product-card__body">
           <span class="sk-product-card__brand">Corthe</span>
-          <p class="sk-product-card__name"><a href="https://skintense.be/product/doux-nettoyant/">Doux Nettoyant</a></p>
-          <p class="sk-product-card__desc">Ultra zachte, parfumvrije reiniger — ideaal als eerste stap voor een gevoelige huid</p>
-          <div class="sk-product-card__price"><span class="current">€34,99</span></div>
+          <p class="sk-product-card__name"><a href="https://skintense.be/product/dermo-sensitive-cica-ampoule/">Dermo Sensitive Cica Ampoule</a></p>
+          <p class="sk-product-card__desc">Kalmerende cica ampule voor gevoelige, reactieve huid met neiging tot roodheid</p>
+          <div class="sk-product-card__price"><span class="current">€50,50</span></div>
         </div>
         <div class="sk-product-card__footer">
-          <a href="https://skintense.be/product/doux-nettoyant/" class="sk-btn">Bekijk product</a>
+          <a href="https://skintense.be/product/dermo-sensitive-cica-ampoule/" class="sk-btn">Bekijk product</a>
         </div>
       </div>
       <div class="sk-product-card">
         <div class="sk-product-card__image">
-          <img src="https://skintense.be/wp-content/uploads/2026/06/Mask-Group-36.webp" alt="ISOV Creamy Wash" loading="lazy">
+          <img src="https://skintense.be/wp-content/uploads/2026/02/BG_Skin-Hydration-Azulene-Toner-406x406.jpg" alt="ISOV Skin Hydration Azulene Toner" loading="lazy">
         </div>
         <div class="sk-product-card__body">
           <span class="sk-product-card__brand">ISOV</span>
-          <p class="sk-product-card__name"><a href="https://skintense.be/product/creamy-wash/">Creamy Wash</a></p>
-          <p class="sk-product-card__desc">Romige, nondrying formule die de huidbarrière respecteert bij gevoeligheid</p>
-          <div class="sk-product-card__price"><span class="current">Bekijk prijs</span></div>
+          <p class="sk-product-card__name"><a href="https://skintense.be/product/skin-hydration-azulene-toner/">Skin Hydration Azulene Toner</a></p>
+          <p class="sk-product-card__desc">Hydraterende toner met azuleen die de huid kalmeert en voorbereidt op serums</p>
+          <div class="sk-product-card__price"><span class="current">€44,99</span></div>
         </div>
         <div class="sk-product-card__footer">
-          <a href="https://skintense.be/product/creamy-wash/" class="sk-btn">Bekijk product</a>
+          <a href="https://skintense.be/product/skin-hydration-azulene-toner/" class="sk-btn">Bekijk product</a>
         </div>
       </div>
       <div class="sk-product-card">
         <div class="sk-product-card__image">
-          <img src="https://skintense.be/wp-content/uploads/2026/06/Mask-Group-28.webp" alt="ISOV Low pH Foam Cleanser" loading="lazy">
+          <img src="https://skintense.be/wp-content/uploads/2026/02/BG_Azulene-Care-Mist-120ml-406x406.jpg" alt="ISOV Azulene Care Mist" loading="lazy">
         </div>
         <div class="sk-product-card__body">
           <span class="sk-product-card__brand">ISOV</span>
-          <p class="sk-product-card__name"><a href="https://skintense.be/product/low-ph-foam-cleanser/">Low pH Foam Cleanser</a></p>
-          <p class="sk-product-card__desc">Zachte schuimreiniger op huidvriendelijke pH — niet irriterend, ook voor reactieve huid</p>
-          <div class="sk-product-card__price"><span class="current">Bekijk prijs</span></div>
+          <p class="sk-product-card__name"><a href="https://skintense.be/product/azulene-care-mist/">Azulene Care Mist</a></p>
+          <p class="sk-product-card__desc">Verfrissende mist met azuleen voor kalmering en hydratatie van gevoelige huid</p>
+          <div class="sk-product-card__price"><span class="current">€59,99</span></div>
         </div>
         <div class="sk-product-card__footer">
-          <a href="https://skintense.be/product/low-ph-foam-cleanser/" class="sk-btn">Bekijk product</a>
+          <a href="https://skintense.be/product/azulene-care-mist/" class="sk-btn">Bekijk product</a>
         </div>
       </div>
     </div>

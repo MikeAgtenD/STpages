@@ -42,23 +42,25 @@
 .sk-eyebrow{font-size:12px;font-weight:500;text-transform:uppercase;letter-spacing:2px;color:var(--sk-green);display:block;margin-bottom:10px}
 .sk-eyebrow--white{color:rgba(255,255,255,.85)}
 .sk-eyebrow--muted{color:rgba(255,255,255,.5)}
-.sk-btn,.sk-btn-outline,.sk-btn-white,.sk-btn-ghost{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:var(--sk-font-body);font-size:15px;font-weight:500;height:48px;padding:0 28px;border-radius:3px;cursor:pointer;text-decoration:none!important;transition:all .3s ease;border:1.5px solid transparent;white-space:nowrap;line-height:1}
+.sk-btn,.sk-btn-outline,.sk-btn-white,.sk-btn-ghost,.sk-btn-outline-white{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:var(--sk-font-body);font-size:15px;font-weight:500;height:48px;padding:0 28px;border-radius:3px;cursor:pointer;text-decoration:none!important;transition:all .3s ease;border:1.5px solid transparent;white-space:nowrap;line-height:1}
 .sk-btn{background:var(--sk-green);color:#fff!important;border-color:var(--sk-green)}
-.sk-btn:hover{background:var(--sk-green-hover);color:#fff!important}
+.sk-btn:hover{background:var(--sk-green-hover);border-color:var(--sk-green-hover);color:#fff!important}
 .sk-btn-outline{background:transparent;color:var(--sk-green)!important;border-color:var(--sk-green)}
-.sk-btn-outline:hover{background:var(--sk-green);color:#fff!important}
-.sk-btn-white{background:#fff;color:var(--sk-black)!important;border-color:rgba(255,255,255,.3)}
-.sk-btn-white:hover{background:rgba(255,255,255,.9);color:var(--sk-black)!important}
-.sk-btn-ghost{background:transparent;color:rgba(255,255,255,.7)!important;border-color:rgba(255,255,255,.25)}
-.sk-btn-ghost:hover{border-color:rgba(255,255,255,.6);color:#fff!important}
+.sk-btn-outline:hover{background:var(--sk-green);border-color:var(--sk-green);color:#fff!important}
+.sk-btn-white{background:#fff;color:var(--sk-green)!important;border-color:#fff}
+.sk-btn-white:hover{box-shadow:0 6px 24px rgba(0,0,0,0.14);color:var(--sk-green)!important}
+.sk-btn-ghost{background:transparent;color:var(--sk-muted)!important;border-color:var(--sk-border)}
+.sk-btn-ghost:hover{color:var(--sk-black)!important;border-color:var(--sk-muted)}
+.sk-btn-outline-white{background:transparent;color:#fff!important;border-color:rgba(255,255,255,0.8)}
+.sk-btn-outline-white:hover{background:#fff;color:var(--sk-green)!important}
 .sk-btn-group{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 .sk-grid{display:grid;gap:24px}
 .sk-grid--2{grid-template-columns:repeat(2,1fr)}
 .sk-grid--3{grid-template-columns:repeat(3,1fr)}
 
 /* Hero dark/forest */
-.sk-hero{position:relative;min-height:520px;display:flex;align-items:flex-end;overflow:hidden;background:#060e09}
-.sk-hero__bg{position:absolute;inset:0;background:linear-gradient(155deg,#060e09 0%,#0d2018 35%,#1a3d28 65%,#237A4D 100%);opacity:1}
+.sk-hero{position:relative;min-height:520px;display:flex;align-items:flex-end;overflow:hidden;background-color:#0a1a0f;background-image:url('https://skintense.be/wp-content/uploads/2026/06/Mask-Group-36.webp');background-size:cover;background-position:center}
+.sk-hero__bg{position:absolute;inset:0;background:linear-gradient(155deg,rgba(6,14,9,0.92) 0%,rgba(13,32,24,0.88) 35%,rgba(26,61,40,0.82) 65%,rgba(35,122,77,0.75) 100%);opacity:1}
 .sk-hero__pattern{position:absolute;inset:0;background-image:radial-gradient(ellipse at 80% 20%,rgba(35,122,77,.2) 0%,transparent 50%),radial-gradient(ellipse at 10% 90%,rgba(6,14,9,.8) 0%,transparent 60%)}
 .sk-hero__grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.02) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.02) 1px,transparent 1px);background-size:60px 60px}
 .sk-hero__content{position:relative;z-index:2;padding:100px 0 72px}
@@ -167,6 +169,7 @@
   <!-- ═══ HERO ═══ -->
   <section class="sk-hero">
     <div class="sk-hero__bg"></div>
+    <div style="position:absolute;inset:0;background:rgba(10,26,15,0.8);pointer-events:none;" aria-hidden="true"></div>
     <div class="sk-hero__pattern"></div>
     <div class="sk-hero__grid"></div>
     <div class="sk-container sk-hero__content">
@@ -299,47 +302,47 @@
       <div class="sk-grid sk-grid--3">
 
         <div class="sk-product-card sk-product-card--premium">
-          <div class="sk-product-card__image sk-product-card__image--placeholder">
-            <span>Dermathod<br>Serum Concentré</span>
+          <div class="sk-product-card__image">
+            <img src="https://skintense.be/wp-content/uploads/2026/02/producten-dermathod-sibellashop-406x406.avif" alt="Dermathod Derma Revive Triple Action Mask" loading="lazy">
           </div>
           <div class="sk-product-card__body">
             <span class="sk-product-card__brand">Dermathod</span>
-            <span class="sk-product-card__name"><a href="https://skintense.be/merk/dermathod/">Serum Concentré</a></span>
-            <div class="sk-product-card__price"><span class="current">€89+</span></div>
-            <p class="sk-product-card__desc">Hooggeconcentreerd behandelingsserum voor gerichte werking diep in de huid.</p>
+            <span class="sk-product-card__name"><a href="https://skintense.be/product/derma-revive-triple-action-mask-8-stuks/">Derma Revive Triple Action Mask 8 stuks</a></span>
+            <div class="sk-product-card__price"><span class="current">€36,99</span></div>
+            <p class="sk-product-card__desc">Intensief herstellend masker voor zichtbare vernieuwing — klinisch geformuleerd voor gerichte actie.</p>
           </div>
           <div class="sk-product-card__footer">
-            <a href="https://skintense.be/merk/dermathod/" class="sk-btn">Bekijk product</a>
+            <a href="https://skintense.be/product/derma-revive-triple-action-mask-8-stuks/" class="sk-btn">Bekijk product</a>
           </div>
         </div>
 
         <div class="sk-product-card sk-product-card--premium">
-          <div class="sk-product-card__image sk-product-card__image--placeholder">
-            <span>Dermathod<br>Crème Active</span>
+          <div class="sk-product-card__image">
+            <img src="https://skintense.be/wp-content/uploads/2025/11/IMG_8986-406x406.avif" alt="Dermathod Derma Priming Peel Booster Pad" loading="lazy">
           </div>
           <div class="sk-product-card__body">
             <span class="sk-product-card__brand">Dermathod</span>
-            <span class="sk-product-card__name"><a href="https://skintense.be/merk/dermathod/">Crème Active</a></span>
-            <div class="sk-product-card__price"><span class="current">€79+</span></div>
-            <p class="sk-product-card__desc">Anti-aging dagcrème met klinische concentraties actieve stoffen voor stevigheid en hydratatie.</p>
+            <span class="sk-product-card__name"><a href="https://skintense.be/product/derma-priming-peel-booster-pad-30-stuks/">Derma Priming Peel Booster Pad 30 stuks</a></span>
+            <div class="sk-product-card__price"><span class="current">€62,99</span></div>
+            <p class="sk-product-card__desc">Chemische exfoliatie op therapeutisch niveau — bereidt de huid voor op maximale opname van actieve stoffen.</p>
           </div>
           <div class="sk-product-card__footer">
-            <a href="https://skintense.be/merk/dermathod/" class="sk-btn">Bekijk product</a>
+            <a href="https://skintense.be/product/derma-priming-peel-booster-pad-30-stuks/" class="sk-btn">Bekijk product</a>
           </div>
         </div>
 
         <div class="sk-product-card sk-product-card--premium">
-          <div class="sk-product-card__image sk-product-card__image--placeholder">
-            <span>Dermathod<br>Solution Pigment</span>
+          <div class="sk-product-card__image">
+            <img src="https://skintense.be/wp-content/uploads/2026/02/radiance-peeling-pad-406x406.avif" alt="Dermathod Radiance LHA Peel Pad" loading="lazy">
           </div>
           <div class="sk-product-card__body">
             <span class="sk-product-card__brand">Dermathod</span>
-            <span class="sk-product-card__name"><a href="https://skintense.be/merk/dermathod/">Solution Pigment</a></span>
-            <div class="sk-product-card__price"><span class="current">€99+</span></div>
-            <p class="sk-product-card__desc">Gerichte behandeling voor hardnekkige pigmentvlekken en ongelijkmatige teint.</p>
+            <span class="sk-product-card__name"><a href="https://skintense.be/product/radiance-lha-peel-pad-30-stuks/">Radiance LHA Peel Pad 30 stuks</a></span>
+            <div class="sk-product-card__price"><span class="current">€52,99</span></div>
+            <p class="sk-product-card__desc">LHA-peel pads voor een stralende, egale teint — zachter dan AHA, dieper werkend voor zichtbare radiance.</p>
           </div>
           <div class="sk-product-card__footer">
-            <a href="https://skintense.be/merk/dermathod/" class="sk-btn">Bekijk product</a>
+            <a href="https://skintense.be/product/radiance-lha-peel-pad-30-stuks/" class="sk-btn">Bekijk product</a>
           </div>
         </div>
 

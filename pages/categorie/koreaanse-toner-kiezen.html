@@ -42,12 +42,17 @@
     .sk-section--mint { background: var(--sk-bg-mint); }
     .sk-section--white { background: var(--sk-white); }
     .sk-eyebrow { font-size: 12px; font-weight: 500; text-transform: uppercase; letter-spacing: 2px; color: var(--sk-green); display: block; margin-bottom: 10px; }
-    .sk-btn, .sk-btn-outline, .sk-btn-white, .sk-btn-ghost { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font-family: var(--sk-font-body); font-size: 15px; font-weight: 500; height: 48px; padding: 0 28px; border-radius: 3px; cursor: pointer; text-decoration: none; transition: all 0.3s ease; border: 1.5px solid transparent; white-space: nowrap; line-height: 1; }
-    .sk-btn { background: var(--sk-green); color: #fff; border-color: var(--sk-green); }
-    .sk-btn:hover { background: var(--sk-green-hover); color: #fff; }
-    .sk-btn-outline { background: transparent; color: var(--sk-green); border-color: var(--sk-green); }
-    .sk-btn-outline:hover { background: var(--sk-green); color: #fff; }
-    .sk-btn-white { background: #fff; color: var(--sk-green); border-color: #fff; }
+    .sk-btn, .sk-btn-outline, .sk-btn-white, .sk-btn-ghost, .sk-btn-outline-white { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font-family: var(--sk-font-body); font-size: 15px; font-weight: 500; height: 48px; padding: 0 28px; border-radius: 3px; cursor: pointer; text-decoration: none; transition: all 0.3s ease; border: 1.5px solid transparent; white-space: nowrap; line-height: 1; }
+    .sk-btn { background: var(--sk-green); color: #fff !important; border-color: var(--sk-green); }
+    .sk-btn:hover { background: var(--sk-green-hover); border-color: var(--sk-green-hover); color: #fff !important; }
+    .sk-btn-outline { background: transparent; color: var(--sk-green) !important; border-color: var(--sk-green); }
+    .sk-btn-outline:hover { background: var(--sk-green); border-color: var(--sk-green); color: #fff !important; }
+    .sk-btn-white { background: #fff; color: var(--sk-green) !important; border-color: #fff; }
+    .sk-btn-white:hover { box-shadow: 0 6px 24px rgba(0,0,0,0.14); color: var(--sk-green) !important; }
+    .sk-btn-ghost { background: transparent; color: var(--sk-muted) !important; border-color: var(--sk-border); }
+    .sk-btn-ghost:hover { color: var(--sk-black) !important; border-color: var(--sk-muted); }
+    .sk-btn-outline-white { background: transparent; color: #fff !important; border-color: rgba(255,255,255,0.8); }
+    .sk-btn-outline-white:hover { background: #fff; color: var(--sk-green) !important; }
     .sk-btn-group { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
     .sk-grid { display: grid; gap: 24px; }
     .sk-grid--2 { grid-template-columns: repeat(2, 1fr); }
@@ -79,7 +84,7 @@
     @media (max-width: 768px) { .sk h1 { font-size: 32px; } .sk h2 { font-size: 26px; } .sk-grid--2, .sk-grid--3, .sk-grid--4 { grid-template-columns: 1fr; } .sk-section { padding: 40px 0; } .sk-btn-group { flex-direction: column; align-items: stretch; } }
 
     /* Page-specific */
-    .sk-hero-split { padding: 72px 24px; background: var(--sk-white); border-bottom: 1px solid var(--sk-border); }
+    .sk-hero-split { position:relative; overflow:hidden; background-color:#1a3328; background-image:url('https://skintense.be/wp-content/uploads/2026/06/Mask-Group-36.webp'); background-size:cover; background-position:center; padding: 72px 24px; }
     .sk-hero-split .sk-container { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
     .sk-hero-split__question { background: var(--sk-bg-mint); border-radius: 8px; padding: 32px; }
     .sk-hero-split__question p { font-size: 15px; color: var(--sk-body); margin-bottom: 12px; }
@@ -119,14 +124,15 @@
 
   <!-- HERO -->
   <section class="sk-hero-split">
+    <div style="position:absolute;inset:0;background:rgba(26,51,40,0.72);pointer-events:none;" aria-hidden="true"></div>
     <div class="sk-container">
       <div>
-        <span class="sk-eyebrow">Toner gids</span>
-        <h1>Wat doet een Koreaanse toner — en heb jij die nodig?</h1>
-        <p style="font-size:17px;max-width:480px;">Spoiler: ja, waarschijnlijk wel. Maar het is niet wat je denkt. Een Koreaanse toner is het tegengestelde van wat je kent uit de drogist.</p>
+        <span class="sk-eyebrow" style="color:rgba(255,255,255,0.8);">Toner gids</span>
+        <h1 style="color:#fff;">Wat doet een Koreaanse toner — en heb jij die nodig?</h1>
+        <p style="font-size:17px;max-width:480px;color:rgba(255,255,255,0.85);">Spoiler: ja, waarschijnlijk wel. Maar het is niet wat je denkt. Een Koreaanse toner is het tegengestelde van wat je kent uit de drogist.</p>
         <div class="sk-btn-group">
           <a href="https://skintense.be/product-category/huidverzorging/toners/" class="sk-btn">Bekijk alle toners</a>
-          <a href="https://skintense.be/routine-samensteller/" class="sk-btn-outline">Routine samenstellen</a>
+          <a href="https://skintense.be/routine-samensteller/" class="sk-btn-outline-white">Routine samenstellen</a>
         </div>
       </div>
       <div class="sk-hero-split__question">
@@ -224,57 +230,57 @@
       <div class="sk-grid sk-grid--4">
         <div class="sk-product-card">
           <div class="sk-product-card__image">
-            <img src="https://skintense.be/wp-content/uploads/2026/06/Mask-Group-28.webp" alt="ISOV Low pH Foam Cleanser" loading="lazy">
+            <img src="https://skintense.be/wp-content/uploads/2026/02/3D-COLLAGEN-SNOW-SOLUTION-406x406.jpg" alt="3D &amp; Collagen Snow Solution" loading="lazy">
           </div>
           <div class="sk-product-card__body">
             <span class="sk-product-card__brand">ISOV</span>
-            <span class="sk-product-card__name"><a href="https://skintense.be/product/low-ph-foam-cleanser/">Low pH Foam Cleanser</a></span>
-            <div class="sk-product-card__price"><span class="current">Zie webshop</span></div>
+            <span class="sk-product-card__name"><a href="https://skintense.be/product/3d-collagen-snow-solution/">3D &amp; Collagen Snow Solution</a></span>
+            <div class="sk-product-card__price"><span class="current">€41,99</span></div>
           </div>
           <div class="sk-product-card__footer">
-            <a href="https://skintense.be/product/low-ph-foam-cleanser/" class="sk-btn">Bekijk product</a>
+            <a href="https://skintense.be/product/3d-collagen-snow-solution/" class="sk-btn">Bekijk product</a>
           </div>
         </div>
 
         <div class="sk-product-card">
           <div class="sk-product-card__image">
-            <img src="https://skintense.be/wp-content/uploads/2026/06/Mask-Group-36.webp" alt="ISOV Creamy Wash" loading="lazy">
+            <img src="https://skintense.be/wp-content/uploads/2026/02/SKIN-HYDRATION-MOISTURE-GEL-TONER-406x406.jpg" alt="Skin Hydration Moisture Gel Toner" loading="lazy">
           </div>
           <div class="sk-product-card__body">
             <span class="sk-product-card__brand">ISOV</span>
-            <span class="sk-product-card__name"><a href="https://skintense.be/product/creamy-wash/">Creamy Wash</a></span>
-            <div class="sk-product-card__price"><span class="current">Zie webshop</span></div>
+            <span class="sk-product-card__name"><a href="https://skintense.be/product/skin-hydration-moisture-gel-toner/">Skin Hydration Moisture Gel Toner</a></span>
+            <div class="sk-product-card__price"><span class="current">€44,99</span></div>
           </div>
           <div class="sk-product-card__footer">
-            <a href="https://skintense.be/product/creamy-wash/" class="sk-btn">Bekijk product</a>
+            <a href="https://skintense.be/product/skin-hydration-moisture-gel-toner/" class="sk-btn">Bekijk product</a>
           </div>
         </div>
 
         <div class="sk-product-card">
           <div class="sk-product-card__image">
-            <img src="https://skintense.be/wp-content/uploads/2026/06/Mask-Group-32.webp" alt="Corthe Doux Nettoyant" loading="lazy">
+            <img src="https://skintense.be/wp-content/uploads/2026/02/BG_Azulene-Care-Mist-120ml-406x406.jpg" alt="Azulene Care Mist" loading="lazy">
           </div>
           <div class="sk-product-card__body">
             <span class="sk-product-card__brand">Corthe</span>
-            <span class="sk-product-card__name"><a href="https://skintense.be/product/doux-nettoyant/">Doux Nettoyant</a></span>
-            <div class="sk-product-card__price"><span class="current">€34,99</span></div>
+            <span class="sk-product-card__name"><a href="https://skintense.be/product/azulene-care-mist/">Azulene Care Mist</a></span>
+            <div class="sk-product-card__price"><span class="current">€59,99</span></div>
           </div>
           <div class="sk-product-card__footer">
-            <a href="https://skintense.be/product/doux-nettoyant/" class="sk-btn">Bekijk product</a>
+            <a href="https://skintense.be/product/azulene-care-mist/" class="sk-btn">Bekijk product</a>
           </div>
         </div>
 
         <div class="sk-product-card">
           <div class="sk-product-card__image">
-            <img src="https://skintense.be/wp-content/uploads/2026/06/Mask-Group-30.webp" alt="Corthe Dermo Pure Cleansing Foam" loading="lazy">
+            <img src="https://skintense.be/wp-content/uploads/2026/02/SKIN-HYDRATION-ANTI-AGING-TONER-406x406.jpg" alt="Skin Hydration Anti-Aging Toner" loading="lazy">
           </div>
           <div class="sk-product-card__body">
-            <span class="sk-product-card__brand">Corthe</span>
-            <span class="sk-product-card__name"><a href="https://skintense.be/product/dermo-pure-cleansing-foam/">Dermo Pure Cleansing Foam</a></span>
-            <div class="sk-product-card__price"><span class="current">€26,99</span></div>
+            <span class="sk-product-card__brand">ISOV</span>
+            <span class="sk-product-card__name"><a href="https://skintense.be/product/skin-hydration-anti-aging-toner/">Skin Hydration Anti-Aging Toner</a></span>
+            <div class="sk-product-card__price"><span class="current">€44,99</span></div>
           </div>
           <div class="sk-product-card__footer">
-            <a href="https://skintense.be/product/dermo-pure-cleansing-foam/" class="sk-btn">Bekijk product</a>
+            <a href="https://skintense.be/product/skin-hydration-anti-aging-toner/" class="sk-btn">Bekijk product</a>
           </div>
         </div>
       </div>
@@ -288,7 +294,7 @@
       <p>Bekijk het volledige toneraanbod of laat onze routinesamensteller je op weg helpen.</p>
       <div class="sk-btn-group" style="justify-content:center;">
         <a href="https://skintense.be/product-category/huidverzorging/toners/" class="sk-btn-white">Alle toners bekijken</a>
-        <a href="https://skintense.be/routine-samensteller/" class="sk-btn-outline" style="border-color:rgba(255,255,255,0.5);color:#fff;">Routinesamensteller →</a>
+        <a href="https://skintense.be/routine-samensteller/" class="sk-btn-outline-white">Routinesamensteller →</a>
       </div>
     </div>
   </div>

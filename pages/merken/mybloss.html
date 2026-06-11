@@ -41,34 +41,36 @@
 .sk-section--blush{background:#fdf6f6}
 .sk-eyebrow{font-size:12px;font-weight:500;text-transform:uppercase;letter-spacing:2px;color:var(--sk-green);display:block;margin-bottom:10px}
 .sk-eyebrow--white{color:rgba(255,255,255,.85)}
-.sk-btn,.sk-btn-outline,.sk-btn-white,.sk-btn-ghost{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:var(--sk-font-body);font-size:15px;font-weight:500;height:48px;padding:0 28px;border-radius:3px;cursor:pointer;text-decoration:none!important;transition:all .3s ease;border:1.5px solid transparent;white-space:nowrap;line-height:1}
+.sk-btn,.sk-btn-outline,.sk-btn-white,.sk-btn-ghost,.sk-btn-outline-white{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:var(--sk-font-body);font-size:15px;font-weight:500;height:48px;padding:0 28px;border-radius:3px;cursor:pointer;text-decoration:none!important;transition:all .3s ease;border:1.5px solid transparent;white-space:nowrap;line-height:1}
 .sk-btn{background:var(--sk-green);color:#fff!important;border-color:var(--sk-green)}
-.sk-btn:hover{background:var(--sk-green-hover);color:#fff!important}
+.sk-btn:hover{background:var(--sk-green-hover);border-color:var(--sk-green-hover);color:#fff!important}
 .sk-btn-outline{background:transparent;color:var(--sk-green)!important;border-color:var(--sk-green)}
-.sk-btn-outline:hover{background:var(--sk-green);color:#fff!important}
+.sk-btn-outline:hover{background:var(--sk-green);border-color:var(--sk-green);color:#fff!important}
 .sk-btn-white{background:#fff;color:var(--sk-green)!important;border-color:#fff}
-.sk-btn-white:hover{box-shadow:var(--sk-shadow-hover);color:var(--sk-green-dark)!important}
+.sk-btn-white:hover{box-shadow:0 6px 24px rgba(0,0,0,0.14);color:var(--sk-green)!important}
+.sk-btn-ghost{background:transparent;color:var(--sk-muted)!important;border-color:var(--sk-border)}
+.sk-btn-ghost:hover{color:var(--sk-black)!important;border-color:var(--sk-muted)}
+.sk-btn-outline-white{background:transparent;color:#fff!important;border-color:rgba(255,255,255,0.8)}
+.sk-btn-outline-white:hover{background:#fff;color:var(--sk-green)!important}
 .sk-btn-group{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 .sk-grid{display:grid;gap:24px}
 .sk-grid--2{grid-template-columns:repeat(2,1fr)}
 .sk-grid--3{grid-template-columns:repeat(3,1fr)}
 .sk-grid--4{grid-template-columns:repeat(4,1fr)}
 
-/* Hero — licht, beauty-feel */
-.sk-hero{position:relative;min-height:460px;display:flex;align-items:flex-end;overflow:hidden;background:#e8f5ee}
-.sk-hero__bg{position:absolute;inset:0;background:linear-gradient(130deg,#c5e8d8 0%,#ddf0e7 35%,#EEF8F3 70%,#f5fbf8 100%)}
-.sk-hero__deco{position:absolute;inset:0}
-.sk-hero__deco::before{content:'';position:absolute;top:-60px;right:-60px;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(76,175,124,.12) 0%,transparent 65%)}
-.sk-hero__deco::after{content:'';position:absolute;bottom:-40px;left:30%;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(76,175,124,.08) 0%,transparent 65%)}
+/* Hero — donker, brand-feel */
+.sk-hero{position:relative;min-height:460px;display:flex;align-items:flex-end;overflow:hidden;background-color:#0a1a0f;background-image:url('https://skintense.be/wp-content/uploads/2026/06/Mask-Group-36.webp');background-size:cover;background-position:center}
+.sk-hero__bg{position:absolute;inset:0;background:rgba(10,26,15,0.8)}
+.sk-hero__deco{position:absolute;inset:0;background-image:radial-gradient(ellipse at 75% 25%,rgba(76,175,124,.08) 0%,transparent 55%)}
 .sk-hero__content{position:relative;z-index:2;padding:80px 0 64px}
 .sk-hero__label{display:inline-flex;align-items:center;gap:8px;margin-bottom:20px}
 .sk-hero__label-line{width:24px;height:1.5px;background:var(--sk-green)}
-.sk-hero__label span{font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:var(--sk-green-forest)}
-.sk-hero h1{color:var(--sk-black);max-width:680px}
-.sk-hero h1 em{font-style:normal;color:var(--sk-green-forest)}
-.sk-hero p{color:var(--sk-body);font-size:17px;max-width:520px;margin-bottom:32px}
+.sk-hero__label span{font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.85)}
+.sk-hero h1{color:#fff;max-width:680px}
+.sk-hero h1 em{font-style:normal;color:var(--sk-green)}
+.sk-hero p{color:rgba(255,255,255,.85);font-size:17px;max-width:520px;margin-bottom:32px}
 .sk-hero__tags{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
-.sk-hero__tag{background:#fff;border:1px solid rgba(76,175,124,.25);border-radius:20px;padding:7px 16px;font-size:13px;color:var(--sk-green-forest);font-weight:500}
+.sk-hero__tag{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:20px;padding:7px 16px;font-size:13px;color:rgba(255,255,255,.9);font-weight:500}
 
 /* Brand intro */
 .sk-brand-intro{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
@@ -171,6 +173,7 @@
   <!-- ═══ HERO ═══ -->
   <section class="sk-hero">
     <div class="sk-hero__bg"></div>
+    <div style="position:absolute;inset:0;background:rgba(10,26,15,0.8);pointer-events:none;" aria-hidden="true"></div>
     <div class="sk-hero__deco"></div>
     <div class="sk-container sk-hero__content">
       <div class="sk-hero__label">
@@ -181,7 +184,7 @@
       <p>Professionele wimper- en make-up producten van Blossco, gecombineerd met de skincare kennis van Skintense. Want de mooiste make-up start bij een gezorgde basis.</p>
       <div class="sk-btn-group">
         <a href="https://skintense.be/merk/blossco/" class="sk-btn">Shop MyBloss producten</a>
-        <a href="https://skintense.be/product/korean-skincare-routine/" class="sk-btn-outline">Bekijk de Korean glow routine →</a>
+        <a href="https://skintense.be/product/korean-skincare-routine/" class="sk-btn-outline-white">Bekijk de Korean glow routine →</a>
       </div>
       <div class="sk-hero__tags">
         <span class="sk-hero__tag">Wimpers</span>
@@ -285,58 +288,58 @@
       <div class="sk-grid sk-grid--4">
 
         <div class="sk-product-card">
-          <div class="sk-product-card__image sk-product-card__image--placeholder">
-            <span>MyBloss<br>Lash Serum</span>
+          <div class="sk-product-card__image">
+            <img src="https://skintense.be/wp-content/uploads/2025/11/56-406x406.png" alt="My Bloss Primer First Crush" loading="lazy">
           </div>
           <div class="sk-product-card__body">
             <span class="sk-product-card__brand">Blossco · MyBloss</span>
-            <span class="sk-product-card__name"><a href="https://skintense.be/merk/blossco/">Lash Growth Serum</a></span>
-            <div class="sk-product-card__price"><span class="current">Bekijk prijs</span></div>
+            <span class="sk-product-card__name"><a href="https://skintense.be/product/my-bloss-primer-first-crush/">My Bloss Primer, First Crush</a></span>
+            <div class="sk-product-card__price"><span class="current">€28,00</span></div>
           </div>
           <div class="sk-product-card__footer">
-            <a href="https://skintense.be/merk/blossco/" class="sk-btn">Bekijk product</a>
+            <a href="https://skintense.be/product/my-bloss-primer-first-crush/" class="sk-btn">Bekijk product</a>
           </div>
         </div>
 
         <div class="sk-product-card">
-          <div class="sk-product-card__image sk-product-card__image--placeholder">
-            <span>MyBloss<br>Eye Contour</span>
+          <div class="sk-product-card__image">
+            <img src="https://skintense.be/wp-content/uploads/2025/11/55-406x406.png" alt="Mascara Meant To Be" loading="lazy">
           </div>
           <div class="sk-product-card__body">
             <span class="sk-product-card__brand">Blossco · MyBloss</span>
-            <span class="sk-product-card__name"><a href="https://skintense.be/merk/blossco/">Eye Contour Pen</a></span>
-            <div class="sk-product-card__price"><span class="current">Bekijk prijs</span></div>
+            <span class="sk-product-card__name"><a href="https://skintense.be/product/mascara-meant-to-be/">Mascara Meant To Be</a></span>
+            <div class="sk-product-card__price"><span class="current">€32,00</span></div>
           </div>
           <div class="sk-product-card__footer">
-            <a href="https://skintense.be/merk/blossco/" class="sk-btn">Bekijk product</a>
+            <a href="https://skintense.be/product/mascara-meant-to-be/" class="sk-btn">Bekijk product</a>
           </div>
         </div>
 
         <div class="sk-product-card">
-          <div class="sk-product-card__image sk-product-card__image--placeholder">
-            <span>MyBloss<br>Brow Fixer</span>
+          <div class="sk-product-card__image">
+            <img src="https://skintense.be/wp-content/uploads/2025/11/38-406x406.png" alt="Lash and Brow Therapy Overnight Botox Mask" loading="lazy">
           </div>
           <div class="sk-product-card__body">
             <span class="sk-product-card__brand">Blossco · MyBloss</span>
-            <span class="sk-product-card__name"><a href="https://skintense.be/merk/blossco/">Brow Styling Gel</a></span>
-            <div class="sk-product-card__price"><span class="current">Bekijk prijs</span></div>
+            <span class="sk-product-card__name"><a href="https://skintense.be/product/lash-and-brow-therapy-overnight-botox-mask-2/">Lash and Brow Therapy Overnight Botox Mask</a></span>
+            <div class="sk-product-card__price"><span class="current">€59,00</span></div>
           </div>
           <div class="sk-product-card__footer">
-            <a href="https://skintense.be/merk/blossco/" class="sk-btn">Bekijk product</a>
+            <a href="https://skintense.be/product/lash-and-brow-therapy-overnight-botox-mask-2/" class="sk-btn">Bekijk product</a>
           </div>
         </div>
 
         <div class="sk-product-card">
-          <div class="sk-product-card__image sk-product-card__image--placeholder">
-            <span>MyBloss<br>Remover</span>
+          <div class="sk-product-card__image">
+            <img src="https://skintense.be/wp-content/uploads/2025/11/4_320a09b4-4494-4f99-a7a3-6a61869c283b-406x406.png" alt="Holy Grow Lash Serum" loading="lazy">
           </div>
           <div class="sk-product-card__body">
             <span class="sk-product-card__brand">Blossco · MyBloss</span>
-            <span class="sk-product-card__name"><a href="https://skintense.be/merk/blossco/">Gentle Make-up Remover</a></span>
-            <div class="sk-product-card__price"><span class="current">Bekijk prijs</span></div>
+            <span class="sk-product-card__name"><a href="https://skintense.be/product/holy-grow-lash-serum/">Holy Grow Lash Serum</a></span>
+            <div class="sk-product-card__price"><span class="current">€49,00</span></div>
           </div>
           <div class="sk-product-card__footer">
-            <a href="https://skintense.be/merk/blossco/" class="sk-btn">Bekijk product</a>
+            <a href="https://skintense.be/product/holy-grow-lash-serum/" class="sk-btn">Bekijk product</a>
           </div>
         </div>
 

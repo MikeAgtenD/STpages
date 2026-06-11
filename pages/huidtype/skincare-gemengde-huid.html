@@ -105,20 +105,23 @@
 .sk-section--white { background: var(--sk-white); }
 .sk-eyebrow { font-size: 12px; font-weight: 500; text-transform: uppercase; letter-spacing: 2px; color: var(--sk-green); display: block; margin-bottom: 10px; }
 .sk-eyebrow--white { color: rgba(255,255,255,0.85); }
-.sk-btn, .sk-btn-outline, .sk-btn-white, .sk-btn-ghost {
+.sk-btn, .sk-btn-outline, .sk-btn-white, .sk-btn-ghost, .sk-btn-outline-white {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
   font-family: var(--sk-font-body); font-size: 15px; font-weight: 500;
   height: 48px; padding: 0 28px; border-radius: 3px; cursor: pointer;
   text-decoration: none; transition: all 0.3s ease;
   border: 1.5px solid transparent; white-space: nowrap; line-height: 1;
 }
-.sk-btn { background: var(--sk-green); color: #fff; border-color: var(--sk-green); }
-.sk-btn:hover { background: var(--sk-green-hover); border-color: var(--sk-green-hover); color: #fff; }
-.sk-btn-outline { background: transparent; color: var(--sk-green); border-color: var(--sk-green); }
-.sk-btn-outline:hover { background: var(--sk-green); color: #fff; }
-.sk-btn-white { background: #fff; color: var(--sk-green); border-color: #fff; }
-.sk-btn-ghost { background: transparent; color: var(--sk-muted); border-color: var(--sk-border); }
-.sk-btn-ghost:hover { color: var(--sk-black); border-color: var(--sk-muted); }
+.sk-btn { background: var(--sk-green); color: #fff !important; border-color: var(--sk-green); }
+.sk-btn:hover { background: var(--sk-green-hover); border-color: var(--sk-green-hover); color: #fff !important; }
+.sk-btn-outline { background: transparent; color: var(--sk-green) !important; border-color: var(--sk-green); }
+.sk-btn-outline:hover { background: var(--sk-green); border-color: var(--sk-green); color: #fff !important; }
+.sk-btn-white { background: #fff; color: var(--sk-green) !important; border-color: #fff; }
+.sk-btn-white:hover { box-shadow: 0 6px 24px rgba(0,0,0,0.14); color: var(--sk-green) !important; }
+.sk-btn-ghost { background: transparent; color: var(--sk-muted) !important; border-color: var(--sk-border); }
+.sk-btn-ghost:hover { color: var(--sk-black) !important; border-color: var(--sk-muted); }
+.sk-btn-outline-white { background: transparent; color: #fff !important; border-color: rgba(255,255,255,0.8); }
+.sk-btn-outline-white:hover { background: #fff; color: var(--sk-green) !important; }
 .sk-btn-group { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
 .sk-grid { display: grid; gap: 24px; }
 .sk-grid--2 { grid-template-columns: repeat(2, 1fr); }
@@ -148,7 +151,18 @@
 .sk-page-footer a { color: var(--sk-green); text-decoration: underline; }
 
 /* Hero */
-.sk-hero--neutral { background: #F8F8F6; padding: 72px 24px; }
+.sk-hero--neutral {
+  background-color: #1a3328;
+  background-image: url('https://skintense.be/wp-content/uploads/2026/06/Mask-Group-36.webp');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  overflow: hidden;
+  padding: 72px 24px;
+}
+.sk-hero--neutral .sk-eyebrow { color: rgba(255,255,255,0.8); }
+.sk-hero--neutral h1 { color: #fff; }
+.sk-hero--neutral .sk-hero__inner > p { color: rgba(255,255,255,0.85); }
 .sk-hero__inner { max-width: 760px; margin: 0 auto; text-align: center; }
 .sk-hero__inner p { font-size: 18px; color: var(--sk-body); max-width: 600px; margin: 0 auto 28px; }
 
@@ -206,13 +220,14 @@
 
 <!-- HERO -->
 <section class="sk-hero--neutral">
+  <div style="position:absolute;inset:0;background:rgba(26,51,40,0.72);pointer-events:none;" aria-hidden="true"></div>
   <div class="sk-hero__inner">
     <span class="sk-eyebrow">Huidtype — Gemengde huid</span>
     <h1>T-zone vet, wangen droog?<br>Je bent niet alleen.</h1>
     <p>Gemengde huid is het meest voorkomende huidtype — en ook het lastigste om aan te pakken met één product. Een zone-gerichte aanpak maakt het verschil.</p>
     <div class="sk-btn-group" style="justify-content:center;">
       <a href="https://skintense.be/product/gecombineerde-huid-routine/" class="sk-btn">Bekijk de gecombineerde routine</a>
-      <a href="https://skintense.be/routine-samensteller/" class="sk-btn-outline">Routinesamensteller</a>
+      <a href="https://skintense.be/routine-samensteller/" class="sk-btn-outline-white">Routinesamensteller</a>
     </div>
   </div>
 </section>
@@ -291,20 +306,7 @@
     <div class="sk-grid sk-grid--4">
       <div class="sk-product-card">
         <div class="sk-product-card__image">
-          <img src="https://skintense.be/wp-content/uploads/2026/06/Mask-Group-28.webp" alt="ISOV Low pH Foam Cleanser" loading="lazy">
-        </div>
-        <div class="sk-product-card__body">
-          <span class="sk-product-card__brand">ISOV</span>
-          <span class="sk-product-card__name"><a href="https://skintense.be/product/low-ph-foam-cleanser/">Low pH Foam Cleanser</a></span>
-          <div class="sk-product-card__price"><span class="current">Bekijk prijs</span></div>
-        </div>
-        <div class="sk-product-card__footer">
-          <a href="https://skintense.be/product/low-ph-foam-cleanser/" class="sk-btn">Ontdekken</a>
-        </div>
-      </div>
-      <div class="sk-product-card">
-        <div class="sk-product-card__image">
-          <img src="https://skintense.be/wp-content/uploads/2026/06/Mask-Group-30.webp" alt="Corthe Dermo Pure Cleansing Foam" loading="lazy">
+          <img src="https://skintense.be/wp-content/uploads/2026/02/dermo-pure-cleansing-foam-2-2-600x796-1-406x406.jpg" alt="Dermo Pure Cleansing Foam" loading="lazy">
         </div>
         <div class="sk-product-card__body">
           <span class="sk-product-card__brand">Corthe</span>
@@ -317,28 +319,41 @@
       </div>
       <div class="sk-product-card">
         <div class="sk-product-card__image">
-          <img src="https://skintense.be/wp-content/uploads/2026/06/Mask-Group-36.webp" alt="ISOV Creamy Wash" loading="lazy">
+          <img src="https://skintense.be/wp-content/uploads/2026/02/SKIN-HYDRATION-MOISTURE-GEL-TONER-406x406.jpg" alt="Skin Hydration Moisture Gel Toner" loading="lazy">
         </div>
         <div class="sk-product-card__body">
           <span class="sk-product-card__brand">ISOV</span>
-          <span class="sk-product-card__name"><a href="https://skintense.be/product/creamy-wash/">Creamy Wash</a></span>
-          <div class="sk-product-card__price"><span class="current">Bekijk prijs</span></div>
+          <span class="sk-product-card__name"><a href="https://skintense.be/product/skin-hydration-moisture-gel-toner/">Skin Hydration Moisture Gel Toner</a></span>
+          <div class="sk-product-card__price"><span class="current">€44,99</span></div>
         </div>
         <div class="sk-product-card__footer">
-          <a href="https://skintense.be/product/creamy-wash/" class="sk-btn">Ontdekken</a>
+          <a href="https://skintense.be/product/skin-hydration-moisture-gel-toner/" class="sk-btn">Ontdekken</a>
         </div>
       </div>
       <div class="sk-product-card">
         <div class="sk-product-card__image">
-          <img src="https://skintense.be/wp-content/uploads/2026/06/Mask-Group-34.webp" alt="ISOV Complex AC Bubble Cleanser" loading="lazy">
+          <img src="https://skintense.be/wp-content/uploads/2025/11/32-406x406.png" alt="ISOV TC Spot Solution" loading="lazy">
         </div>
         <div class="sk-product-card__body">
           <span class="sk-product-card__brand">ISOV</span>
-          <span class="sk-product-card__name"><a href="https://skintense.be/product/complex-ac-bubble-cleanser/">Complex AC Bubble Cleanser</a></span>
-          <div class="sk-product-card__price"><span class="current">€51,99</span></div>
+          <span class="sk-product-card__name"><a href="https://skintense.be/product/isov-tc-spot-solution/">ISOV TC Spot Solution</a></span>
+          <div class="sk-product-card__price"><span class="current">€31,99</span></div>
         </div>
         <div class="sk-product-card__footer">
-          <a href="https://skintense.be/product/complex-ac-bubble-cleanser/" class="sk-btn">Ontdekken</a>
+          <a href="https://skintense.be/product/isov-tc-spot-solution/" class="sk-btn">Ontdekken</a>
+        </div>
+      </div>
+      <div class="sk-product-card">
+        <div class="sk-product-card__image">
+          <img src="https://skintense.be/wp-content/uploads/2026/02/CENTELLA-TC-CREAM-406x406.jpg" alt="Centella TC Cream" loading="lazy">
+        </div>
+        <div class="sk-product-card__body">
+          <span class="sk-product-card__brand">ISOV</span>
+          <span class="sk-product-card__name"><a href="https://skintense.be/product/7795/">Centella TC Cream</a></span>
+          <div class="sk-product-card__price"><span class="current">€44,99</span></div>
+        </div>
+        <div class="sk-product-card__footer">
+          <a href="https://skintense.be/product/7795/" class="sk-btn">Ontdekken</a>
         </div>
       </div>
     </div>

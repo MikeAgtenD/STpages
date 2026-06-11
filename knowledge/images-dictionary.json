@@ -6,7 +6,11 @@
     "type": "logo",
     "format": "png",
     "dimensions": "landscape",
-    "used_on": ["all pages header", "navigation", "footer"],
+    "used_on": [
+      "all pages header",
+      "navigation",
+      "footer"
+    ],
     "css_token": "--sk-logo",
     "notes": "Use on white/light backgrounds"
   },
@@ -17,7 +21,10 @@
     "type": "favicon",
     "format": "png",
     "dimensions": "32x32",
-    "used_on": ["browser tab", "favicon"],
+    "used_on": [
+      "browser tab",
+      "favicon"
+    ],
     "css_token": null
   },
   {
@@ -27,7 +34,12 @@
     "type": "hero",
     "format": "webp",
     "dimensions": "landscape-wide",
-    "used_on": ["homepage hero", "_template.html hero", "korean-skincare-routine.html", "multiple pages"],
+    "used_on": [
+      "homepage hero",
+      "_template.html hero",
+      "korean-skincare-routine.html",
+      "multiple pages"
+    ],
     "css_token": "--sk-img-hero-desktop",
     "notes": "Always apply .sk-hero__overlay (rgba(35,122,77,0.72)) on top"
   },
@@ -38,7 +50,9 @@
     "type": "hero-mobile",
     "format": "webp",
     "dimensions": "portrait",
-    "used_on": ["homepage hero at mobile breakpoint"],
+    "used_on": [
+      "homepage hero at mobile breakpoint"
+    ],
     "css_token": "--sk-img-hero-mobile",
     "notes": "Swap in via CSS @media (max-width: 768px)"
   },
@@ -49,7 +63,9 @@
     "type": "hero-decoration",
     "format": "webp",
     "dimensions": "566x162",
-    "used_on": [".sk-hero-v3__leaf--top (all pages)"],
+    "used_on": [
+      ".sk-hero-v3__leaf--top (all pages)"
+    ],
     "css_token": null,
     "notes": "aria-hidden=true, alt='' always. Decorative only."
   },
@@ -60,7 +76,9 @@
     "type": "hero-decoration",
     "format": "webp",
     "dimensions": "233x208",
-    "used_on": [".sk-hero-v3__leaf--left (all pages)"],
+    "used_on": [
+      ".sk-hero-v3__leaf--left (all pages)"
+    ],
     "css_token": null,
     "notes": "aria-hidden=true, alt='' always. Decorative only."
   },
@@ -71,7 +89,9 @@
     "type": "hero-decoration",
     "format": "webp",
     "dimensions": "337x557",
-    "used_on": [".sk-hero-v3__leaf--right (all pages)"],
+    "used_on": [
+      ".sk-hero-v3__leaf--right (all pages)"
+    ],
     "css_token": null,
     "notes": "aria-hidden=true, alt='' always. Decorative only."
   },
@@ -82,7 +102,9 @@
     "type": "hero-product-image",
     "format": "webp",
     "dimensions": "791x399",
-    "used_on": [".sk-hero-v3__product--1 (slide 1)"],
+    "used_on": [
+      ".sk-hero-v3__product--1 (slide 1)"
+    ],
     "css_token": null,
     "notes": "aria-hidden=true, alt='' always. LCP — load eager."
   },
@@ -93,7 +115,9 @@
     "type": "hero-product-image",
     "format": "webp",
     "dimensions": "677x459",
-    "used_on": [".sk-hero-v3__product--2 (slide 2)"],
+    "used_on": [
+      ".sk-hero-v3__product--2 (slide 2)"
+    ],
     "css_token": null,
     "notes": "Use data-src attribute (not src) — slider JS loads it on demand."
   },
@@ -104,7 +128,10 @@
     "type": "cta-background",
     "format": "png",
     "dimensions": "landscape",
-    "used_on": ["CTA strip backgrounds", "Academy section backgrounds"],
+    "used_on": [
+      "CTA strip backgrounds",
+      "Academy section backgrounds"
+    ],
     "css_token": "--sk-img-academy-bg",
     "notes": "Apply dark or green overlay (rgba) when using as background behind text"
   },
@@ -115,7 +142,9 @@
     "type": "font",
     "format": "woff2",
     "dimensions": null,
-    "used_on": ["@font-face declaration in all pages"],
+    "used_on": [
+      "@font-face declaration in all pages"
+    ],
     "css_token": null,
     "notes": "ALWAYS use font-weight: 400 with this font. Never 500/600/700."
   },
@@ -126,7 +155,9 @@
     "type": "font",
     "format": "woff",
     "dimensions": null,
-    "used_on": ["@font-face declaration in all pages (as fallback)"],
+    "used_on": [
+      "@font-face declaration in all pages (as fallback)"
+    ],
     "css_token": null,
     "notes": "Include after woff2 in @font-face src list"
   },
@@ -137,8 +168,2975 @@
     "type": "product-thumbnail-pattern",
     "format": "jpg",
     "dimensions": "406x406",
-    "used_on": ["product cards", "shop listings"],
+    "used_on": [
+      "product cards",
+      "shop listings"
+    ],
     "css_token": null,
     "notes": "Exact YYYY/MM upload path must be fetched from the product page. Full-size uses same URL without -406x406 suffix."
+  },
+  {
+    "id": "wp-media-8444",
+    "url": "https://skintense.be/wp-content/uploads/2026/06/skintense-routine-1b7cc346-3bec-4139-9ecb-71f0c44f6599-1.png",
+    "description": "Hormonaal Breakout Basisroutine",
+    "type": "product-image",
+    "format": "png",
+    "dimensions": "2048x2048",
+    "used_on": [
+      "product/hormonaal-breakout-basisroutine"
+    ],
+    "product_slug": "hormonaal-breakout-basisroutine",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/06/skintense-routine-1b7cc346-3bec-4139-9ecb-71f0c44f6599-1-406x406.png",
+    "notes": "Product: Hormonaal Breakout Basisroutine"
+  },
+  {
+    "id": "wp-media-8301",
+    "url": "https://skintense.be/wp-content/uploads/2026/05/skintense-product-7841-gmc-1600.jpg",
+    "description": "Dermo Essential Rich M Cream",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1600x1600",
+    "used_on": [
+      "product/dermo-essential-rich-m-cream"
+    ],
+    "product_slug": "dermo-essential-rich-m-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/05/skintense-product-7841-gmc-1600-406x406.jpg",
+    "notes": "Product: Dermo Essential Rich M Cream"
+  },
+  {
+    "id": "wp-media-8300",
+    "url": "https://skintense.be/wp-content/uploads/2026/05/skintense-product-7866-gmc-1600.jpg",
+    "description": "Young Adult Acne Baseline – Dermo Protection Sun Rescue Cream",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1600x1600",
+    "used_on": [
+      "product/dermo-protection-sun-rescue-cream"
+    ],
+    "product_slug": "dermo-protection-sun-rescue-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/05/skintense-product-7866-gmc-1600-406x406.jpg",
+    "notes": "Product: Dermo Protection Sun Rescue Cream"
+  },
+  {
+    "id": "wp-media-8289",
+    "url": "https://skintense.be/wp-content/uploads/2026/05/final-9x5nUwEwyYRNBjg-nLX4g_LQb9DZsJ.png",
+    "description": "final-9x5nUwEwyYRNBjg-nLX4g_LQb9DZsJ",
+    "type": "product-thumbnail",
+    "format": "png",
+    "dimensions": "1664x640",
+    "used_on": [],
+    "product_slug": null,
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/05/final-9x5nUwEwyYRNBjg-nLX4g_LQb9DZsJ-406x406.png",
+    "notes": null
+  },
+  {
+    "id": "wp-media-7878",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/corthe-eye-cear-1.webp",
+    "description": "Dermo Rejuvenation De-Aging Care Eye&#038;Neck Cream",
+    "type": "product-image",
+    "format": "webp",
+    "dimensions": "768x768",
+    "used_on": [
+      "product/dermo-rejuvenation-de-aging-care-eyeneck-cream"
+    ],
+    "product_slug": "dermo-rejuvenation-de-aging-care-eyeneck-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/corthe-eye-cear-1-406x406.webp",
+    "notes": "Product: Dermo Rejuvenation De-Aging Care Eye&Neck Cream"
+  },
+  {
+    "id": "wp-media-7877",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/corthe-eye-care.avif",
+    "description": "Intense Anti-Aging 30, 50 – Dermo Rejuvenation De-Aging Care Eye&Neck Cream",
+    "type": "product-image",
+    "format": "avif",
+    "dimensions": "772x1024",
+    "used_on": [
+      "product/dermo-rejuvenation-de-aging-care-eyeneck-cream"
+    ],
+    "product_slug": "dermo-rejuvenation-de-aging-care-eyeneck-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/corthe-eye-care-406x406.avif",
+    "notes": "Product: Dermo Rejuvenation De-Aging Care Eye&Neck Cream"
+  },
+  {
+    "id": "wp-media-7874",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/sun-block.avif",
+    "description": "Young Adult Acne Routine – Dermo Protection Ultra Sun Block",
+    "type": "product-image",
+    "format": "avif",
+    "dimensions": "772x1024",
+    "used_on": [
+      "product/dermo-protection-ultra-sun-block"
+    ],
+    "product_slug": "dermo-protection-ultra-sun-block",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/sun-block-406x406.avif",
+    "notes": "Product: Dermo Protection Ultra Sun Block"
+  },
+  {
+    "id": "wp-media-7873",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/sun-block-2.jpg",
+    "description": "Dermo Protection Ultra Sun Block",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "720x713",
+    "used_on": [
+      "product/dermo-protection-ultra-sun-block"
+    ],
+    "product_slug": "dermo-protection-ultra-sun-block",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/sun-block-2-406x406.jpg",
+    "notes": "Product: Dermo Protection Ultra Sun Block"
+  },
+  {
+    "id": "wp-media-7872",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/sun-block-1.webp",
+    "description": "Dermo Protection Ultra Sun Block",
+    "type": "product-image",
+    "format": "webp",
+    "dimensions": "600x600",
+    "used_on": [
+      "product/dermo-protection-ultra-sun-block"
+    ],
+    "product_slug": "dermo-protection-ultra-sun-block",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/sun-block-1-406x406.webp",
+    "notes": "Product: Dermo Protection Ultra Sun Block"
+  },
+  {
+    "id": "wp-media-7869",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/sun-rescue.avif",
+    "description": "Young Adult Acne Baseline – Dermo Protection Sun Rescue Cream",
+    "type": "product-image",
+    "format": "avif",
+    "dimensions": "772x1024",
+    "used_on": [
+      "product/dermo-protection-sun-rescue-cream"
+    ],
+    "product_slug": "dermo-protection-sun-rescue-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/sun-rescue-406x406.avif",
+    "notes": "Product: Dermo Protection Sun Rescue Cream"
+  },
+  {
+    "id": "wp-media-7868",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/sun-rescue-50-3.webp",
+    "description": "Dermo Protection Sun Rescue Cream",
+    "type": "product-image",
+    "format": "webp",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/dermo-protection-sun-rescue-cream"
+    ],
+    "product_slug": "dermo-protection-sun-rescue-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/sun-rescue-50-3-406x406.webp",
+    "notes": "Product: Dermo Protection Sun Rescue Cream"
+  },
+  {
+    "id": "wp-media-7867",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/sun-rescue-50-1.jpg",
+    "description": "Dermo Protection Sun Rescue Cream",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "400x267",
+    "used_on": [
+      "product/dermo-protection-sun-rescue-cream"
+    ],
+    "product_slug": "dermo-protection-sun-rescue-cream",
+    "thumbnail_406": null,
+    "notes": "Product: Dermo Protection Sun Rescue Cream"
+  },
+  {
+    "id": "wp-media-7864",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/UV-BLOCK-SPF-50-PA-3.jpg",
+    "description": "UV Block Cream SPF50+ PA++++",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1080x1868",
+    "used_on": [
+      "product/uv-block-cream-spf50-pa"
+    ],
+    "product_slug": "uv-block-cream-spf50-pa",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/UV-BLOCK-SPF-50-PA-3-406x406.jpg",
+    "notes": "Product: UV Block Cream SPF50+ PA++++"
+  },
+  {
+    "id": "wp-media-7863",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/UV-BLOCK-SPF-50-PA-.jpg",
+    "description": "Essential Anti-Aging Basis – UV Block Cream SPF50+ PA++++",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/uv-block-cream-spf50-pa"
+    ],
+    "product_slug": "uv-block-cream-spf50-pa",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/UV-BLOCK-SPF-50-PA--406x406.jpg",
+    "notes": "Product: UV Block Cream SPF50+ PA++++"
+  },
+  {
+    "id": "wp-media-7860",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/uv-block-40-2.jpg",
+    "description": "UV Block Cream SPF40 PA++",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1000x1000",
+    "used_on": [
+      "product/uv-block-cream-spf40-pa"
+    ],
+    "product_slug": "uv-block-cream-spf40-pa",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/uv-block-40-2-406x406.jpg",
+    "notes": "Product: UV Block Cream SPF40 PA++"
+  },
+  {
+    "id": "wp-media-7859",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/UV-BLOCK-SPF-40-PA-.jpg",
+    "description": "Intense Anti-Aging 30, 50 – UV Block Cream SPF40 PA++",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/uv-block-cream-spf40-pa"
+    ],
+    "product_slug": "uv-block-cream-spf40-pa",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/UV-BLOCK-SPF-40-PA--406x406.jpg",
+    "notes": "Product: UV Block Cream SPF40 PA++"
+  },
+  {
+    "id": "wp-media-7858",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/uv-block-40-1.webp",
+    "description": "UV Block Cream SPF40 PA++",
+    "type": "product-image",
+    "format": "webp",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/uv-block-cream-spf40-pa"
+    ],
+    "product_slug": "uv-block-cream-spf40-pa",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/uv-block-40-1-406x406.webp",
+    "notes": "Product: UV Block Cream SPF40 PA++"
+  },
+  {
+    "id": "wp-media-7855",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/moisture-rx-2.webp",
+    "description": "Dermo Essential Moisture-Rx Recharging",
+    "type": "product-image",
+    "format": "webp",
+    "dimensions": "400x335",
+    "used_on": [
+      "product/dermo-essential-moisture-rx-recharging"
+    ],
+    "product_slug": "dermo-essential-moisture-rx-recharging",
+    "thumbnail_406": null,
+    "notes": "Product: Dermo Essential Moisture-Rx Recharging"
+  },
+  {
+    "id": "wp-media-7854",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/moisture-rx-1.webp",
+    "description": "Dermo Essential Moisture-Rx Recharging",
+    "type": "product-image",
+    "format": "webp",
+    "dimensions": "882x882",
+    "used_on": [
+      "product/dermo-essential-moisture-rx-recharging"
+    ],
+    "product_slug": "dermo-essential-moisture-rx-recharging",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/moisture-rx-1-406x406.webp",
+    "notes": "Product: Dermo Essential Moisture-Rx Recharging"
+  },
+  {
+    "id": "wp-media-7853",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/moisture-rx-.jpg",
+    "description": "Young Adult Acne Routine – Dermo Essential Moisture-Rx Recharging",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "800x1061",
+    "used_on": [
+      "product/dermo-essential-moisture-rx-recharging"
+    ],
+    "product_slug": "dermo-essential-moisture-rx-recharging",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/moisture-rx--406x406.jpg",
+    "notes": "Product: Dermo Essential Moisture-Rx Recharging"
+  },
+  {
+    "id": "wp-media-7851",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/rich-m-lotion-3.jpg",
+    "description": "Dermo Essential Rich M Lotion",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "600x593",
+    "used_on": [
+      "product/dermo-essential-rich-m-lotion"
+    ],
+    "product_slug": "dermo-essential-rich-m-lotion",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/rich-m-lotion-3-406x406.jpg",
+    "notes": "Product: Dermo Essential Rich M Lotion"
+  },
+  {
+    "id": "wp-media-7848",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/rich-m-lotion.avif",
+    "description": "Dermo Essential Rich M Lotion",
+    "type": "product-image",
+    "format": "avif",
+    "dimensions": "772x1024",
+    "used_on": [
+      "product/dermo-essential-rich-m-lotion"
+    ],
+    "product_slug": "dermo-essential-rich-m-lotion",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/rich-m-lotion-406x406.avif",
+    "notes": "Product: Dermo Essential Rich M Lotion"
+  },
+  {
+    "id": "wp-media-7847",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/rich-m-lotion-1.webp",
+    "description": "Dermo Essential Rich M Lotion",
+    "type": "product-image",
+    "format": "webp",
+    "dimensions": "715x658",
+    "used_on": [
+      "product/dermo-essential-rich-m-lotion"
+    ],
+    "product_slug": "dermo-essential-rich-m-lotion",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/rich-m-lotion-1-406x406.webp",
+    "notes": "Product: Dermo Essential Rich M Lotion"
+  },
+  {
+    "id": "wp-media-7843",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/rich-m-cream.avif",
+    "description": "Dermo Essential Rich M Cream",
+    "type": "product-image",
+    "format": "avif",
+    "dimensions": "772x1024",
+    "used_on": [
+      "product/dermo-essential-rich-m-cream"
+    ],
+    "product_slug": "dermo-essential-rich-m-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/rich-m-cream-406x406.avif",
+    "notes": "Product: Dermo Essential Rich M Cream"
+  },
+  {
+    "id": "wp-media-7842",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/rich-m-cream-1.webp",
+    "description": "Dermo Essential Rich M Cream",
+    "type": "product-image",
+    "format": "webp",
+    "dimensions": "828x828",
+    "used_on": [
+      "product/dermo-essential-rich-m-cream"
+    ],
+    "product_slug": "dermo-essential-rich-m-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/rich-m-cream-1-406x406.webp",
+    "notes": "Product: Dermo Essential Rich M Cream"
+  },
+  {
+    "id": "wp-media-7839",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/ami-sterol.jpg",
+    "description": "Kalmerende routine voor eczeemgevoelige huid – Ami-Sterol Cream",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "500x500",
+    "used_on": [
+      "product/ami-sterol-cream"
+    ],
+    "product_slug": "ami-sterol-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/ami-sterol-406x406.jpg",
+    "notes": "Product: Ami-Sterol Cream"
+  },
+  {
+    "id": "wp-media-7838",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/ami-sterol.jpeg",
+    "description": "Ami-Sterol Cream",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "226x223",
+    "used_on": [
+      "product/ami-sterol-cream"
+    ],
+    "product_slug": "ami-sterol-cream",
+    "thumbnail_406": null,
+    "notes": "Product: Ami-Sterol Cream"
+  },
+  {
+    "id": "wp-media-7837",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/ami-sterol-2.jpg",
+    "description": "Ami-Sterol Cream",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "800x800",
+    "used_on": [
+      "product/ami-sterol-cream"
+    ],
+    "product_slug": "ami-sterol-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/ami-sterol-2-406x406.jpg",
+    "notes": "Product: Ami-Sterol Cream"
+  },
+  {
+    "id": "wp-media-7836",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/ami-sterol-1.avif",
+    "description": "Ami-Sterol Cream",
+    "type": "product-image",
+    "format": "avif",
+    "dimensions": "1021x1024",
+    "used_on": [
+      "product/ami-sterol-cream"
+    ],
+    "product_slug": "ami-sterol-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/ami-sterol-1-406x406.avif",
+    "notes": "Product: Ami-Sterol Cream"
+  },
+  {
+    "id": "wp-media-7834",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/skin-hydration-emulsion-2-scaled.webp",
+    "description": "Skin Hydration Anti-Aging Emulsion",
+    "type": "product-image",
+    "format": "webp",
+    "dimensions": "2560x2560",
+    "used_on": [
+      "product/skin-hydration-anti-aging-emulsion"
+    ],
+    "product_slug": "skin-hydration-anti-aging-emulsion",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/skin-hydration-emulsion-2-406x406.webp",
+    "notes": "Product: Skin Hydration Anti-Aging Emulsion"
+  },
+  {
+    "id": "wp-media-7833",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/skin-hydration-emulsion--scaled.webp",
+    "description": "Skin Hydration Anti-Aging Emulsion",
+    "type": "product-image",
+    "format": "webp",
+    "dimensions": "2560x2560",
+    "used_on": [
+      "product/skin-hydration-anti-aging-emulsion"
+    ],
+    "product_slug": "skin-hydration-anti-aging-emulsion",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/skin-hydration-emulsion--406x406.webp",
+    "notes": "Product: Skin Hydration Anti-Aging Emulsion"
+  },
+  {
+    "id": "wp-media-7832",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/SKIN-HYDRATION-ANTI-AGING-EMULSION.jpg",
+    "description": "Skin Hydration Anti-Aging Emulsion",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/skin-hydration-anti-aging-emulsion"
+    ],
+    "product_slug": "skin-hydration-anti-aging-emulsion",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/SKIN-HYDRATION-ANTI-AGING-EMULSION-406x406.jpg",
+    "notes": "Product: Skin Hydration Anti-Aging Emulsion"
+  },
+  {
+    "id": "wp-media-7822",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/memory-lifting-cream.png",
+    "description": "Memory Lifting Cream",
+    "type": "product-image",
+    "format": "png",
+    "dimensions": "600x573",
+    "used_on": [
+      "product/memory-lifting-cream"
+    ],
+    "product_slug": "memory-lifting-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/memory-lifting-cream-406x406.png",
+    "notes": "Product: Memory Lifting Cream"
+  },
+  {
+    "id": "wp-media-7821",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/memory-lifting-cream-1.png",
+    "description": "Memory Lifting Cream",
+    "type": "product-image",
+    "format": "png",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/memory-lifting-cream"
+    ],
+    "product_slug": "memory-lifting-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/memory-lifting-cream-1-406x406.png",
+    "notes": "Product: Memory Lifting Cream"
+  },
+  {
+    "id": "wp-media-7820",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/memory-lifting-crea-2.jpeg",
+    "description": "Memory Lifting Cream",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1000x1000",
+    "used_on": [
+      "product/memory-lifting-cream"
+    ],
+    "product_slug": "memory-lifting-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/memory-lifting-crea-2-406x406.jpeg",
+    "notes": "Product: Memory Lifting Cream"
+  },
+  {
+    "id": "wp-media-7816",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/MESO-NUTRITION-CREAM.jpg",
+    "description": "Meso Nutrition Cream",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/meso-nutrition-cream"
+    ],
+    "product_slug": "meso-nutrition-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/MESO-NUTRITION-CREAM-406x406.jpg",
+    "notes": "Product: Meso Nutrition Cream"
+  },
+  {
+    "id": "wp-media-7815",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/meso-nutrition-cream-1.jpg",
+    "description": "Meso Nutrition Cream",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1000x1000",
+    "used_on": [
+      "product/meso-nutrition-cream"
+    ],
+    "product_slug": "meso-nutrition-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/meso-nutrition-cream-1-406x406.jpg",
+    "notes": "Product: Meso Nutrition Cream"
+  },
+  {
+    "id": "wp-media-7812",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/meso-C-cream-1.jpeg",
+    "description": "Meso C Cream",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "225x225",
+    "used_on": [
+      "product/meso-c-cream"
+    ],
+    "product_slug": "meso-c-cream",
+    "thumbnail_406": null,
+    "notes": "Product: Meso C Cream"
+  },
+  {
+    "id": "wp-media-7811",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/MESO-C-CREAM-1-1.jpg",
+    "description": "Meso C Cream",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/meso-c-cream"
+    ],
+    "product_slug": "meso-c-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/MESO-C-CREAM-1-1-406x406.jpg",
+    "notes": "Product: Meso C Cream"
+  },
+  {
+    "id": "wp-media-7808",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/azulene-care-cream.jpeg",
+    "description": "Azulene Care Cream",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "225x225",
+    "used_on": [
+      "product/azulene-care-cream"
+    ],
+    "product_slug": "azulene-care-cream",
+    "thumbnail_406": null,
+    "notes": "Product: Azulene Care Cream"
+  },
+  {
+    "id": "wp-media-7807",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/azulene-care-cream-2.jpeg",
+    "description": "Azulene Care Cream",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1079x1524",
+    "used_on": [
+      "product/azulene-care-cream"
+    ],
+    "product_slug": "azulene-care-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/azulene-care-cream-2-406x406.jpeg",
+    "notes": "Product: Azulene Care Cream"
+  },
+  {
+    "id": "wp-media-7806",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/AZULENE-CARE-CREAM-.jpg",
+    "description": "Azulene Care Cream",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/azulene-care-cream"
+    ],
+    "product_slug": "azulene-care-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/AZULENE-CARE-CREAM--406x406.jpg",
+    "notes": "Product: Azulene Care Cream"
+  },
+  {
+    "id": "wp-media-7802",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/silk-neck-cream-2.jpg",
+    "description": "Silk Neck Cream",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "600x600",
+    "used_on": [
+      "product/silk-neck-cream"
+    ],
+    "product_slug": "silk-neck-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/silk-neck-cream-2-406x406.jpg",
+    "notes": "Product: Silk Neck Cream"
+  },
+  {
+    "id": "wp-media-7801",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/silk-neck-cream-1.jpg",
+    "description": "Silk Neck Cream",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1000x1000",
+    "used_on": [
+      "product/silk-neck-cream"
+    ],
+    "product_slug": "silk-neck-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/silk-neck-cream-1-406x406.jpg",
+    "notes": "Product: Silk Neck Cream"
+  },
+  {
+    "id": "wp-media-7800",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/Silk-neck-cream-.jpg",
+    "description": "Silk Neck Cream",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/silk-neck-cream"
+    ],
+    "product_slug": "silk-neck-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/Silk-neck-cream--406x406.jpg",
+    "notes": "Product: Silk Neck Cream"
+  },
+  {
+    "id": "wp-media-7797",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/CENTELLA-TC-CREAM.jpg",
+    "description": "Hormonaal Breakout Basisroutine – Centella TC Cream",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/7795"
+    ],
+    "product_slug": "7795",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/CENTELLA-TC-CREAM-406x406.jpg",
+    "notes": "Product: Centella TC Cream"
+  },
+  {
+    "id": "wp-media-7796",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/centella-tc-1.jpg",
+    "description": "Centella TC Cream",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1000x1000",
+    "used_on": [
+      "product/7795"
+    ],
+    "product_slug": "7795",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/centella-tc-1-406x406.jpg",
+    "notes": "Product: Centella TC Cream"
+  },
+  {
+    "id": "wp-media-7793",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/SKIN-HYDRATION-AZULENE-EMULSION.jpg",
+    "description": "Skin Hydration Azulene Emulsion",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/skin-hydration-azulene-emulsion"
+    ],
+    "product_slug": "skin-hydration-azulene-emulsion",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/SKIN-HYDRATION-AZULENE-EMULSION-406x406.jpg",
+    "notes": "Product: Skin Hydration Azulene Emulsion"
+  },
+  {
+    "id": "wp-media-7792",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/azulene-emulsion-2.webp",
+    "description": "Skin Hydration Azulene Emulsion",
+    "type": "product-image",
+    "format": "webp",
+    "dimensions": "500x500",
+    "used_on": [
+      "product/skin-hydration-azulene-emulsion"
+    ],
+    "product_slug": "skin-hydration-azulene-emulsion",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/azulene-emulsion-2-406x406.webp",
+    "notes": "Product: Skin Hydration Azulene Emulsion"
+  },
+  {
+    "id": "wp-media-7791",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/azulene-emulsion-1.webp",
+    "description": "Skin Hydration Azulene Emulsion",
+    "type": "product-image",
+    "format": "webp",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/skin-hydration-azulene-emulsion"
+    ],
+    "product_slug": "skin-hydration-azulene-emulsion",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/azulene-emulsion-1-406x406.webp",
+    "notes": "Product: Skin Hydration Azulene Emulsion"
+  },
+  {
+    "id": "wp-media-7781",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/messo-fills-cream-2.jpeg",
+    "description": "Meso Fills Cream",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "225x225",
+    "used_on": [
+      "product/meso-fills-cream"
+    ],
+    "product_slug": "meso-fills-cream",
+    "thumbnail_406": null,
+    "notes": "Product: Meso Fills Cream"
+  },
+  {
+    "id": "wp-media-7780",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/messo-fills-cream-1.jpg",
+    "description": "Meso Fills Cream",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1000x1000",
+    "used_on": [
+      "product/meso-fills-cream"
+    ],
+    "product_slug": "meso-fills-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/messo-fills-cream-1-406x406.jpg",
+    "notes": "Product: Meso Fills Cream"
+  },
+  {
+    "id": "wp-media-7779",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/MESO-FILLS-CREAM.jpg",
+    "description": "Meso Fills Cream",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/meso-fills-cream"
+    ],
+    "product_slug": "meso-fills-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/MESO-FILLS-CREAM-406x406.jpg",
+    "notes": "Product: Meso Fills Cream"
+  },
+  {
+    "id": "wp-media-7771",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/V-INTENSIVE-EFFECT-CREAM.jpg",
+    "description": "V-Intensive Effect Cream",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/v-intensive-effect-cream"
+    ],
+    "product_slug": "v-intensive-effect-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/V-INTENSIVE-EFFECT-CREAM-406x406.jpg",
+    "notes": "Product: V-Intensive Effect Cream"
+  },
+  {
+    "id": "wp-media-7770",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/v-intensive.jpg",
+    "description": "V-Intensive Effect Cream",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "480x320",
+    "used_on": [
+      "product/v-intensive-effect-cream"
+    ],
+    "product_slug": "v-intensive-effect-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/v-intensive-406x320.jpg",
+    "notes": "Product: V-Intensive Effect Cream"
+  },
+  {
+    "id": "wp-media-7769",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/v-intensive-2.jpg",
+    "description": "V-Intensive Effect Cream",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1200x1783",
+    "used_on": [
+      "product/v-intensive-effect-cream"
+    ],
+    "product_slug": "v-intensive-effect-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/v-intensive-2-406x406.jpg",
+    "notes": "Product: V-Intensive Effect Cream"
+  },
+  {
+    "id": "wp-media-7768",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/v-intensive-1.jpeg",
+    "description": "V-Intensive Effect Cream",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "225x225",
+    "used_on": [
+      "product/v-intensive-effect-cream"
+    ],
+    "product_slug": "v-intensive-effect-cream",
+    "thumbnail_406": null,
+    "notes": "Product: V-Intensive Effect Cream"
+  },
+  {
+    "id": "wp-media-7760",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/S-AMINO-CREAM.jpg",
+    "description": "S-Amino Cream",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/s-amino-cream"
+    ],
+    "product_slug": "s-amino-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/S-AMINO-CREAM-406x406.jpg",
+    "notes": "Product: S-Amino Cream"
+  },
+  {
+    "id": "wp-media-7759",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/s-amino-2.jpeg",
+    "description": "S-Amino Cream",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1080x999",
+    "used_on": [
+      "product/s-amino-cream"
+    ],
+    "product_slug": "s-amino-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/s-amino-2-406x406.jpeg",
+    "notes": "Product: S-Amino Cream"
+  },
+  {
+    "id": "wp-media-7758",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/s-amino-1.jpg",
+    "description": "S-Amino Cream",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1920x1280",
+    "used_on": [
+      "product/s-amino-cream"
+    ],
+    "product_slug": "s-amino-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/s-amino-1-406x406.jpg",
+    "notes": "Product: S-Amino Cream"
+  },
+  {
+    "id": "wp-media-7729",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/anti-wrinkle-mask.avif",
+    "description": "Tienerhuid basisroutine — kalmerend & acne-gericht – Anti-Wrinkle Eye Mask 1 stuk",
+    "type": "product-image",
+    "format": "avif",
+    "dimensions": "600x516",
+    "used_on": [
+      "product/anti-wrinkle-eye-mask-30-stuks"
+    ],
+    "product_slug": "anti-wrinkle-eye-mask-30-stuks",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/anti-wrinkle-mask-406x406.avif",
+    "notes": "Product: Anti-Wrinkle Eye Mask 30 stuks"
+  },
+  {
+    "id": "wp-media-7728",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/anti-wrinkle-mask-2.jpeg",
+    "description": "Anti-Wrinkle Eye Mask 30 stuks",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "225x225",
+    "used_on": [
+      "product/anti-wrinkle-eye-mask-30-stuks"
+    ],
+    "product_slug": "anti-wrinkle-eye-mask-30-stuks",
+    "thumbnail_406": null,
+    "notes": "Product: Anti-Wrinkle Eye Mask 30 stuks"
+  },
+  {
+    "id": "wp-media-7727",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/anti-wrinkle-mask-1.jpg",
+    "description": "Anti-Wrinkle Eye Mask 30 stuks",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1000x1000",
+    "used_on": [
+      "product/anti-wrinkle-eye-mask-30-stuks"
+    ],
+    "product_slug": "anti-wrinkle-eye-mask-30-stuks",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/anti-wrinkle-mask-1-406x406.jpg",
+    "notes": "Product: Anti-Wrinkle Eye Mask 30 stuks"
+  },
+  {
+    "id": "wp-media-7715",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/derma-revive.jpg",
+    "description": "Derma Revive Triple Action Mask 8 stuks",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "398x400",
+    "used_on": [
+      "product/derma-revive-triple-action-mask-8-stuks"
+    ],
+    "product_slug": "derma-revive-triple-action-mask-8-stuks",
+    "thumbnail_406": null,
+    "notes": "Product: Derma Revive Triple Action Mask 8 stuks"
+  },
+  {
+    "id": "wp-media-7714",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/derma-revive-1.png",
+    "description": "Derma Revive Triple Action Mask 8 stuks",
+    "type": "product-image",
+    "format": "png",
+    "dimensions": "600x570",
+    "used_on": [
+      "product/derma-revive-triple-action-mask-8-stuks"
+    ],
+    "product_slug": "derma-revive-triple-action-mask-8-stuks",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/derma-revive-1-406x406.png",
+    "notes": "Product: Derma Revive Triple Action Mask 8 stuks"
+  },
+  {
+    "id": "wp-media-7713",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/producten-dermathod-sibellashop.avif",
+    "description": "Derma Revive Triple Action Mask 8 stuks",
+    "type": "product-image",
+    "format": "avif",
+    "dimensions": "500x500",
+    "used_on": [
+      "product/derma-revive-triple-action-mask-8-stuks"
+    ],
+    "product_slug": "derma-revive-triple-action-mask-8-stuks",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/producten-dermathod-sibellashop-406x406.avif",
+    "notes": "Product: Derma Revive Triple Action Mask 8 stuks"
+  },
+  {
+    "id": "wp-media-7712",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/producten-dermathod-sibellashop-3.avif",
+    "description": "Derma Revive Triple Action Mask 8 stuks",
+    "type": "product-image",
+    "format": "avif",
+    "dimensions": "500x500",
+    "used_on": [
+      "product/derma-revive-triple-action-mask-8-stuks"
+    ],
+    "product_slug": "derma-revive-triple-action-mask-8-stuks",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/producten-dermathod-sibellashop-3-406x406.avif",
+    "notes": "Product: Derma Revive Triple Action Mask 8 stuks"
+  },
+  {
+    "id": "wp-media-7711",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/producten-dermathod-sibellashop-2.avif",
+    "description": "Derma Revive Triple Action Mask 8 stuks",
+    "type": "product-image",
+    "format": "avif",
+    "dimensions": "500x500",
+    "used_on": [
+      "product/derma-revive-triple-action-mask-8-stuks"
+    ],
+    "product_slug": "derma-revive-triple-action-mask-8-stuks",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/producten-dermathod-sibellashop-2-406x406.avif",
+    "notes": "Product: Derma Revive Triple Action Mask 8 stuks"
+  },
+  {
+    "id": "wp-media-7710",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/producten-dermathod-sibellashop-1.avif",
+    "description": "Derma Revive Triple Action Mask 8 stuks",
+    "type": "product-image",
+    "format": "avif",
+    "dimensions": "500x500",
+    "used_on": [
+      "product/derma-revive-triple-action-mask-8-stuks"
+    ],
+    "product_slug": "derma-revive-triple-action-mask-8-stuks",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/producten-dermathod-sibellashop-1-406x406.avif",
+    "notes": "Product: Derma Revive Triple Action Mask 8 stuks"
+  },
+  {
+    "id": "wp-media-7706",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/MESO-HYDRO-MASK-.jpg",
+    "description": "Meso Hydro Mask",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/meso-hydro-mask"
+    ],
+    "product_slug": "meso-hydro-mask",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/MESO-HYDRO-MASK--406x406.jpg",
+    "notes": "Product: Meso Hydro Mask"
+  },
+  {
+    "id": "wp-media-7703",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/PERFECT-LIFTING-MASK.jpg",
+    "description": "Perfect Lifting Mask",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/perfect-lifting-mask"
+    ],
+    "product_slug": "perfect-lifting-mask",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/PERFECT-LIFTING-MASK-406x406.jpg",
+    "notes": "Product: Perfect Lifting Mask"
+  },
+  {
+    "id": "wp-media-7702",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/perfect-lifting-mask-1.jpg",
+    "description": "Perfect Lifting Mask",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1000x1000",
+    "used_on": [
+      "product/perfect-lifting-mask"
+    ],
+    "product_slug": "perfect-lifting-mask",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/perfect-lifting-mask-1-406x406.jpg",
+    "notes": "Product: Perfect Lifting Mask"
+  },
+  {
+    "id": "wp-media-7697",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/meso-ampoule-mask.webp",
+    "description": "Meso Hydro Ampoule Mask 10 stuks",
+    "type": "product-image",
+    "format": "webp",
+    "dimensions": "535x535",
+    "used_on": [
+      "product/meso-hydro-ampoule-mask-10-stuks"
+    ],
+    "product_slug": "meso-hydro-ampoule-mask-10-stuks",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/meso-ampoule-mask-406x406.webp",
+    "notes": "Product: Meso Hydro Ampoule Mask 10 stuks"
+  },
+  {
+    "id": "wp-media-7696",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/meso-ampoule-1.jpeg",
+    "description": "Meso Hydro Ampoule Mask 10 stuks",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "860x873",
+    "used_on": [
+      "product/meso-hydro-ampoule-mask-10-stuks"
+    ],
+    "product_slug": "meso-hydro-ampoule-mask-10-stuks",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/meso-ampoule-1-406x406.jpeg",
+    "notes": "Product: Meso Hydro Ampoule Mask 10 stuks"
+  },
+  {
+    "id": "wp-media-7691",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/spot-night-.avif",
+    "description": "Dermo Pure Spot For Night",
+    "type": "product-image",
+    "format": "avif",
+    "dimensions": "772x1024",
+    "used_on": [
+      "product/dermo-pure-spot-for-night"
+    ],
+    "product_slug": "dermo-pure-spot-for-night",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/spot-night--406x406.avif",
+    "notes": "Product: Dermo Pure Spot For Night"
+  },
+  {
+    "id": "wp-media-7690",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/spot-for-night-1.jpeg",
+    "description": "Dermo Pure Spot For Night",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "780x780",
+    "used_on": [
+      "product/dermo-pure-spot-for-night"
+    ],
+    "product_slug": "dermo-pure-spot-for-night",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/spot-for-night-1-406x406.jpeg",
+    "notes": "Product: Dermo Pure Spot For Night"
+  },
+  {
+    "id": "wp-media-7685",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/cica-ampoule-1.jpeg",
+    "description": "Routine voor gevoelige tienerhuid – Dermo Sensitive Cica Ampoule",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "221x228",
+    "used_on": [
+      "product/dermo-sensitive-cica-ampoule"
+    ],
+    "product_slug": "dermo-sensitive-cica-ampoule",
+    "thumbnail_406": null,
+    "notes": "Product: Dermo Sensitive Cica Ampoule"
+  },
+  {
+    "id": "wp-media-7684",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/cica-ampoule.webp",
+    "description": "Dermo Sensitive Cica Ampoule",
+    "type": "product-image",
+    "format": "webp",
+    "dimensions": "828x821",
+    "used_on": [
+      "product/dermo-sensitive-cica-ampoule"
+    ],
+    "product_slug": "dermo-sensitive-cica-ampoule",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/cica-ampoule-406x406.webp",
+    "notes": "Product: Dermo Sensitive Cica Ampoule"
+  },
+  {
+    "id": "wp-media-7683",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/cica-ampoule.jpg",
+    "description": "Dermo Sensitive Cica Ampoule",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "600x796",
+    "used_on": [
+      "product/dermo-sensitive-cica-ampoule"
+    ],
+    "product_slug": "dermo-sensitive-cica-ampoule",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/cica-ampoule-406x406.jpg",
+    "notes": "Product: Dermo Sensitive Cica Ampoule"
+  },
+  {
+    "id": "wp-media-7680",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/tetrue-.jpg",
+    "description": "Hormonaal Breakout Basisroutine – Dermo Pure Teatree Ampoule",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "603x800",
+    "used_on": [
+      "product/dermo-pure-teatree-ampoule"
+    ],
+    "product_slug": "dermo-pure-teatree-ampoule",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/tetrue--406x406.jpg",
+    "notes": "Product: Dermo Pure Teatree Ampoule"
+  },
+  {
+    "id": "wp-media-7679",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/pure-teatree.webp",
+    "description": "Dermo Pure Teatree Ampoule",
+    "type": "product-image",
+    "format": "webp",
+    "dimensions": "828x828",
+    "used_on": [
+      "product/dermo-pure-teatree-ampoule"
+    ],
+    "product_slug": "dermo-pure-teatree-ampoule",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/pure-teatree-406x406.webp",
+    "notes": "Product: Dermo Pure Teatree Ampoule"
+  },
+  {
+    "id": "wp-media-7678",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/pure-teatree.jpg",
+    "description": "Dermo Pure Teatree Ampoule",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "600x796",
+    "used_on": [
+      "product/dermo-pure-teatree-ampoule"
+    ],
+    "product_slug": "dermo-pure-teatree-ampoule",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/pure-teatree-406x406.jpg",
+    "notes": "Product: Dermo Pure Teatree Ampoule"
+  },
+  {
+    "id": "wp-media-7675",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/corthe-reju-serum.jpg",
+    "description": "Dermo Rejuvenation Bifida Ampoule",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "600x796",
+    "used_on": [
+      "product/dermo-rejuvenation-bifida-ampoule"
+    ],
+    "product_slug": "dermo-rejuvenation-bifida-ampoule",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/corthe-reju-serum-406x406.jpg",
+    "notes": "Product: Dermo Rejuvenation Bifida Ampoule"
+  },
+  {
+    "id": "wp-media-7674",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/corthe-reju-serum-1.jpg",
+    "description": "Dermo Rejuvenation Bifida Ampoule",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "800x800",
+    "used_on": [
+      "product/dermo-rejuvenation-bifida-ampoule"
+    ],
+    "product_slug": "dermo-rejuvenation-bifida-ampoule",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/corthe-reju-serum-1-406x406.jpg",
+    "notes": "Product: Dermo Rejuvenation Bifida Ampoule"
+  },
+  {
+    "id": "wp-media-7668",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/corthe-dermo-bright-serum.jpg",
+    "description": "Post-acne Egaliteit & Herstel – Dermo Bright C Ampoule",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "600x796",
+    "used_on": [
+      "product/dermo-bright-c-ampoule"
+    ],
+    "product_slug": "dermo-bright-c-ampoule",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/corthe-dermo-bright-serum-406x406.jpg",
+    "notes": "Product: Dermo Bright C Ampoule"
+  },
+  {
+    "id": "wp-media-7667",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/Corthe-dermo-bright-serum-1.jpg",
+    "description": "Dermo Bright C Ampoule",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "800x800",
+    "used_on": [
+      "product/dermo-bright-c-ampoule"
+    ],
+    "product_slug": "dermo-bright-c-ampoule",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/Corthe-dermo-bright-serum-1-406x406.jpg",
+    "notes": "Product: Dermo Bright C Ampoule"
+  },
+  {
+    "id": "wp-media-7663",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/SKIN-BOOSTING-ACT-SERUM-1.jpg",
+    "description": "Skin Boosting Act Serum",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/skin-boosting-act-serum"
+    ],
+    "product_slug": "skin-boosting-act-serum",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/SKIN-BOOSTING-ACT-SERUM-1-406x406.jpg",
+    "notes": "Product: Skin Boosting Act Serum"
+  },
+  {
+    "id": "wp-media-7662",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/boosting-serum.webp",
+    "description": "Skin Boosting Act Serum",
+    "type": "product-image",
+    "format": "webp",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/skin-boosting-act-serum"
+    ],
+    "product_slug": "skin-boosting-act-serum",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/boosting-serum-406x406.webp",
+    "notes": "Product: Skin Boosting Act Serum"
+  },
+  {
+    "id": "wp-media-7661",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/boosting-serum-1.webp",
+    "description": "Skin Boosting Act Serum",
+    "type": "product-image",
+    "format": "webp",
+    "dimensions": "584x730",
+    "used_on": [
+      "product/skin-boosting-act-serum"
+    ],
+    "product_slug": "skin-boosting-act-serum",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/boosting-serum-1-406x406.webp",
+    "notes": "Product: Skin Boosting Act Serum"
+  },
+  {
+    "id": "wp-media-7658",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/SKIN-BRIGHTENING-ACT-SERUM1.jpg",
+    "description": "Skin Brightening Act Serum",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/skin-brightening-act-serum"
+    ],
+    "product_slug": "skin-brightening-act-serum",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/SKIN-BRIGHTENING-ACT-SERUM1-406x406.jpg",
+    "notes": "Product: Skin Brightening Act Serum"
+  },
+  {
+    "id": "wp-media-7657",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/brightning-serum.jpg",
+    "description": "Skin Brightening Act Serum",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1000x1000",
+    "used_on": [
+      "product/skin-brightening-act-serum"
+    ],
+    "product_slug": "skin-brightening-act-serum",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/brightning-serum-406x406.jpg",
+    "notes": "Product: Skin Brightening Act Serum"
+  },
+  {
+    "id": "wp-media-7656",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/brightning-serum-1.jpg",
+    "description": "Skin Brightening Act Serum",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1000x1000",
+    "used_on": [
+      "product/skin-brightening-act-serum"
+    ],
+    "product_slug": "skin-brightening-act-serum",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/brightning-serum-1-406x406.jpg",
+    "notes": "Product: Skin Brightening Act Serum"
+  },
+  {
+    "id": "wp-media-7653",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/blue-hd-serum.jpg",
+    "description": "Blue Energy HD Serum",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "600x315",
+    "used_on": [
+      "product/blue-energy-hd-serum"
+    ],
+    "product_slug": "blue-energy-hd-serum",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/blue-hd-serum-406x315.jpg",
+    "notes": "Product: Blue Energy HD Serum"
+  },
+  {
+    "id": "wp-media-7652",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/blue-hd-serum-1.jpg",
+    "description": "Blue Energy HD Serum",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1000x1000",
+    "used_on": [
+      "product/blue-energy-hd-serum"
+    ],
+    "product_slug": "blue-energy-hd-serum",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/blue-hd-serum-1-406x406.jpg",
+    "notes": "Product: Blue Energy HD Serum"
+  },
+  {
+    "id": "wp-media-7651",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/Blue-energy-HD-SERUM-1.jpg",
+    "description": "Blue Energy HD Serum",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/blue-energy-hd-serum"
+    ],
+    "product_slug": "blue-energy-hd-serum",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/Blue-energy-HD-SERUM-1-406x406.jpg",
+    "notes": "Product: Blue Energy HD Serum"
+  },
+  {
+    "id": "wp-media-7647",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/pink-hd-serum.avif",
+    "description": "Pink Energy HD Serum",
+    "type": "product-image",
+    "format": "avif",
+    "dimensions": "480x534",
+    "used_on": [
+      "product/pink-energy-hd-serum"
+    ],
+    "product_slug": "pink-energy-hd-serum",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/pink-hd-serum-406x406.avif",
+    "notes": "Product: Pink Energy HD Serum"
+  },
+  {
+    "id": "wp-media-7646",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/pink-hd-serum-1.webp",
+    "description": "Pink Energy HD Serum",
+    "type": "product-image",
+    "format": "webp",
+    "dimensions": "1080x1920",
+    "used_on": [
+      "product/pink-energy-hd-serum"
+    ],
+    "product_slug": "pink-energy-hd-serum",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/pink-hd-serum-1-406x406.webp",
+    "notes": "Product: Pink Energy HD Serum"
+  },
+  {
+    "id": "wp-media-7645",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/Pink-Energy-1.jpg",
+    "description": "Pink Energy HD Serum",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/pink-energy-hd-serum"
+    ],
+    "product_slug": "pink-energy-hd-serum",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/Pink-Energy-1-406x406.jpg",
+    "notes": "Product: Pink Energy HD Serum"
+  },
+  {
+    "id": "wp-media-7641",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/MULTI-VITAMIN-B-HD-SERUM.jpg",
+    "description": "Multi Vitamin B HD Serum",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/multi-vitamin-b-hd-serum"
+    ],
+    "product_slug": "multi-vitamin-b-hd-serum",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/MULTI-VITAMIN-B-HD-SERUM-406x406.jpg",
+    "notes": "Product: Multi Vitamin B HD Serum"
+  },
+  {
+    "id": "wp-media-7640",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/multi-b-serum.jpeg",
+    "description": "Multi Vitamin B HD Serum",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "225x225",
+    "used_on": [
+      "product/multi-vitamin-b-hd-serum"
+    ],
+    "product_slug": "multi-vitamin-b-hd-serum",
+    "thumbnail_406": null,
+    "notes": "Product: Multi Vitamin B HD Serum"
+  },
+  {
+    "id": "wp-media-7639",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/multi-b-serum-1.webp",
+    "description": "Multi Vitamin B HD Serum",
+    "type": "product-image",
+    "format": "webp",
+    "dimensions": "400x600",
+    "used_on": [
+      "product/multi-vitamin-b-hd-serum"
+    ],
+    "product_slug": "multi-vitamin-b-hd-serum",
+    "thumbnail_406": null,
+    "notes": "Product: Multi Vitamin B HD Serum"
+  },
+  {
+    "id": "wp-media-7622",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/vitamine-c-serum.jpg",
+    "description": "Multi Vitamin C HD Serum",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1000x1000",
+    "used_on": [
+      "product/multi-vitamin-c-hd-serum"
+    ],
+    "product_slug": "multi-vitamin-c-hd-serum",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/vitamine-c-serum-406x406.jpg",
+    "notes": "Product: Multi Vitamin C HD Serum"
+  },
+  {
+    "id": "wp-media-7621",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/vitamine-C-serum-1.jpg",
+    "description": "Multi Vitamin C HD Serum",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1000x1000",
+    "used_on": [
+      "product/multi-vitamin-c-hd-serum"
+    ],
+    "product_slug": "multi-vitamin-c-hd-serum",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/vitamine-C-serum-1-406x406.jpg",
+    "notes": "Product: Multi Vitamin C HD Serum"
+  },
+  {
+    "id": "wp-media-7620",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/MULTI-VITAMIN-C-HD-SERUM1.jpg",
+    "description": "Essential Anti-Aging Basis – Multi Vitamin C HD Serum",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/multi-vitamin-c-hd-serum"
+    ],
+    "product_slug": "multi-vitamin-c-hd-serum",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/MULTI-VITAMIN-C-HD-SERUM1-406x406.jpg",
+    "notes": "Product: Multi Vitamin C HD Serum"
+  },
+  {
+    "id": "wp-media-7617",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/skin-hydration-oil.png",
+    "description": "Skin Hydration Anti-Aging Oil",
+    "type": "product-image",
+    "format": "png",
+    "dimensions": "600x600",
+    "used_on": [
+      "product/skin-hydration-anti-aging-oil"
+    ],
+    "product_slug": "skin-hydration-anti-aging-oil",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/skin-hydration-oil-406x406.png",
+    "notes": "Product: Skin Hydration Anti-Aging Oil"
+  },
+  {
+    "id": "wp-media-7616",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/skin-hydration-oil-3.webp",
+    "description": "Skin Hydration Anti-Aging Oil",
+    "type": "product-image",
+    "format": "webp",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/skin-hydration-anti-aging-oil"
+    ],
+    "product_slug": "skin-hydration-anti-aging-oil",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/skin-hydration-oil-3-406x406.webp",
+    "notes": "Product: Skin Hydration Anti-Aging Oil"
+  },
+  {
+    "id": "wp-media-7615",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/skin-hydration-oil-2.webp",
+    "description": "Skin Hydration Anti-Aging Oil",
+    "type": "product-image",
+    "format": "webp",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/skin-hydration-anti-aging-oil"
+    ],
+    "product_slug": "skin-hydration-anti-aging-oil",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/skin-hydration-oil-2-406x406.webp",
+    "notes": "Product: Skin Hydration Anti-Aging Oil"
+  },
+  {
+    "id": "wp-media-7614",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/skin-hydration-oil-1.webp",
+    "description": "Skin Hydration Anti-Aging Oil",
+    "type": "product-image",
+    "format": "webp",
+    "dimensions": "1200x1200",
+    "used_on": [
+      "product/skin-hydration-anti-aging-oil"
+    ],
+    "product_slug": "skin-hydration-anti-aging-oil",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/skin-hydration-oil-1-406x406.webp",
+    "notes": "Product: Skin Hydration Anti-Aging Oil"
+  },
+  {
+    "id": "wp-media-7611",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/complex-ac-ampoule.webp",
+    "description": "Teen Sensitive Clear Routine – ISOV Complex AC Ampoule",
+    "type": "product-image",
+    "format": "webp",
+    "dimensions": "700x700",
+    "used_on": [
+      "product/isov-complex-ac-ampoule"
+    ],
+    "product_slug": "isov-complex-ac-ampoule",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/complex-ac-ampoule-406x406.webp",
+    "notes": "Product: ISOV Complex AC Ampoule"
+  },
+  {
+    "id": "wp-media-7610",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/compex-ac-ampoule-1.jpg",
+    "description": "ISOV Complex AC Ampoule",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1024x1024",
+    "used_on": [
+      "product/isov-complex-ac-ampoule"
+    ],
+    "product_slug": "isov-complex-ac-ampoule",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/compex-ac-ampoule-1-406x406.jpg",
+    "notes": "Product: ISOV Complex AC Ampoule"
+  },
+  {
+    "id": "wp-media-7587",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/isov-skin-volumizing-ampoule-100ml-2.jpg",
+    "description": "Skin Volumizing Ampoule",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1000x1000",
+    "used_on": [
+      "product/skin-volumizing-ampoule"
+    ],
+    "product_slug": "skin-volumizing-ampoule",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/isov-skin-volumizing-ampoule-100ml-2-406x406.jpg",
+    "notes": "Product: Skin Volumizing Ampoule"
+  },
+  {
+    "id": "wp-media-7586",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/f813ece2fcbf202d391673c3d679ab87-600x600-1.avif",
+    "description": "Skin Volumizing Ampoule",
+    "type": "product-image",
+    "format": "avif",
+    "dimensions": "600x600",
+    "used_on": [
+      "product/skin-volumizing-ampoule"
+    ],
+    "product_slug": "skin-volumizing-ampoule",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/f813ece2fcbf202d391673c3d679ab87-600x600-1-406x406.avif",
+    "notes": "Product: Skin Volumizing Ampoule"
+  },
+  {
+    "id": "wp-media-7582",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/azulene-care-oil.webp",
+    "description": "Azulene Care Oil",
+    "type": "product-image",
+    "format": "webp",
+    "dimensions": "832x628",
+    "used_on": [
+      "product/azulene-care-oil"
+    ],
+    "product_slug": "azulene-care-oil",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/azulene-care-oil-406x406.webp",
+    "notes": "Product: Azulene Care Oil"
+  },
+  {
+    "id": "wp-media-7578",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/AZULENE-CARE.jpg",
+    "description": "Tiener Clear Routine – Azulene Care Oil",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/azulene-care-oil"
+    ],
+    "product_slug": "azulene-care-oil",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/AZULENE-CARE-406x406.jpg",
+    "notes": "Product: Azulene Care Oil"
+  },
+  {
+    "id": "wp-media-7572",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/radiance-peeling-pad.avif",
+    "description": "5-stappen routine voor vette, acne-gevoelige huid (mannen 20–30) – Radiance LHA Peel Pad 30 stuks",
+    "type": "product-image",
+    "format": "avif",
+    "dimensions": "1024x1024",
+    "used_on": [
+      "product/radiance-lha-peel-pad-30-stuks"
+    ],
+    "product_slug": "radiance-lha-peel-pad-30-stuks",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/radiance-peeling-pad-406x406.avif",
+    "notes": "Product: Radiance LHA Peel Pad 30 stuks"
+  },
+  {
+    "id": "wp-media-7571",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/radiance-peeling-pad-1.avif",
+    "description": "Radiance LHA Peel Pad 30 stuks",
+    "type": "product-image",
+    "format": "avif",
+    "dimensions": "600x600",
+    "used_on": [
+      "product/radiance-lha-peel-pad-30-stuks"
+    ],
+    "product_slug": "radiance-lha-peel-pad-30-stuks",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/radiance-peeling-pad-1-406x406.avif",
+    "notes": "Product: Radiance LHA Peel Pad 30 stuks"
+  },
+  {
+    "id": "wp-media-7560",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/dermo-essential-soothing-facial-toner-772x1024-1.avif",
+    "description": "Young Adult Acne Routine – Dermo Essential Soothing Facial Toner",
+    "type": "product-image",
+    "format": "avif",
+    "dimensions": "772x1024",
+    "used_on": [
+      "product/dermo-essential-soothing-facial-toner"
+    ],
+    "product_slug": "dermo-essential-soothing-facial-toner",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/dermo-essential-soothing-facial-toner-772x1024-1-406x406.avif",
+    "notes": "Product: Dermo Essential Soothing Facial Toner"
+  },
+  {
+    "id": "wp-media-7518",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/SKIN-HYDRATION-MOISTURE-GEL-TONER.jpg",
+    "description": "Skin Hydration Moisture Gel Toner",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/skin-hydration-moisture-gel-toner"
+    ],
+    "product_slug": "skin-hydration-moisture-gel-toner",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/SKIN-HYDRATION-MOISTURE-GEL-TONER-406x406.jpg",
+    "notes": "Product: Skin Hydration Moisture Gel Toner"
+  },
+  {
+    "id": "wp-media-7515",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/SKIN-HYDRATION-TC-TONER3.gif",
+    "description": "Skin Hydration TC Toner",
+    "type": "product-image",
+    "format": "gif",
+    "dimensions": "600x338",
+    "used_on": [
+      "product/skin-hydration-tc-toner"
+    ],
+    "product_slug": "skin-hydration-tc-toner",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/SKIN-HYDRATION-TC-TONER3-406x338.gif",
+    "notes": "Product: Skin Hydration TC Toner"
+  },
+  {
+    "id": "wp-media-7514",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/SKIN-HYDRATION-TC-TONER2.jpg",
+    "description": "Skin Hydration TC Toner",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/skin-hydration-tc-toner"
+    ],
+    "product_slug": "skin-hydration-tc-toner",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/SKIN-HYDRATION-TC-TONER2-406x406.jpg",
+    "notes": "Product: Skin Hydration TC Toner"
+  },
+  {
+    "id": "wp-media-7513",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/SKIN-HYDRATION-TC-TONER.jpg",
+    "description": "5-stappen routine voor vette, acne-gevoelige huid (mannen 20–30) – Skin Hydration TC Toner",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/skin-hydration-tc-toner"
+    ],
+    "product_slug": "skin-hydration-tc-toner",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/SKIN-HYDRATION-TC-TONER-406x406.jpg",
+    "notes": "Product: Skin Hydration TC Toner"
+  },
+  {
+    "id": "wp-media-7478",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/3D-COLLAGEN-SNOW-SOLUTION3.gif",
+    "description": "3D &#038; Collagen Snow Solution",
+    "type": "product-image",
+    "format": "gif",
+    "dimensions": "600x338",
+    "used_on": [
+      "product/3d-collagen-snow-solution"
+    ],
+    "product_slug": "3d-collagen-snow-solution",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/3D-COLLAGEN-SNOW-SOLUTION3-406x338.gif",
+    "notes": "Product: 3D & Collagen Snow Solution"
+  },
+  {
+    "id": "wp-media-7477",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/3D-COLLAGEN-SNOW-SOLUTION2.jpg",
+    "description": "3D &#038; Collagen Snow Solution",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/3d-collagen-snow-solution"
+    ],
+    "product_slug": "3d-collagen-snow-solution",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/3D-COLLAGEN-SNOW-SOLUTION2-406x406.jpg",
+    "notes": "Product: 3D & Collagen Snow Solution"
+  },
+  {
+    "id": "wp-media-7476",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/3D-COLLAGEN-SNOW-SOLUTION.jpg",
+    "description": "3D &#038; Collagen Snow Solution",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/3d-collagen-snow-solution"
+    ],
+    "product_slug": "3d-collagen-snow-solution",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/3D-COLLAGEN-SNOW-SOLUTION-406x406.jpg",
+    "notes": "Product: 3D & Collagen Snow Solution"
+  },
+  {
+    "id": "wp-media-7471",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/SKIN-HYDRATION-ANTI-AGING-TONER2.jpg.jpg",
+    "description": "Skin Hydration Anti-Aging Toner",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/skin-hydration-anti-aging-toner"
+    ],
+    "product_slug": "skin-hydration-anti-aging-toner",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/SKIN-HYDRATION-ANTI-AGING-TONER2.jpg-406x406.jpg",
+    "notes": "Product: Skin Hydration Anti-Aging Toner"
+  },
+  {
+    "id": "wp-media-7470",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/SKIN-HYDRATION-ANTI-AGING-TONER.jpg",
+    "description": "Intense Anti-Aging 30, 50 – Skin Hydration Anti-Aging Toner",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/skin-hydration-anti-aging-toner"
+    ],
+    "product_slug": "skin-hydration-anti-aging-toner",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/SKIN-HYDRATION-ANTI-AGING-TONER-406x406.jpg",
+    "notes": "Product: Skin Hydration Anti-Aging Toner"
+  },
+  {
+    "id": "wp-media-7461",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/BG_Azulene-Care-Mist-120ml.jpg",
+    "description": "Azulene Care Mist",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "2480x2480",
+    "used_on": [
+      "product/azulene-care-mist"
+    ],
+    "product_slug": "azulene-care-mist",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/BG_Azulene-Care-Mist-120ml-406x406.jpg",
+    "notes": "Product: Azulene Care Mist"
+  },
+  {
+    "id": "wp-media-7460",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/Azulene-mist.jpg",
+    "description": "Azulene Care Mist",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1500x2090",
+    "used_on": [
+      "product/azulene-care-mist"
+    ],
+    "product_slug": "azulene-care-mist",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/Azulene-mist-406x406.jpg",
+    "notes": "Product: Azulene Care Mist"
+  },
+  {
+    "id": "wp-media-7458",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/azulene-toner-1.webp",
+    "description": "Skin Hydration Azulene Toner",
+    "type": "product-image",
+    "format": "webp",
+    "dimensions": "550x550",
+    "used_on": [
+      "product/skin-hydration-azulene-toner"
+    ],
+    "product_slug": "skin-hydration-azulene-toner",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/azulene-toner-1-406x406.webp",
+    "notes": "Product: Skin Hydration Azulene Toner"
+  },
+  {
+    "id": "wp-media-7457",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/azulene-toner.jpeg",
+    "description": "Skin Hydration Azulene Toner",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1736x1885",
+    "used_on": [
+      "product/skin-hydration-azulene-toner"
+    ],
+    "product_slug": "skin-hydration-azulene-toner",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/azulene-toner-406x406.jpeg",
+    "notes": "Product: Skin Hydration Azulene Toner"
+  },
+  {
+    "id": "wp-media-7456",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/BG_Skin-Hydration-Azulene-Toner.jpg",
+    "description": "Skin Hydration Azulene Toner",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "2480x2480",
+    "used_on": [
+      "product/skin-hydration-azulene-toner"
+    ],
+    "product_slug": "skin-hydration-azulene-toner",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/BG_Skin-Hydration-Azulene-Toner-406x406.jpg",
+    "notes": "Product: Skin Hydration Azulene Toner"
+  },
+  {
+    "id": "wp-media-6903",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/dermo-essential-cleansing-oil-600x796-1.jpg",
+    "description": "Dermo Essential Cleansing Oil",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "600x796",
+    "used_on": [
+      "product/dermo-essential-cleansing-oil"
+    ],
+    "product_slug": "dermo-essential-cleansing-oil",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/dermo-essential-cleansing-oil-600x796-1-406x406.jpg",
+    "notes": "Product: Dermo Essential Cleansing Oil"
+  },
+  {
+    "id": "wp-media-6896",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/dermo-pure-cleansing-foam-2-2-600x796-1.jpg",
+    "description": "Young Adult Acne Routine – Dermo Pure Cleansing Foam",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "600x796",
+    "used_on": [
+      "product/dermo-pure-cleansing-foam"
+    ],
+    "product_slug": "dermo-pure-cleansing-foam",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/dermo-pure-cleansing-foam-2-2-600x796-1-406x406.jpg",
+    "notes": "Product: Dermo Pure Cleansing Foam"
+  },
+  {
+    "id": "wp-media-6891",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/dermo-essential-foaming-gel-cleanser-600x796-1.jpg",
+    "description": "Essential Anti-Aging Basis – Dermo Essential Foaming Gel Cleanser",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "600x796",
+    "used_on": [
+      "product/dermo-essential-foaming-gel-cleanser"
+    ],
+    "product_slug": "dermo-essential-foaming-gel-cleanser",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/dermo-essential-foaming-gel-cleanser-600x796-1-406x406.jpg",
+    "notes": "Product: Dermo Essential Foaming Gel Cleanser"
+  },
+  {
+    "id": "wp-media-6887",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/dermo-essential-cleansing-milk-600x796-1.jpg",
+    "description": "Dermo Essential Cleansing Milk",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "600x796",
+    "used_on": [
+      "product/dermo-essential-cleansing-milk"
+    ],
+    "product_slug": "dermo-essential-cleansing-milk",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/dermo-essential-cleansing-milk-600x796-1-406x406.jpg",
+    "notes": "Product: Dermo Essential Cleansing Milk"
+  },
+  {
+    "id": "wp-media-6884",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/Smart-form-3.jpg",
+    "description": "Smart Form Peeling Deep Cleanser",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "440x244",
+    "used_on": [
+      "product/smart-form-peeling-deep-cleanser"
+    ],
+    "product_slug": "smart-form-peeling-deep-cleanser",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/Smart-form-3-406x244.jpg",
+    "notes": "Product: Smart Form Peeling Deep Cleanser"
+  },
+  {
+    "id": "wp-media-6883",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/Smart-form-2.jpg",
+    "description": "Smart Form Peeling Deep Cleanser",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/smart-form-peeling-deep-cleanser"
+    ],
+    "product_slug": "smart-form-peeling-deep-cleanser",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/Smart-form-2-406x406.jpg",
+    "notes": "Product: Smart Form Peeling Deep Cleanser"
+  },
+  {
+    "id": "wp-media-6882",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/Smart-Form-1.jpg",
+    "description": "Smart Form Peeling Deep Cleanser",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/smart-form-peeling-deep-cleanser"
+    ],
+    "product_slug": "smart-form-peeling-deep-cleanser",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/Smart-Form-1-406x406.jpg",
+    "notes": "Product: Smart Form Peeling Deep Cleanser"
+  },
+  {
+    "id": "wp-media-6879",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/skin-hydration-cleansing-gel-1.png",
+    "description": "Intense Anti-Aging 30, 50 – Skin Hydration Cleansing Gel 150 ml",
+    "type": "product-image",
+    "format": "png",
+    "dimensions": "600x589",
+    "used_on": [
+      "product/skin-hydration-cleansing-gel-150-ml"
+    ],
+    "product_slug": "skin-hydration-cleansing-gel-150-ml",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/skin-hydration-cleansing-gel-1-406x406.png",
+    "notes": "Product: Skin Hydration Cleansing Gel 150 ml"
+  },
+  {
+    "id": "wp-media-6876",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/point-make-up-remover-600x603-1.avif",
+    "description": "Dermo Essential Point Make-Up Remover",
+    "type": "product-image",
+    "format": "avif",
+    "dimensions": "600x603",
+    "used_on": [
+      "product/dermo-essential-point-make-up-remover"
+    ],
+    "product_slug": "dermo-essential-point-make-up-remover",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/point-make-up-remover-600x603-1-406x406.avif",
+    "notes": "Product: Dermo Essential Point Make-Up Remover"
+  },
+  {
+    "id": "wp-media-6873",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/skin-hydration-kit-1.avif",
+    "description": "Skin Hydration Essential Kit",
+    "type": "product-image",
+    "format": "avif",
+    "dimensions": "600x600",
+    "used_on": [
+      "product/skin-hydration-essential-kit"
+    ],
+    "product_slug": "skin-hydration-essential-kit",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/skin-hydration-kit-1-406x406.avif",
+    "notes": "Product: Skin Hydration Essential Kit"
+  },
+  {
+    "id": "wp-media-6870",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/PP_8-pH-Balance-Cleansing-Cream-scaled.jpg",
+    "description": "8″ pH Balance Cleansing Cream",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1707x2560",
+    "used_on": [
+      "product/8%e2%80%b3-ph-balance-cleansing-cream"
+    ],
+    "product_slug": "8%e2%80%b3-ph-balance-cleansing-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/PP_8-pH-Balance-Cleansing-Cream-406x406.jpg",
+    "notes": "Product: 8″ pH Balance Cleansing Cream"
+  },
+  {
+    "id": "wp-media-6869",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/BG_8-pH-Balance-Cleansing-Cream.jpg",
+    "description": "8″ pH Balance Cleansing Cream",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "2480x2480",
+    "used_on": [
+      "product/8%e2%80%b3-ph-balance-cleansing-cream"
+    ],
+    "product_slug": "8%e2%80%b3-ph-balance-cleansing-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/BG_8-pH-Balance-Cleansing-Cream-406x406.jpg",
+    "notes": "Product: 8″ pH Balance Cleansing Cream"
+  },
+  {
+    "id": "wp-media-6865",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/My-bloss-4.webp",
+    "description": "Holy Grow Wimperserum",
+    "type": "product-image",
+    "format": "webp",
+    "dimensions": "550x550",
+    "used_on": [
+      "product/holy-grow-wimperserum"
+    ],
+    "product_slug": "holy-grow-wimperserum",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/My-bloss-4-406x406.webp",
+    "notes": "Product: Holy Grow Wimperserum"
+  },
+  {
+    "id": "wp-media-6864",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/My-bloss-3.webp",
+    "description": "Holy Grow Wimperserum",
+    "type": "product-image",
+    "format": "webp",
+    "dimensions": "550x550",
+    "used_on": [
+      "product/holy-grow-wimperserum"
+    ],
+    "product_slug": "holy-grow-wimperserum",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/My-bloss-3-406x406.webp",
+    "notes": "Product: Holy Grow Wimperserum"
+  },
+  {
+    "id": "wp-media-6863",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/My-bloss-2.webp",
+    "description": "Holy Grow Wimperserum",
+    "type": "product-image",
+    "format": "webp",
+    "dimensions": "550x550",
+    "used_on": [
+      "product/holy-grow-wimperserum"
+    ],
+    "product_slug": "holy-grow-wimperserum",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/My-bloss-2-406x406.webp",
+    "notes": "Product: Holy Grow Wimperserum"
+  },
+  {
+    "id": "wp-media-6862",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/My-bloss-1.webp",
+    "description": "Holy Grow Wimperserum",
+    "type": "product-image",
+    "format": "webp",
+    "dimensions": "550x550",
+    "used_on": [
+      "product/holy-grow-wimperserum"
+    ],
+    "product_slug": "holy-grow-wimperserum",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/My-bloss-1-406x406.webp",
+    "notes": "Product: Holy Grow Wimperserum"
+  },
+  {
+    "id": "wp-media-6859",
+    "url": "https://skintense.be/wp-content/uploads/2025/11/my-bloss-masker-1.webp",
+    "description": "Lash and Brow Therapy Overnight Botox Mask",
+    "type": "product-image",
+    "format": "webp",
+    "dimensions": "550x550",
+    "used_on": [
+      "product/lash-and-brow-therapy-overnight-botox-mask-2"
+    ],
+    "product_slug": "lash-and-brow-therapy-overnight-botox-mask-2",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2025/11/my-bloss-masker-1-406x406.webp",
+    "notes": "Product: Lash and Brow Therapy Overnight Botox Mask"
+  },
+  {
+    "id": "wp-media-6855",
+    "url": "https://skintense.be/wp-content/uploads/2025/11/my-bloss-primer-1.webp",
+    "description": "My Bloss Primer, First Crush",
+    "type": "product-image",
+    "format": "webp",
+    "dimensions": "550x550",
+    "used_on": [
+      "product/my-bloss-primer-first-crush"
+    ],
+    "product_slug": "my-bloss-primer-first-crush",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2025/11/my-bloss-primer-1-406x406.webp",
+    "notes": "Product: My Bloss Primer, First Crush"
+  },
+  {
+    "id": "wp-media-6853",
+    "url": "https://skintense.be/wp-content/uploads/2025/11/my-bloss-mascara-2.webp",
+    "description": "Mascara Meant To Be",
+    "type": "product-image",
+    "format": "webp",
+    "dimensions": "550x550",
+    "used_on": [
+      "product/mascara-meant-to-be"
+    ],
+    "product_slug": "mascara-meant-to-be",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2025/11/my-bloss-mascara-2-406x406.webp",
+    "notes": "Product: Mascara Meant To Be"
+  },
+  {
+    "id": "wp-media-6852",
+    "url": "https://skintense.be/wp-content/uploads/2025/11/my-bloss-mascara-1.webp",
+    "description": "Mascara Meant To Be",
+    "type": "product-image",
+    "format": "webp",
+    "dimensions": "550x550",
+    "used_on": [
+      "product/mascara-meant-to-be"
+    ],
+    "product_slug": "mascara-meant-to-be",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2025/11/my-bloss-mascara-1-406x406.webp",
+    "notes": "Product: Mascara Meant To Be"
+  },
+  {
+    "id": "wp-media-6849",
+    "url": "https://skintense.be/wp-content/uploads/2025/11/skin-hydration-moisture-emulsion-1.jpg",
+    "description": "Skin Hydration Moisture Emulsion",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1000x1000",
+    "used_on": [
+      "product/skin-hydration-moisture-emulsion"
+    ],
+    "product_slug": "skin-hydration-moisture-emulsion",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2025/11/skin-hydration-moisture-emulsion-1-406x406.jpg",
+    "notes": "Product: Skin Hydration Moisture Emulsion"
+  },
+  {
+    "id": "wp-media-6846",
+    "url": "https://skintense.be/wp-content/uploads/2025/11/589118201_17931317799135802_3432062725174856189_n-e1771004522431.jpg",
+    "description": "Time Reset HD Serum",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1080x1006",
+    "used_on": [
+      "product/time-reset-hd-serum"
+    ],
+    "product_slug": "time-reset-hd-serum",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2025/11/589118201_17931317799135802_3432062725174856189_n-e1771004522431-406x406.jpg",
+    "notes": "Product: Time Reset HD Serum"
+  },
+  {
+    "id": "wp-media-6844",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/MESO-CALMING-AMPOULE-MASK-II-2.jpg",
+    "description": "Meso Calming Ampoule Mask II 1 stuk",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/meso-calming-ampoule-mask-ii-1-stuk"
+    ],
+    "product_slug": "meso-calming-ampoule-mask-ii-1-stuk",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/MESO-CALMING-AMPOULE-MASK-II-2-406x406.jpg",
+    "notes": "Product: Meso Calming Ampoule Mask II 1 stuk"
+  },
+  {
+    "id": "wp-media-6836",
+    "url": "https://skintense.be/wp-content/uploads/2025/11/tc-spot-1.webp",
+    "description": "ISOV TC Spot Solution",
+    "type": "product-image",
+    "format": "webp",
+    "dimensions": "1000x1000",
+    "used_on": [
+      "product/isov-tc-spot-solution"
+    ],
+    "product_slug": "isov-tc-spot-solution",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2025/11/tc-spot-1-406x406.webp",
+    "notes": "Product: ISOV TC Spot Solution"
+  },
+  {
+    "id": "wp-media-6834",
+    "url": "https://skintense.be/wp-content/uploads/2025/11/wrinkke-eye-care-1.jpg",
+    "description": "Wrinkle Care Eye Cream",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "440x440",
+    "used_on": [
+      "product/wrinkle-care-eye-cream"
+    ],
+    "product_slug": "wrinkle-care-eye-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2025/11/wrinkke-eye-care-1-406x406.jpg",
+    "notes": "Product: Wrinkle Care Eye Cream"
+  },
+  {
+    "id": "wp-media-6829",
+    "url": "https://skintense.be/wp-content/uploads/2025/11/Pure-Cleansing-Oil-3.gif",
+    "description": "pH Balance Pure Cleansing Oil",
+    "type": "product-image",
+    "format": "gif",
+    "dimensions": "600x338",
+    "used_on": [
+      "product/ph-balance-pure-cleansing-oil"
+    ],
+    "product_slug": "ph-balance-pure-cleansing-oil",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2025/11/Pure-Cleansing-Oil-3-406x338.gif",
+    "notes": "Product: pH Balance Pure Cleansing Oil"
+  },
+  {
+    "id": "wp-media-6741",
+    "url": "https://skintense.be/wp-content/uploads/2025/11/456161771_1477716812745985_3202408716222572854_n.jpg",
+    "description": "O2 Snow Bubble Activator",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1440x1771",
+    "used_on": [
+      "product/o2-snow-bubble-activator"
+    ],
+    "product_slug": "o2-snow-bubble-activator",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2025/11/456161771_1477716812745985_3202408716222572854_n-406x406.jpg",
+    "notes": "Product: O2 Snow Bubble Activator"
+  },
+  {
+    "id": "wp-media-6735",
+    "url": "https://skintense.be/wp-content/uploads/2025/11/Complex-AC-Bubble-Cleanser3.gif",
+    "description": "Complex AC Bubble Cleanser",
+    "type": "product-image",
+    "format": "gif",
+    "dimensions": "600x338",
+    "used_on": [
+      "product/complex-ac-bubble-cleanser"
+    ],
+    "product_slug": "complex-ac-bubble-cleanser",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2025/11/Complex-AC-Bubble-Cleanser3-406x338.gif",
+    "notes": "Product: Complex AC Bubble Cleanser"
+  },
+  {
+    "id": "wp-media-6734",
+    "url": "https://skintense.be/wp-content/uploads/2025/11/Complex-AC-Bubble-Cleanser2.jpg",
+    "description": "Complex AC Bubble Cleanser",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/complex-ac-bubble-cleanser"
+    ],
+    "product_slug": "complex-ac-bubble-cleanser",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2025/11/Complex-AC-Bubble-Cleanser2-406x406.jpg",
+    "notes": "Product: Complex AC Bubble Cleanser"
+  },
+  {
+    "id": "wp-media-6722",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/Meso-Repair-Cream-Mask-2-Step2.jpg",
+    "description": "Meso Repair Cream Mask 2 Step 10 stuks",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/meso-repair-cream-mask-2-step-10-stuks"
+    ],
+    "product_slug": "meso-repair-cream-mask-2-step-10-stuks",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/Meso-Repair-Cream-Mask-2-Step2-406x406.jpg",
+    "notes": "Product: Meso Repair Cream Mask 2 Step 10 stuks"
+  },
+  {
+    "id": "wp-media-6720",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/night-en-peel-1.jpg",
+    "description": "Night &#038; Peel Cream",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1000x1500",
+    "used_on": [
+      "product/night-peel-cream"
+    ],
+    "product_slug": "night-peel-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/night-en-peel-1-406x406.jpg",
+    "notes": "Product: Night & Peel Cream"
+  },
+  {
+    "id": "wp-media-6719",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/Night-peel-2.jpg",
+    "description": "Night &#038; Peel Cream",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/night-peel-cream"
+    ],
+    "product_slug": "night-peel-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/Night-peel-2-406x406.jpg",
+    "notes": "Product: Night & Peel Cream"
+  },
+  {
+    "id": "wp-media-6715",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/Meso-repair-1.jpg",
+    "description": "Meso Repair Cream",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "500x500",
+    "used_on": [
+      "product/meso-repair-cream"
+    ],
+    "product_slug": "meso-repair-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/Meso-repair-1-406x406.jpg",
+    "notes": "Product: Meso Repair Cream"
+  },
+  {
+    "id": "wp-media-6714",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/Meso-Spicule-cream-2.jpg",
+    "description": "Meso Spicule Cream",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1280x1167",
+    "used_on": [
+      "product/meso-spicule-cream"
+    ],
+    "product_slug": "meso-spicule-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/Meso-Spicule-cream-2-406x406.jpg",
+    "notes": "Product: Meso Spicule Cream"
+  },
+  {
+    "id": "wp-media-6713",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/Meso-Spicule-Cream-1.jpg",
+    "description": "Meso Spicule Cream",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1280x1280",
+    "used_on": [
+      "product/meso-spicule-cream"
+    ],
+    "product_slug": "meso-spicule-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/Meso-Spicule-Cream-1-406x406.jpg",
+    "notes": "Product: Meso Spicule Cream"
+  },
+  {
+    "id": "wp-media-6708",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/MESO-REPAIR-CREAM.webp",
+    "description": "Meso Repair Cream",
+    "type": "product-image",
+    "format": "webp",
+    "dimensions": "1024x1024",
+    "used_on": [
+      "product/meso-repair-cream"
+    ],
+    "product_slug": "meso-repair-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/MESO-REPAIR-CREAM-406x406.webp",
+    "notes": "Product: Meso Repair Cream"
+  },
+  {
+    "id": "wp-media-6707",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/MESO-REPAIR-CREAM.jpg",
+    "description": "Meso Repair Cream",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/meso-repair-cream"
+    ],
+    "product_slug": "meso-repair-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/MESO-REPAIR-CREAM-406x406.jpg",
+    "notes": "Product: Meso Repair Cream"
+  },
+  {
+    "id": "wp-media-6706",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/MESO-C-CREAM-1.jpg",
+    "description": "Meso Repair Cream",
+    "type": "product-image",
+    "format": "jpeg",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/meso-repair-cream"
+    ],
+    "product_slug": "meso-repair-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/MESO-C-CREAM-1-406x406.jpg",
+    "notes": "Product: Meso Repair Cream"
+  },
+  {
+    "id": "wp-media-6436",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/IMG_8994.avif",
+    "description": "HD Serum Premium Edition",
+    "type": "product-image",
+    "format": "avif",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/hd-serum-premium-edition"
+    ],
+    "product_slug": "hd-serum-premium-edition",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/IMG_8994-406x406.avif",
+    "notes": "Product: HD Serum Premium Edition"
+  },
+  {
+    "id": "wp-media-6435",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/IMG_8993.avif",
+    "description": "HD Serum Premium Edition",
+    "type": "product-image",
+    "format": "avif",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/hd-serum-premium-edition"
+    ],
+    "product_slug": "hd-serum-premium-edition",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/IMG_8993-406x406.avif",
+    "notes": "Product: HD Serum Premium Edition"
+  },
+  {
+    "id": "wp-media-6431",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/IMG_8992.png",
+    "description": "Meso Spicule Cream",
+    "type": "product-image",
+    "format": "png",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/meso-spicule-cream"
+    ],
+    "product_slug": "meso-spicule-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/IMG_8992-406x406.png",
+    "notes": "Product: Meso Spicule Cream"
+  },
+  {
+    "id": "wp-media-6418",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/IMG_8991.png",
+    "description": "Night &#038; Peel Cream",
+    "type": "product-image",
+    "format": "png",
+    "dimensions": "1194x1008",
+    "used_on": [
+      "product/night-peel-cream"
+    ],
+    "product_slug": "night-peel-cream",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/IMG_8991-406x406.png",
+    "notes": "Product: Night & Peel Cream"
+  },
+  {
+    "id": "wp-media-6415",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/IMG_8990.png",
+    "description": "Meso Repair Cream Mask 2 Step 10 stuks",
+    "type": "product-image",
+    "format": "png",
+    "dimensions": "1080x1080",
+    "used_on": [
+      "product/meso-repair-cream-mask-2-step-10-stuks"
+    ],
+    "product_slug": "meso-repair-cream-mask-2-step-10-stuks",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2026/02/IMG_8990-406x406.png",
+    "notes": "Product: Meso Repair Cream Mask 2 Step 10 stuks"
+  },
+  {
+    "id": "wp-media-6347",
+    "url": "https://skintense.be/wp-content/uploads/2025/11/IMG_8989.avif",
+    "description": "Derma Priming Peel Booster Pad 30 stuks",
+    "type": "product-image",
+    "format": "avif",
+    "dimensions": "1320x1320",
+    "used_on": [
+      "product/derma-priming-peel-booster-pad-30-stuks"
+    ],
+    "product_slug": "derma-priming-peel-booster-pad-30-stuks",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2025/11/IMG_8989-406x406.avif",
+    "notes": "Product: Derma Priming Peel Booster Pad 30 stuks"
+  },
+  {
+    "id": "wp-media-6346",
+    "url": "https://skintense.be/wp-content/uploads/2025/11/IMG_8988-1.avif",
+    "description": "Derma Priming Peel Booster Pad 30 stuks",
+    "type": "product-image",
+    "format": "avif",
+    "dimensions": "1320x1324",
+    "used_on": [
+      "product/derma-priming-peel-booster-pad-30-stuks"
+    ],
+    "product_slug": "derma-priming-peel-booster-pad-30-stuks",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2025/11/IMG_8988-1-406x406.avif",
+    "notes": "Product: Derma Priming Peel Booster Pad 30 stuks"
+  },
+  {
+    "id": "wp-media-6345",
+    "url": "https://skintense.be/wp-content/uploads/2025/11/IMG_8987.avif",
+    "description": "Derma Priming Peel Booster Pad 30 stuks",
+    "type": "product-image",
+    "format": "avif",
+    "dimensions": "1320x1311",
+    "used_on": [
+      "product/derma-priming-peel-booster-pad-30-stuks"
+    ],
+    "product_slug": "derma-priming-peel-booster-pad-30-stuks",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2025/11/IMG_8987-406x406.avif",
+    "notes": "Product: Derma Priming Peel Booster Pad 30 stuks"
+  },
+  {
+    "id": "wp-media-6342",
+    "url": "https://skintense.be/wp-content/uploads/2025/11/IMG_8986.avif",
+    "description": "Derma Priming Peel Booster Pad 30 stuks",
+    "type": "product-image",
+    "format": "avif",
+    "dimensions": "1320x1324",
+    "used_on": [
+      "product/derma-priming-peel-booster-pad-30-stuks"
+    ],
+    "product_slug": "derma-priming-peel-booster-pad-30-stuks",
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2025/11/IMG_8986-406x406.avif",
+    "notes": "Product: Derma Priming Peel Booster Pad 30 stuks"
+  },
+  {
+    "id": "wp-media-6288",
+    "url": "https://skintense.be/wp-content/uploads/2025/11/be94c4ddc68ffebff8c0f269635f764b-1024x1024-removebg-preview.png",
+    "description": "be94c4ddc68ffebff8c0f269635f764b-1024&#215;1024-removebg-preview",
+    "type": "product-thumbnail",
+    "format": "png",
+    "dimensions": "500x500",
+    "used_on": [],
+    "product_slug": null,
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2025/11/be94c4ddc68ffebff8c0f269635f764b-1024x1024-removebg-preview-406x406.png",
+    "notes": null
+  },
+  {
+    "id": "wp-media-6287",
+    "url": "https://skintense.be/wp-content/uploads/2025/11/163bc62ffd0ef6cb17c4629077d53247-1024x1024-removebg-preview.png",
+    "description": "163bc62ffd0ef6cb17c4629077d53247-1024&#215;1024-removebg-preview",
+    "type": "product-thumbnail",
+    "format": "png",
+    "dimensions": "500x500",
+    "used_on": [],
+    "product_slug": null,
+    "thumbnail_406": "https://skintense.be/wp-content/uploads/2025/11/163bc62ffd0ef6cb17c4629077d53247-1024x1024-removebg-preview-406x406.png",
+    "notes": null
+  },
+  {
+    "id": "wp-media-8654",
+    "url": "https://skintense.be/wp-content/uploads/2026/06/skintense-routine-bc1f60d2-4cd7-4ffe-8b63-67d72ebe2920-3-1.png",
+    "description": "Intense Anti-Aging 30, 50",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "2048x2048",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-8652",
+    "url": "https://skintense.be/wp-content/uploads/2026/06/skintense-routine-bc1f60d2-4cd7-4ffe-8b63-67d72ebe2920-2-1.png",
+    "description": "Intense Anti-Aging 30, 50",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "2048x2048",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-8651",
+    "url": "https://skintense.be/wp-content/uploads/2026/06/skintense-routine-bc1f60d2-4cd7-4ffe-8b63-67d72ebe2920-3.png",
+    "description": "skintense-routine-bc1f60d2-4cd7-4ffe-8b63-67d72ebe2920-3",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "2048x2048",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-8650",
+    "url": "https://skintense.be/wp-content/uploads/2026/06/skintense-routine-bc1f60d2-4cd7-4ffe-8b63-67d72ebe2920-2.png",
+    "description": "skintense-routine-bc1f60d2-4cd7-4ffe-8b63-67d72ebe2920-2",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "2048x2048",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-8648",
+    "url": "https://skintense.be/wp-content/uploads/2026/06/skintense-routine-bc1f60d2-4cd7-4ffe-8b63-67d72ebe2920-1.png",
+    "description": "Intense Anti-Aging 30, 50",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "2048x2048",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-8647",
+    "url": "https://skintense.be/wp-content/uploads/2026/06/skintense-routine-bc1f60d2-4cd7-4ffe-8b63-67d72ebe2920.png",
+    "description": "skintense-routine-bc1f60d2-4cd7-4ffe-8b63-67d72ebe2920",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "2048x2048",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-8463",
+    "url": "https://skintense.be/wp-content/uploads/2026/06/routines-skintense-home.png",
+    "description": "Skintense",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "512x512",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-8448",
+    "url": "https://skintense.be/wp-content/uploads/2026/06/skintense-routine-1f3c1c8b-3b45-43bd-b1f1-346c021777e4-1.png",
+    "description": "Essential Anti-Aging Basis",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "2048x2048",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-8447",
+    "url": "https://skintense.be/wp-content/uploads/2026/06/skintense-routine-1f3c1c8b-3b45-43bd-b1f1-346c021777e4.png",
+    "description": "skintense-routine-1f3c1c8b-3b45-43bd-b1f1-346c021777e4",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "2048x2048",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-8443",
+    "url": "https://skintense.be/wp-content/uploads/2026/06/skintense-routine-1b7cc346-3bec-4139-9ecb-71f0c44f6599.png",
+    "description": "skintense-routine-1b7cc346-3bec-4139-9ecb-71f0c44f6599",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "2048x2048",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-8437",
+    "url": "https://skintense.be/wp-content/uploads/2026/06/skintense-routine-d1ba5e0d-b63b-4793-a848-db2e18baab6f-1.png",
+    "description": "Post-acne Egaliteit & Herstel",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "2048x2048",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-8436",
+    "url": "https://skintense.be/wp-content/uploads/2026/06/skintense-routine-d1ba5e0d-b63b-4793-a848-db2e18baab6f.png",
+    "description": "skintense-routine-d1ba5e0d-b63b-4793-a848-db2e18baab6f",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "2048x2048",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-8283",
+    "url": "https://skintense.be/wp-content/uploads/2026/05/skintense-routine-1b7cc346-3bec-4139-9ecb-71f0c44f6599-1.png",
+    "description": "Hormonaal Breakout Basisroutine",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "2048x2048",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-8282",
+    "url": "https://skintense.be/wp-content/uploads/2026/05/skintense-routine-1b7cc346-3bec-4139-9ecb-71f0c44f6599.png",
+    "description": "skintense-routine-1b7cc346-3bec-4139-9ecb-71f0c44f6599",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "2048x2048",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-8268",
+    "url": "https://skintense.be/wp-content/uploads/2026/05/skintense-routine-658db6b7-2a5d-4817-a436-c9f152e501ee-1.png",
+    "description": "Young Adult Acne Baseline",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "2048x2048",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-8267",
+    "url": "https://skintense.be/wp-content/uploads/2026/05/skintense-routine-658db6b7-2a5d-4817-a436-c9f152e501ee.png",
+    "description": "skintense-routine-658db6b7-2a5d-4817-a436-c9f152e501ee",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "2048x2048",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-8265",
+    "url": "https://skintense.be/wp-content/uploads/2026/05/skintense-routine-89194c3d-669c-4753-8275-ca7f106d7f9c-1.png",
+    "description": "Routine voor gevoelige tienerhuid",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "2048x2048",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-8264",
+    "url": "https://skintense.be/wp-content/uploads/2026/05/skintense-routine-89194c3d-669c-4753-8275-ca7f106d7f9c.png",
+    "description": "skintense-routine-89194c3d-669c-4753-8275-ca7f106d7f9c",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "2048x2048",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-8262",
+    "url": "https://skintense.be/wp-content/uploads/2026/05/skintense-routine-2c44a715-4d34-406b-a755-8f56c12d820e-1.png",
+    "description": "Teen Sensitive Clear Routine",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "2048x2048",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-8261",
+    "url": "https://skintense.be/wp-content/uploads/2026/05/skintense-routine-2c44a715-4d34-406b-a755-8f56c12d820e.png",
+    "description": "skintense-routine-2c44a715-4d34-406b-a755-8f56c12d820e",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "2048x2048",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-8231",
+    "url": "https://skintense.be/wp-content/uploads/2026/05/skintense-routine-79180bf3-e0d7-4a38-9a8a-ad2169453d36-1.png",
+    "description": "Teen Sensitive Clear Routine",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "2048x2048",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-8230",
+    "url": "https://skintense.be/wp-content/uploads/2026/05/skintense-routine-79180bf3-e0d7-4a38-9a8a-ad2169453d36.png",
+    "description": "skintense-routine-79180bf3-e0d7-4a38-9a8a-ad2169453d36",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "2048x2048",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-8222",
+    "url": "https://skintense.be/wp-content/uploads/2026/05/skintense-routine-b61677f0-7101-4887-994a-8b9ece0c3dc7-1.png",
+    "description": "Teen Clear Routine",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "2048x2048",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-8221",
+    "url": "https://skintense.be/wp-content/uploads/2026/05/skintense-routine-b61677f0-7101-4887-994a-8b9ece0c3dc7.png",
+    "description": "skintense-routine-b61677f0-7101-4887-994a-8b9ece0c3dc7",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "2048x2048",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-8186",
+    "url": "https://skintense.be/wp-content/uploads/2026/04/skintense-routine-32741fbb-2bdc-46d4-88c0-b0a500e30bf7-1.png",
+    "description": "Complete kalmerende routine voor de gevoelige huid",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "2048x2048",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-8185",
+    "url": "https://skintense.be/wp-content/uploads/2026/04/skintense-routine-32741fbb-2bdc-46d4-88c0-b0a500e30bf7.png",
+    "description": "skintense-routine-32741fbb-2bdc-46d4-88c0-b0a500e30bf7",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "2048x2048",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-8182",
+    "url": "https://skintense.be/wp-content/uploads/2026/04/skintense-routine-4ca5608e-25e7-4734-9141-060a13e8bbb4-1.png",
+    "description": "Tienerhuid basisroutine — kalmerend & acne-gericht",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "2048x2048",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-8181",
+    "url": "https://skintense.be/wp-content/uploads/2026/04/skintense-routine-4ca5608e-25e7-4734-9141-060a13e8bbb4.png",
+    "description": "skintense-routine-4ca5608e-25e7-4734-9141-060a13e8bbb4",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "2048x2048",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-8128",
+    "url": "https://skintense.be/wp-content/uploads/2026/04/skintense-routine-771d8d86-33f3-40bd-86a7-53f06249c69f-1.png",
+    "description": "Kalmerende routine voor eczeemgevoelige huid",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "2048x2048",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-8127",
+    "url": "https://skintense.be/wp-content/uploads/2026/04/skintense-routine-771d8d86-33f3-40bd-86a7-53f06249c69f.png",
+    "description": "skintense-routine-771d8d86-33f3-40bd-86a7-53f06249c69f",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "2048x2048",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-8124",
+    "url": "https://skintense.be/wp-content/uploads/2026/04/skintense-routine-9db8a760-d900-4c1a-9ba9-e583d06edb5d-1.png",
+    "description": "5-stappen routine voor vette, acne-gevoelige huid (mannen 20–30)",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "2048x2048",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-8123",
+    "url": "https://skintense.be/wp-content/uploads/2026/04/skintense-routine-9db8a760-d900-4c1a-9ba9-e583d06edb5d.png",
+    "description": "skintense-routine-9db8a760-d900-4c1a-9ba9-e583d06edb5d",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "2048x2048",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-8120",
+    "url": "https://skintense.be/wp-content/uploads/2026/04/skintense-routine-e5531e72-80af-4c7e-a3a4-11cb61a29596-1.png",
+    "description": "Acne-routine voor tieners met vette huid",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "2048x2048",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-8119",
+    "url": "https://skintense.be/wp-content/uploads/2026/04/skintense-routine-e5531e72-80af-4c7e-a3a4-11cb61a29596.png",
+    "description": "skintense-routine-e5531e72-80af-4c7e-a3a4-11cb61a29596",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "2048x2048",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-8115",
+    "url": "https://skintense.be/wp-content/uploads/2026/04/skintense-routine-47b3bcd0-00f4-4b4c-8240-4f944c0a32f3-2-scaled-1.png",
+    "description": "Anti-Aging Routine 30–40: Collageenboost & UV-bescherming",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "2560x1086",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-8114",
+    "url": "https://skintense.be/wp-content/uploads/2026/04/skintense-routine-47b3bcd0-00f4-4b4c-8240-4f944c0a32f3-2-scaled.png",
+    "description": "skintense-routine-47b3bcd0-00f4-4b4c-8240-4f944c0a32f3-2",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "2560x1086",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-8112",
+    "url": "https://skintense.be/wp-content/uploads/2026/04/skintense-routine-47b3bcd0-00f4-4b4c-8240-4f944c0a32f3-1-scaled.png",
+    "description": "skintense-routine-47b3bcd0-00f4-4b4c-8240-4f944c0a32f3-1",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "2560x1086",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-8110",
+    "url": "https://skintense.be/wp-content/uploads/2026/04/skintense-routine-47b3bcd0-00f4-4b4c-8240-4f944c0a32f3-scaled.png",
+    "description": "skintense-routine-47b3bcd0-00f4-4b4c-8240-4f944c0a32f3",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "2560x1086",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-6950",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/ChatGPT-Image-14-feb-2026-11_58_35.png",
+    "description": "Skintense",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "1024x1536",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-6783",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/ChatGPT-Image-13-feb-2026-14_38_32.png",
+    "description": "Skintense",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "1536x1024",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-6782",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/ChatGPT-Image-13-feb-2026-14_38_42.png",
+    "description": "Skintense",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "1536x1024",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-6304",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/ChatGPT-Image-7-feb-2026-23_38_28-e1770504102919.png",
+    "description": "Winkelwagen",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "1536x223",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-6284",
+    "url": "https://skintense.be/wp-content/uploads/2025/11/ChatGPT-Image-30-nov-2025-17_57_00.png",
+    "description": "ChatGPT Image 30 nov 2025, 17_57_00",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "1536x1024",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-6281",
+    "url": "https://skintense.be/wp-content/uploads/2025/11/ChatGPT-Image-30-nov-2025-17_10_06.png",
+    "description": "ChatGPT Image 30 nov 2025, 17_10_06",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "1536x1024",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
+  },
+  {
+    "id": "wp-media-6280",
+    "url": "https://skintense.be/wp-content/uploads/2025/11/ChatGPT-Image-30-nov-2025-17_05_21.png",
+    "description": "ChatGPT Image 30 nov 2025, 17_05_21",
+    "type": "content-image",
+    "format": "png",
+    "dimensions": "1536x1024",
+    "used_on": [],
+    "notes": "Synced from WordPress media library"
   }
 ]

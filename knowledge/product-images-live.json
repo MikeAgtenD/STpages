@@ -1,17 +1,17 @@
 [
   {
     "slug": "3d-collagen-snow-solution",
-    "name": "3D &#038; Collagen Snow Solution",
+    "name": "3D & Collagen Snow Solution",
     "url": "https://skintense.be/product/3d-collagen-snow-solution/",
     "image_url": "https://skintense.be/wp-content/uploads/2026/02/3D-COLLAGEN-SNOW-SOLUTION-406x406.jpg",
     "price_eur": "41.99"
   },
   {
-    "slug": "acne-routine-voor-mannen-20-30",
-    "name": "5-stappen routine voor vette, acne-gevoelige huid (mannen 20–30)",
-    "url": "https://skintense.be/product/acne-routine-voor-mannen-20-30/",
-    "image_url": "https://skintense.be/wp-content/uploads/2026/04/skintense-routine-9db8a760-d900-4c1a-9ba9-e583d06edb5d-1-406x406.png",
-    "price_eur": "238.45"
+    "slug": "7795",
+    "name": "Centella TC Cream",
+    "url": "https://skintense.be/product/7795/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/CENTELLA-TC-CREAM-406x406.jpg",
+    "price_eur": "44.99"
   },
   {
     "slug": "8%e2%80%b3-ph-balance-cleansing-cream",
@@ -19,6 +19,13 @@
     "url": "https://skintense.be/product/8%e2%80%b3-ph-balance-cleansing-cream/",
     "image_url": "https://skintense.be/wp-content/uploads/2026/02/BG_8-pH-Balance-Cleansing-Cream-406x406.jpg",
     "price_eur": "42.50"
+  },
+  {
+    "slug": "acne-routine-voor-mannen-20-30",
+    "name": "5-stappen routine voor vette, acne-gevoelige huid (mannen 20–30)",
+    "url": "https://skintense.be/product/acne-routine-voor-mannen-20-30/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/04/skintense-routine-9db8a760-d900-4c1a-9ba9-e583d06edb5d-1-406x406.png",
+    "price_eur": "238.45"
   },
   {
     "slug": "acne-routine-voor-tieners-met-vette-huid",
@@ -84,13 +91,6 @@
     "price_eur": "99.50"
   },
   {
-    "slug": "7795",
-    "name": "Centella TC Cream",
-    "url": "https://skintense.be/product/7795/",
-    "image_url": "https://skintense.be/wp-content/uploads/2026/02/CENTELLA-TC-CREAM-406x406.jpg",
-    "price_eur": "44.99"
-  },
-  {
     "slug": "complete-kalmerende-routine-voor-de-gevoelige-huid",
     "name": "Complete kalmerende routine voor de gevoelige huid",
     "url": "https://skintense.be/product/complete-kalmerende-routine-voor-de-gevoelige-huid/",
@@ -144,7 +144,7 @@
     "name": "Dermo Essential Cleansing Milk",
     "url": "https://skintense.be/product/dermo-essential-cleansing-milk/",
     "image_url": "https://skintense.be/wp-content/uploads/2026/02/dermo-essential-cleansing-milk-600x796-1-406x406.jpg",
-    "price_eur": "0.00"
+    "price_eur": null
   },
   {
     "slug": "dermo-essential-cleansing-oil",
@@ -239,7 +239,7 @@
   },
   {
     "slug": "dermo-rejuvenation-de-aging-care-eyeneck-cream",
-    "name": "Dermo Rejuvenation De-Aging Care Eye&#038;Neck Cream",
+    "name": "Dermo Rejuvenation De-Aging Care Eye&Neck Cream",
     "url": "https://skintense.be/product/dermo-rejuvenation-de-aging-care-eyeneck-cream/",
     "image_url": "https://skintense.be/wp-content/uploads/2026/02/corthe-eye-care-406x406.avif",
     "price_eur": "47.50"
@@ -248,7 +248,7 @@
     "slug": "dermo-sensitive-cica-ampoule",
     "name": "Dermo Sensitive Cica Ampoule",
     "url": "https://skintense.be/product/dermo-sensitive-cica-ampoule/",
-    "image_url": "https://skintense.be/wp-content/uploads/2026/02/cica-ampoule-1.jpeg",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/cica-ampoule-1-406x406.jpeg",
     "price_eur": "50.50"
   },
   {
@@ -270,14 +270,14 @@
     "name": "Holy Grow Lash Serum",
     "url": "https://skintense.be/product/holy-grow-lash-serum/",
     "image_url": "https://skintense.be/wp-content/uploads/2025/11/4_320a09b4-4494-4f99-a7a3-6a61869c283b-406x406.png",
-    "price_eur": "49.00"
+    "price_eur": "49"
   },
   {
     "slug": "holy-grow-wimperserum",
     "name": "Holy Grow Wimperserum",
     "url": "https://skintense.be/product/holy-grow-wimperserum/",
     "image_url": "https://skintense.be/wp-content/uploads/2026/02/My-bloss-1-406x406.webp",
-    "price_eur": "0.00"
+    "price_eur": null
   },
   {
     "slug": "hormonaal-breakout-basisroutine",
@@ -285,6 +285,13 @@
     "url": "https://skintense.be/product/hormonaal-breakout-basisroutine/",
     "image_url": "https://skintense.be/wp-content/uploads/2026/06/skintense-routine-1b7cc346-3bec-4139-9ecb-71f0c44f6599-1-406x406.png",
     "price_eur": "169.63"
+  },
+  {
+    "slug": "intense-anti-aging-30-50-3",
+    "name": "Intense Anti-Aging voor vrouwen van 40 tot 60",
+    "url": "https://skintense.be/product/intense-anti-aging-30-50-3/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/06/skintense-routine-bc1f60d2-4cd7-4ffe-8b63-67d72ebe2920-3-1-406x406.png",
+    "price_eur": "288.97"
   },
   {
     "slug": "isov-complex-ac-ampoule",
@@ -301,27 +308,6 @@
     "price_eur": "31.99"
   },
   {
-    "slug": "intense-anti-aging-30-50-3",
-    "name": "Intense Anti-Aging 30, 50",
-    "url": "https://skintense.be/product/intense-anti-aging-30-50-3/",
-    "image_url": "https://skintense.be/wp-content/uploads/2026/06/skintense-routine-bc1f60d2-4cd7-4ffe-8b63-67d72ebe2920-3-1-406x406.png",
-    "price_eur": "288.97"
-  },
-  {
-    "slug": "intense-anti-aging-30-50-2",
-    "name": "Intense Anti-Aging 30, 50",
-    "url": "https://skintense.be/product/intense-anti-aging-30-50-2/",
-    "image_url": "https://skintense.be/wp-content/uploads/2026/06/skintense-routine-bc1f60d2-4cd7-4ffe-8b63-67d72ebe2920-2-1-406x406.png",
-    "price_eur": "288.97"
-  },
-  {
-    "slug": "intense-anti-aging-30-50",
-    "name": "Intense Anti-Aging 30, 50",
-    "url": "https://skintense.be/product/intense-anti-aging-30-50/",
-    "image_url": "https://skintense.be/wp-content/uploads/2026/06/skintense-routine-bc1f60d2-4cd7-4ffe-8b63-67d72ebe2920-1-406x406.png",
-    "price_eur": "288.97"
-  },
-  {
     "slug": "kalmerende-routine-voor-eczeemgevoelige-huid",
     "name": "Kalmerende routine voor eczeemgevoelige huid",
     "url": "https://skintense.be/product/kalmerende-routine-voor-eczeemgevoelige-huid/",
@@ -333,14 +319,14 @@
     "name": "Lash and Brow Therapy Overnight Botox Mask",
     "url": "https://skintense.be/product/lash-and-brow-therapy-overnight-botox-mask-2/",
     "image_url": "https://skintense.be/wp-content/uploads/2025/11/38-406x406.png",
-    "price_eur": "59.00"
+    "price_eur": "59"
   },
   {
     "slug": "mascara-meant-to-be",
     "name": "Mascara Meant To Be",
     "url": "https://skintense.be/product/mascara-meant-to-be/",
     "image_url": "https://skintense.be/wp-content/uploads/2025/11/55-406x406.png",
-    "price_eur": "32.00"
+    "price_eur": "32"
   },
   {
     "slug": "memory-lifting-cream",
@@ -452,11 +438,11 @@
     "name": "My Bloss Primer, First Crush",
     "url": "https://skintense.be/product/my-bloss-primer-first-crush/",
     "image_url": "https://skintense.be/wp-content/uploads/2025/11/56-406x406.png",
-    "price_eur": "28.00"
+    "price_eur": "28"
   },
   {
     "slug": "night-peel-cream",
-    "name": "Night &#038; Peel Cream",
+    "name": "Night & Peel Cream",
     "url": "https://skintense.be/product/night-peel-cream/",
     "image_url": "https://skintense.be/wp-content/uploads/2026/02/IMG_8991-406x406.png",
     "price_eur": "80.99"
@@ -476,6 +462,13 @@
     "price_eur": "64.99"
   },
   {
+    "slug": "ph-balance-pure-cleansing-oil",
+    "name": "pH Balance Pure Cleansing Oil",
+    "url": "https://skintense.be/product/ph-balance-pure-cleansing-oil/",
+    "image_url": "https://skintense.be/wp-content/uploads/2025/11/Untitleddesign_8_2048x2048-406x406.png",
+    "price_eur": "44.99"
+  },
+  {
     "slug": "pink-energy-hd-serum",
     "name": "Pink Energy HD Serum",
     "url": "https://skintense.be/product/pink-energy-hd-serum/",
@@ -484,7 +477,7 @@
   },
   {
     "slug": "post-acne-egaliteit-herstel",
-    "name": "Post-acne Egaliteit &amp; Herstel",
+    "name": "Post-acne Egaliteit & Herstel",
     "url": "https://skintense.be/product/post-acne-egaliteit-herstel/",
     "image_url": "https://skintense.be/wp-content/uploads/2026/06/skintense-routine-d1ba5e0d-b63b-4793-a848-db2e18baab6f-1-406x406.png",
     "price_eur": "163.33"
@@ -630,18 +623,18 @@
     "price_eur": "262.68"
   },
   {
-    "slug": "teen-sensitive-clear-routine-1",
-    "name": "Teen Sensitive Clear Routine",
-    "url": "https://skintense.be/product/teen-sensitive-clear-routine-1/",
-    "image_url": "https://skintense.be/wp-content/uploads/2026/05/skintense-routine-2c44a715-4d34-406b-a755-8f56c12d820e-1-406x406.png",
-    "price_eur": "429.73"
-  },
-  {
     "slug": "teen-sensitive-clear-routine",
     "name": "Teen Sensitive Clear Routine",
     "url": "https://skintense.be/product/teen-sensitive-clear-routine/",
     "image_url": "https://skintense.be/wp-content/uploads/2026/05/skintense-routine-79180bf3-e0d7-4a38-9a8a-ad2169453d36-1-406x406.png",
     "price_eur": "189.42"
+  },
+  {
+    "slug": "teen-sensitive-clear-routine-1",
+    "name": "Teen Sensitive Clear Routine",
+    "url": "https://skintense.be/product/teen-sensitive-clear-routine-1/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/05/skintense-routine-2c44a715-4d34-406b-a755-8f56c12d820e-1-406x406.png",
+    "price_eur": "429.73"
   },
   {
     "slug": "tiener-clear-routine",
@@ -698,12 +691,5 @@
     "url": "https://skintense.be/product/young-adult-acne-routine/",
     "image_url": "https://skintense.be/wp-content/uploads/2026/02/dermo-pure-cleansing-foam-2-2-600x796-1-406x406.jpg",
     "price_eur": "117.88"
-  },
-  {
-    "slug": "ph-balance-pure-cleansing-oil",
-    "name": "pH Balance Pure Cleansing Oil",
-    "url": "https://skintense.be/product/ph-balance-pure-cleansing-oil/",
-    "image_url": "https://skintense.be/wp-content/uploads/2025/11/Untitleddesign_8_2048x2048-406x406.png",
-    "price_eur": "44.99"
   }
 ]

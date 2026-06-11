@@ -42,12 +42,17 @@
     .sk-section--mint { background: var(--sk-bg-mint); }
     .sk-section--white { background: var(--sk-white); }
     .sk-eyebrow { font-size: 12px; font-weight: 500; text-transform: uppercase; letter-spacing: 2px; color: var(--sk-green); display: block; margin-bottom: 10px; }
-    .sk-btn, .sk-btn-outline, .sk-btn-white, .sk-btn-ghost { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font-family: var(--sk-font-body); font-size: 15px; font-weight: 500; height: 48px; padding: 0 28px; border-radius: 3px; cursor: pointer; text-decoration: none; transition: all 0.3s ease; border: 1.5px solid transparent; white-space: nowrap; line-height: 1; }
-    .sk-btn { background: var(--sk-green); color: #fff; border-color: var(--sk-green); }
-    .sk-btn:hover { background: var(--sk-green-hover); color: #fff; }
-    .sk-btn-outline { background: transparent; color: var(--sk-green); border-color: var(--sk-green); }
-    .sk-btn-outline:hover { background: var(--sk-green); color: #fff; }
-    .sk-btn-white { background: #fff; color: var(--sk-green); border-color: #fff; }
+    .sk-btn, .sk-btn-outline, .sk-btn-white, .sk-btn-ghost, .sk-btn-outline-white { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font-family: var(--sk-font-body); font-size: 15px; font-weight: 500; height: 48px; padding: 0 28px; border-radius: 3px; cursor: pointer; text-decoration: none; transition: all 0.3s ease; border: 1.5px solid transparent; white-space: nowrap; line-height: 1; }
+    .sk-btn { background: var(--sk-green); color: #fff !important; border-color: var(--sk-green); }
+    .sk-btn:hover { background: var(--sk-green-hover); border-color: var(--sk-green-hover); color: #fff !important; }
+    .sk-btn-outline { background: transparent; color: var(--sk-green) !important; border-color: var(--sk-green); }
+    .sk-btn-outline:hover { background: var(--sk-green); border-color: var(--sk-green); color: #fff !important; }
+    .sk-btn-white { background: #fff; color: var(--sk-green) !important; border-color: #fff; }
+    .sk-btn-white:hover { box-shadow: 0 6px 24px rgba(0,0,0,0.14); color: var(--sk-green) !important; }
+    .sk-btn-ghost { background: transparent; color: var(--sk-muted) !important; border-color: var(--sk-border); }
+    .sk-btn-ghost:hover { color: var(--sk-black) !important; border-color: var(--sk-muted); }
+    .sk-btn-outline-white { background: transparent; color: #fff !important; border-color: rgba(255,255,255,0.8); }
+    .sk-btn-outline-white:hover { background: #fff; color: var(--sk-green) !important; }
     .sk-btn-group { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
     .sk-grid { display: grid; gap: 24px; }
     .sk-grid--2 { grid-template-columns: repeat(2, 1fr); }
@@ -92,9 +97,9 @@
     @media (max-width: 768px) { .sk h1 { font-size: 32px; } .sk h2 { font-size: 26px; } .sk-grid--2, .sk-grid--3, .sk-grid--4 { grid-template-columns: 1fr; } .sk-section { padding: 40px 0; } .sk-btn-group { flex-direction: column; align-items: stretch; } }
 
     /* Page-specific */
-    .sk-hero-statement { background: var(--sk-black); padding: 80px 24px; text-align: center; }
+    .sk-hero-statement { position:relative; overflow:hidden; background-color:#1a3328; background-image:url('https://skintense.be/wp-content/uploads/2026/06/Mask-Group-36.webp'); background-size:cover; background-position:center; padding: 80px 24px; text-align: center; }
     .sk-hero-statement h1 { color: #fff; max-width: 780px; margin: 0 auto 16px; }
-    .sk-hero-statement p { color: rgba(255,255,255,0.75); font-size: 18px; max-width: 560px; margin: 0 auto 32px; }
+    .sk-hero-statement p { color: rgba(255,255,255,0.85); font-size: 18px; max-width: 560px; margin: 0 auto 32px; }
 
     .sk-uv-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin: 32px 0; }
     .sk-uv-card { background: #fff; border: 1px solid var(--sk-border); border-radius: 5px; padding: 24px; text-align: center; }
@@ -123,13 +128,14 @@
 
   <!-- HERO -->
   <section class="sk-hero-statement">
+    <div style="position:absolute;inset:0;background:rgba(26,51,40,0.72);pointer-events:none;" aria-hidden="true"></div>
     <div class="sk-container">
-      <span class="sk-eyebrow" style="color:var(--sk-green);">SPF gids</span>
+      <span class="sk-eyebrow" style="color:rgba(255,255,255,0.8);">SPF gids</span>
       <h1>SPF is de belangrijkste stap in je routine. Geen excuses.</h1>
       <p>Je kan investeren in de beste serums en crèmes — zonder SPF gooi je die investering weg. Elke dag UV-bescherming is niet optioneel.</p>
       <div class="sk-btn-group" style="justify-content:center;">
         <a href="https://skintense.be/product-category/huidverzorging/zonbescherming/" class="sk-btn">Bekijk alle SPF producten</a>
-        <a href="https://skintense.be/routine-samensteller/" class="sk-btn-outline" style="border-color:rgba(255,255,255,0.4);color:#fff;">Routine samenstellen</a>
+        <a href="https://skintense.be/routine-samensteller/" class="sk-btn-outline-white">Routine samenstellen</a>
       </div>
     </div>
   </section>
@@ -211,57 +217,57 @@
       <div class="sk-grid sk-grid--4">
         <div class="sk-product-card">
           <div class="sk-product-card__image">
-            <img src="https://skintense.be/wp-content/uploads/2026/06/Mask-Group-28.webp" alt="ISOV Low pH Foam Cleanser" loading="lazy">
+            <img src="https://skintense.be/wp-content/uploads/2026/02/UV-BLOCK-SPF-40-PA--406x406.jpg" alt="UV Block Cream SPF40 PA++" loading="lazy">
           </div>
           <div class="sk-product-card__body">
             <span class="sk-product-card__brand">ISOV</span>
-            <span class="sk-product-card__name"><a href="https://skintense.be/product/low-ph-foam-cleanser/">Low pH Foam Cleanser</a></span>
-            <div class="sk-product-card__price"><span class="current">Zie webshop</span></div>
+            <span class="sk-product-card__name"><a href="https://skintense.be/product/uv-block-cream-spf40-pa/">UV Block Cream SPF40 PA++</a></span>
+            <div class="sk-product-card__price"><span class="current">€47,99</span></div>
           </div>
           <div class="sk-product-card__footer">
-            <a href="https://skintense.be/product/low-ph-foam-cleanser/" class="sk-btn">Bekijk product</a>
+            <a href="https://skintense.be/product/uv-block-cream-spf40-pa/" class="sk-btn">Bekijk product</a>
           </div>
         </div>
 
         <div class="sk-product-card">
           <div class="sk-product-card__image">
-            <img src="https://skintense.be/wp-content/uploads/2026/06/Group-44.webp" alt="ISOV Cleansing Oil" loading="lazy">
+            <img src="https://skintense.be/wp-content/uploads/2026/02/UV-BLOCK-SPF-50-PA--406x406.jpg" alt="UV Block Cream SPF50+ PA++++" loading="lazy">
           </div>
           <div class="sk-product-card__body">
             <span class="sk-product-card__brand">ISOV</span>
-            <span class="sk-product-card__name"><a href="https://skintense.be/product/cleansing-oil/">Cleansing Oil</a></span>
-            <div class="sk-product-card__price"><span class="current">Zie webshop</span></div>
+            <span class="sk-product-card__name"><a href="https://skintense.be/product/uv-block-cream-spf50-pa/">UV Block Cream SPF50+ PA++++</a></span>
+            <div class="sk-product-card__price"><span class="current">€47,99</span></div>
           </div>
           <div class="sk-product-card__footer">
-            <a href="https://skintense.be/product/cleansing-oil/" class="sk-btn">Bekijk product</a>
+            <a href="https://skintense.be/product/uv-block-cream-spf50-pa/" class="sk-btn">Bekijk product</a>
           </div>
         </div>
 
         <div class="sk-product-card">
           <div class="sk-product-card__image">
-            <img src="https://skintense.be/wp-content/uploads/2026/06/Mask-Group-34.webp" alt="ISOV Complex AC Bubble Cleanser" loading="lazy">
-          </div>
-          <div class="sk-product-card__body">
-            <span class="sk-product-card__brand">ISOV</span>
-            <span class="sk-product-card__name"><a href="https://skintense.be/product/complex-ac-bubble-cleanser/">Complex AC Bubble Cleanser</a></span>
-            <div class="sk-product-card__price"><span class="current">€51,99</span></div>
-          </div>
-          <div class="sk-product-card__footer">
-            <a href="https://skintense.be/product/complex-ac-bubble-cleanser/" class="sk-btn">Bekijk product</a>
-          </div>
-        </div>
-
-        <div class="sk-product-card">
-          <div class="sk-product-card__image">
-            <img src="https://skintense.be/wp-content/uploads/2026/06/Mask-Group-30.webp" alt="Corthe Dermo Pure Cleansing Foam" loading="lazy">
+            <img src="https://skintense.be/wp-content/uploads/2026/05/skintense-product-7866-gmc-1600-406x406.jpg" alt="Dermo Protection Sun Rescue Cream" loading="lazy">
           </div>
           <div class="sk-product-card__body">
             <span class="sk-product-card__brand">Corthe</span>
-            <span class="sk-product-card__name"><a href="https://skintense.be/product/dermo-pure-cleansing-foam/">Dermo Pure Cleansing Foam</a></span>
-            <div class="sk-product-card__price"><span class="current">€26,99</span></div>
+            <span class="sk-product-card__name"><a href="https://skintense.be/product/dermo-protection-sun-rescue-cream/">Dermo Protection Sun Rescue Cream</a></span>
+            <div class="sk-product-card__price"><span class="current">€36,50</span></div>
           </div>
           <div class="sk-product-card__footer">
-            <a href="https://skintense.be/product/dermo-pure-cleansing-foam/" class="sk-btn">Bekijk product</a>
+            <a href="https://skintense.be/product/dermo-protection-sun-rescue-cream/" class="sk-btn">Bekijk product</a>
+          </div>
+        </div>
+
+        <div class="sk-product-card">
+          <div class="sk-product-card__image">
+            <img src="https://skintense.be/wp-content/uploads/2026/02/sun-block-406x406.avif" alt="Dermo Protection Ultra Sun Block" loading="lazy">
+          </div>
+          <div class="sk-product-card__body">
+            <span class="sk-product-card__brand">Corthe</span>
+            <span class="sk-product-card__name"><a href="https://skintense.be/product/dermo-protection-ultra-sun-block/">Dermo Protection Ultra Sun Block</a></span>
+            <div class="sk-product-card__price"><span class="current">€36,50</span></div>
+          </div>
+          <div class="sk-product-card__footer">
+            <a href="https://skintense.be/product/dermo-protection-ultra-sun-block/" class="sk-btn">Bekijk product</a>
           </div>
         </div>
       </div>
@@ -279,7 +285,7 @@
       <p>Bekijk het volledige zonbeschermingsaanbod bij Skintense — licht, effectief en dagelijks draagbaar.</p>
       <div class="sk-btn-group" style="justify-content:center;">
         <a href="https://skintense.be/product-category/huidverzorging/zonbescherming/" class="sk-btn-white">Alle SPF producten</a>
-        <a href="https://skintense.be/routine-samensteller/" class="sk-btn-outline" style="border-color:rgba(255,255,255,0.5);color:#fff;">Routine samenstellen →</a>
+        <a href="https://skintense.be/routine-samensteller/" class="sk-btn-outline-white">Routine samenstellen →</a>
       </div>
     </div>
   </div>

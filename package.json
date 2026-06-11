@@ -7,7 +7,13 @@
     "push": "node push-to-wordpress.js",
     "push:dry": "node push-to-wordpress.js --dry-run",
     "preview": "npm run dev --prefix preview",
-    "preview:build": "npm run build --prefix preview"
+    "preview:build": "npm run build --prefix preview",
+    "sync:products": "node sync-woocommerce.js",
+    "sync:products:dry": "node sync-woocommerce.js --dry-run",
+    "sync:media": "node sync-media.js",
+    "sync:media:dry": "node sync-media.js --dry-run",
+    "sync": "node sync-woocommerce.js && node sync-media.js",
+    "sync:check": "node sync-check.js"
   },
   "engines": {
     "node": ">=18.0.0"

@@ -42,12 +42,17 @@
     .sk-section--mint { background: var(--sk-bg-mint); }
     .sk-section--white { background: var(--sk-white); }
     .sk-eyebrow { font-size: 12px; font-weight: 500; text-transform: uppercase; letter-spacing: 2px; color: var(--sk-green); display: block; margin-bottom: 10px; }
-    .sk-btn, .sk-btn-outline, .sk-btn-white, .sk-btn-ghost { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font-family: var(--sk-font-body); font-size: 15px; font-weight: 500; height: 48px; padding: 0 28px; border-radius: 3px; cursor: pointer; text-decoration: none; transition: all 0.3s ease; border: 1.5px solid transparent; white-space: nowrap; line-height: 1; }
-    .sk-btn { background: var(--sk-green); color: #fff; border-color: var(--sk-green); }
-    .sk-btn:hover { background: var(--sk-green-hover); color: #fff; }
-    .sk-btn-outline { background: transparent; color: var(--sk-green); border-color: var(--sk-green); }
-    .sk-btn-outline:hover { background: var(--sk-green); color: #fff; }
-    .sk-btn-white { background: #fff; color: var(--sk-green); border-color: #fff; }
+    .sk-btn, .sk-btn-outline, .sk-btn-white, .sk-btn-ghost, .sk-btn-outline-white { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font-family: var(--sk-font-body); font-size: 15px; font-weight: 500; height: 48px; padding: 0 28px; border-radius: 3px; cursor: pointer; text-decoration: none; transition: all 0.3s ease; border: 1.5px solid transparent; white-space: nowrap; line-height: 1; }
+    .sk-btn { background: var(--sk-green); color: #fff !important; border-color: var(--sk-green); }
+    .sk-btn:hover { background: var(--sk-green-hover); border-color: var(--sk-green-hover); color: #fff !important; }
+    .sk-btn-outline { background: transparent; color: var(--sk-green) !important; border-color: var(--sk-green); }
+    .sk-btn-outline:hover { background: var(--sk-green); border-color: var(--sk-green); color: #fff !important; }
+    .sk-btn-white { background: #fff; color: var(--sk-green) !important; border-color: #fff; }
+    .sk-btn-white:hover { box-shadow: 0 6px 24px rgba(0,0,0,0.14); color: var(--sk-green) !important; }
+    .sk-btn-ghost { background: transparent; color: var(--sk-muted) !important; border-color: var(--sk-border); }
+    .sk-btn-ghost:hover { color: var(--sk-black) !important; border-color: var(--sk-muted); }
+    .sk-btn-outline-white { background: transparent; color: #fff !important; border-color: rgba(255,255,255,0.8); }
+    .sk-btn-outline-white:hover { background: #fff; color: var(--sk-green) !important; }
     .sk-btn-group { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
     .sk-grid { display: grid; gap: 24px; }
     .sk-grid--2 { grid-template-columns: repeat(2, 1fr); }
@@ -79,15 +84,15 @@
     @media (max-width: 768px) { .sk h1 { font-size: 32px; } .sk h2 { font-size: 26px; } .sk-grid--2, .sk-grid--3, .sk-grid--4 { grid-template-columns: 1fr; } .sk-section { padding: 40px 0; } .sk-btn-group { flex-direction: column; align-items: stretch; } }
 
     /* Page-specific */
-    .sk-hero-texture { background: linear-gradient(135deg, #f0faf5 0%, #e8f4ec 50%, #d4edde 100%); padding: 80px 24px; }
+    .sk-hero-texture { position:relative; overflow:hidden; background-color:#1a3328; background-image:url('https://skintense.be/wp-content/uploads/2026/06/Mask-Group-36.webp'); background-size:cover; background-position:center; padding: 80px 24px; }
     .sk-hero-texture .sk-container { display: grid; grid-template-columns: 1fr 320px; gap: 48px; align-items: center; }
     .sk-texture-scale { display: flex; flex-direction: column; gap: 10px; }
     .sk-texture-bar { border-radius: 5px; padding: 14px 18px; }
     .sk-texture-bar--light { background: rgba(76,175,124,0.12); border: 1px solid rgba(76,175,124,0.2); }
     .sk-texture-bar--medium { background: rgba(76,175,124,0.22); border: 1px solid rgba(76,175,124,0.32); }
     .sk-texture-bar--rich { background: rgba(76,175,124,0.4); border: 1px solid rgba(76,175,124,0.5); }
-    .sk-texture-bar span { font-size: 13px; font-weight: 600; color: var(--sk-green-forest); display: block; }
-    .sk-texture-bar small { font-size: 12px; color: var(--sk-body); }
+    .sk-texture-bar span { font-size: 13px; font-weight: 600; color: #fff; display: block; }
+    .sk-texture-bar small { font-size: 12px; color: rgba(255,255,255,0.8); }
 
     .sk-texture-card { background: #fff; border: 1px solid var(--sk-border); border-radius: 8px; padding: 28px; transition: box-shadow 0.3s, transform 0.3s; }
     .sk-texture-card:hover { box-shadow: var(--sk-shadow-hover); transform: translateY(-3px); }
@@ -109,18 +114,19 @@
 
   <!-- HERO -->
   <section class="sk-hero-texture">
+    <div style="position:absolute;inset:0;background:rgba(26,51,40,0.72);pointer-events:none;" aria-hidden="true"></div>
     <div class="sk-container">
       <div>
-        <span class="sk-eyebrow">Moisturizer gids</span>
-        <h1>De beste moisturizer voor jouw huid — licht, medium of rijk?</h1>
-        <p style="font-size:18px;max-width:500px;color:var(--sk-body);">De textuur van je moisturizer maakt het grootste verschil. Te zwaar = verstopte poriën. Te licht = droge huid. Ontdek wat jij nodig hebt.</p>
+        <span class="sk-eyebrow" style="color:rgba(255,255,255,0.8);">Moisturizer gids</span>
+        <h1 style="color:#fff;">De beste moisturizer voor jouw huid — licht, medium of rijk?</h1>
+        <p style="font-size:18px;max-width:500px;color:rgba(255,255,255,0.85);">De textuur van je moisturizer maakt het grootste verschil. Te zwaar = verstopte poriën. Te licht = droge huid. Ontdek wat jij nodig hebt.</p>
         <div class="sk-btn-group">
           <a href="https://skintense.be/product-category/huidverzorging/dag-nachtcreme/" class="sk-btn">Bekijk alle moisturizers</a>
-          <a href="https://skintense.be/routine-samensteller/" class="sk-btn-outline">Routine samenstellen</a>
+          <a href="https://skintense.be/routine-samensteller/" class="sk-btn-outline-white">Routine samenstellen</a>
         </div>
       </div>
       <div class="sk-texture-scale">
-        <div style="font-size:12px;font-weight:600;color:var(--sk-muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px;">Textuurspectrum</div>
+        <div style="font-size:12px;font-weight:600;color:rgba(255,255,255,0.7);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px;">Textuurspectrum</div>
         <div class="sk-texture-bar sk-texture-bar--light">
           <span>💧 Licht — Gel</span>
           <small>Vette &amp; gemengde huid</small>
@@ -198,57 +204,57 @@
       <div class="sk-grid sk-grid--4">
         <div class="sk-product-card">
           <div class="sk-product-card__image">
-            <img src="https://skintense.be/wp-content/uploads/2026/06/Mask-Group-36.webp" alt="ISOV Creamy Wash" loading="lazy">
+            <img src="https://skintense.be/wp-content/uploads/2026/02/CENTELLA-TC-CREAM-406x406.jpg" alt="Centella TC Cream" loading="lazy">
           </div>
           <div class="sk-product-card__body">
             <span class="sk-product-card__brand">ISOV</span>
-            <span class="sk-product-card__name"><a href="https://skintense.be/product/creamy-wash/">Creamy Wash</a></span>
-            <div class="sk-product-card__price"><span class="current">Zie webshop</span></div>
+            <span class="sk-product-card__name"><a href="https://skintense.be/product/7795/">Centella TC Cream</a></span>
+            <div class="sk-product-card__price"><span class="current">€44,99</span></div>
           </div>
           <div class="sk-product-card__footer">
-            <a href="https://skintense.be/product/creamy-wash/" class="sk-btn">Bekijk product</a>
+            <a href="https://skintense.be/product/7795/" class="sk-btn">Bekijk product</a>
           </div>
         </div>
 
         <div class="sk-product-card">
           <div class="sk-product-card__image">
-            <img src="https://skintense.be/wp-content/uploads/2026/06/Group-44.webp" alt="ISOV Cleansing Oil" loading="lazy">
-          </div>
-          <div class="sk-product-card__body">
-            <span class="sk-product-card__brand">ISOV</span>
-            <span class="sk-product-card__name"><a href="https://skintense.be/product/cleansing-oil/">Cleansing Oil</a></span>
-            <div class="sk-product-card__price"><span class="current">Zie webshop</span></div>
-          </div>
-          <div class="sk-product-card__footer">
-            <a href="https://skintense.be/product/cleansing-oil/" class="sk-btn">Bekijk product</a>
-          </div>
-        </div>
-
-        <div class="sk-product-card">
-          <div class="sk-product-card__image">
-            <img src="https://skintense.be/wp-content/uploads/2026/06/Mask-Group-34.webp" alt="ISOV Complex AC Bubble Cleanser" loading="lazy">
-          </div>
-          <div class="sk-product-card__body">
-            <span class="sk-product-card__brand">ISOV</span>
-            <span class="sk-product-card__name"><a href="https://skintense.be/product/complex-ac-bubble-cleanser/">Complex AC Bubble Cleanser</a></span>
-            <div class="sk-product-card__price"><span class="current">€51,99</span></div>
-          </div>
-          <div class="sk-product-card__footer">
-            <a href="https://skintense.be/product/complex-ac-bubble-cleanser/" class="sk-btn">Bekijk product</a>
-          </div>
-        </div>
-
-        <div class="sk-product-card">
-          <div class="sk-product-card__image">
-            <img src="https://skintense.be/wp-content/uploads/2026/06/Mask-Group-32.webp" alt="Corthe Doux Nettoyant" loading="lazy">
+            <img src="https://skintense.be/wp-content/uploads/2026/02/ami-sterol-406x406.jpg" alt="Ami-Sterol Cream" loading="lazy">
           </div>
           <div class="sk-product-card__body">
             <span class="sk-product-card__brand">Corthe</span>
-            <span class="sk-product-card__name"><a href="https://skintense.be/product/doux-nettoyant/">Doux Nettoyant</a></span>
-            <div class="sk-product-card__price"><span class="current">€34,99</span></div>
+            <span class="sk-product-card__name"><a href="https://skintense.be/product/ami-sterol-cream/">Ami-Sterol Cream</a></span>
+            <div class="sk-product-card__price"><span class="current">€50,99</span></div>
           </div>
           <div class="sk-product-card__footer">
-            <a href="https://skintense.be/product/doux-nettoyant/" class="sk-btn">Bekijk product</a>
+            <a href="https://skintense.be/product/ami-sterol-cream/" class="sk-btn">Bekijk product</a>
+          </div>
+        </div>
+
+        <div class="sk-product-card">
+          <div class="sk-product-card__image">
+            <img src="https://skintense.be/wp-content/uploads/2026/02/MESO-NUTRITION-CREAM-406x406.jpg" alt="Meso Nutrition Cream" loading="lazy">
+          </div>
+          <div class="sk-product-card__body">
+            <span class="sk-product-card__brand">ISOV</span>
+            <span class="sk-product-card__name"><a href="https://skintense.be/product/meso-nutrition-cream/">Meso Nutrition Cream</a></span>
+            <div class="sk-product-card__price"><span class="current">€67,99</span></div>
+          </div>
+          <div class="sk-product-card__footer">
+            <a href="https://skintense.be/product/meso-nutrition-cream/" class="sk-btn">Bekijk product</a>
+          </div>
+        </div>
+
+        <div class="sk-product-card">
+          <div class="sk-product-card__image">
+            <img src="https://skintense.be/wp-content/uploads/2026/02/memory-lifting-cream-406x406.png" alt="Memory Lifting Cream" loading="lazy">
+          </div>
+          <div class="sk-product-card__body">
+            <span class="sk-product-card__brand">ISOV</span>
+            <span class="sk-product-card__name"><a href="https://skintense.be/product/memory-lifting-cream/">Memory Lifting Cream</a></span>
+            <div class="sk-product-card__price"><span class="current">€74,99</span></div>
+          </div>
+          <div class="sk-product-card__footer">
+            <a href="https://skintense.be/product/memory-lifting-cream/" class="sk-btn">Bekijk product</a>
           </div>
         </div>
       </div>
@@ -266,7 +272,7 @@
       <p>Gebruik onze routinesamensteller — of neem contact op met Eline voor persoonlijk advies.</p>
       <div class="sk-btn-group" style="justify-content:center;">
         <a href="https://skintense.be/product-category/huidverzorging/dag-nachtcreme/" class="sk-btn-white">Alle moisturizers</a>
-        <a href="https://skintense.be/routine-samensteller/" class="sk-btn-outline" style="border-color:rgba(255,255,255,0.5);color:#fff;">Routine samenstellen →</a>
+        <a href="https://skintense.be/routine-samensteller/" class="sk-btn-outline-white">Routine samenstellen →</a>
       </div>
     </div>
   </div>
