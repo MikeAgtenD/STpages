@@ -1,0 +1,709 @@
+[
+  {
+    "slug": "3d-collagen-snow-solution",
+    "name": "3D &#038; Collagen Snow Solution",
+    "url": "https://skintense.be/product/3d-collagen-snow-solution/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/3D-COLLAGEN-SNOW-SOLUTION-406x406.jpg",
+    "price_eur": "41.99"
+  },
+  {
+    "slug": "acne-routine-voor-mannen-20-30",
+    "name": "5-stappen routine voor vette, acne-gevoelige huid (mannen 20–30)",
+    "url": "https://skintense.be/product/acne-routine-voor-mannen-20-30/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/04/skintense-routine-9db8a760-d900-4c1a-9ba9-e583d06edb5d-1-406x406.png",
+    "price_eur": "238.45"
+  },
+  {
+    "slug": "8%e2%80%b3-ph-balance-cleansing-cream",
+    "name": "8″ pH Balance Cleansing Cream",
+    "url": "https://skintense.be/product/8%e2%80%b3-ph-balance-cleansing-cream/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/BG_8-pH-Balance-Cleansing-Cream-406x406.jpg",
+    "price_eur": "42.50"
+  },
+  {
+    "slug": "acne-routine-voor-tieners-met-vette-huid",
+    "name": "Acne-routine voor tieners met vette huid",
+    "url": "https://skintense.be/product/acne-routine-voor-tieners-met-vette-huid/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/04/skintense-routine-e5531e72-80af-4c7e-a3a4-11cb61a29596-1-406x406.png",
+    "price_eur": "125.06"
+  },
+  {
+    "slug": "ami-sterol-cream",
+    "name": "Ami-Sterol Cream",
+    "url": "https://skintense.be/product/ami-sterol-cream/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/ami-sterol-406x406.jpg",
+    "price_eur": "50.99"
+  },
+  {
+    "slug": "anti-wrinkle-eye-mask-1-stuk",
+    "name": "Anti-Wrinkle Eye Mask 1 stuk",
+    "url": "https://skintense.be/product/anti-wrinkle-eye-mask-1-stuk/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/anti-wrinkle-mask-406x406.avif",
+    "price_eur": "6.99"
+  },
+  {
+    "slug": "anti-wrinkle-eye-mask-10-stuks",
+    "name": "Anti-Wrinkle Eye Mask 10 stuks",
+    "url": "https://skintense.be/product/anti-wrinkle-eye-mask-10-stuks/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/anti-wrinkle-mask-406x406.avif",
+    "price_eur": "49.99"
+  },
+  {
+    "slug": "anti-wrinkle-eye-mask-30-stuks",
+    "name": "Anti-Wrinkle Eye Mask 30 stuks",
+    "url": "https://skintense.be/product/anti-wrinkle-eye-mask-30-stuks/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/anti-wrinkle-mask-406x406.avif",
+    "price_eur": "117.99"
+  },
+  {
+    "slug": "azulene-care-cream",
+    "name": "Azulene Care Cream",
+    "url": "https://skintense.be/product/azulene-care-cream/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/AZULENE-CARE-CREAM--406x406.jpg",
+    "price_eur": "67.99"
+  },
+  {
+    "slug": "azulene-care-mist",
+    "name": "Azulene Care Mist",
+    "url": "https://skintense.be/product/azulene-care-mist/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/BG_Azulene-Care-Mist-120ml-406x406.jpg",
+    "price_eur": "59.99"
+  },
+  {
+    "slug": "azulene-care-oil",
+    "name": "Azulene Care Oil",
+    "url": "https://skintense.be/product/azulene-care-oil/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/AZULENE-CARE-406x406.jpg",
+    "price_eur": "79.99"
+  },
+  {
+    "slug": "blue-energy-hd-serum",
+    "name": "Blue Energy HD Serum",
+    "url": "https://skintense.be/product/blue-energy-hd-serum/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/Blue-energy-HD-SERUM-1-406x406.jpg",
+    "price_eur": "99.50"
+  },
+  {
+    "slug": "7795",
+    "name": "Centella TC Cream",
+    "url": "https://skintense.be/product/7795/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/CENTELLA-TC-CREAM-406x406.jpg",
+    "price_eur": "44.99"
+  },
+  {
+    "slug": "complete-kalmerende-routine-voor-de-gevoelige-huid",
+    "name": "Complete kalmerende routine voor de gevoelige huid",
+    "url": "https://skintense.be/product/complete-kalmerende-routine-voor-de-gevoelige-huid/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/04/skintense-routine-32741fbb-2bdc-46d4-88c0-b0a500e30bf7-1-406x406.png",
+    "price_eur": "354.12"
+  },
+  {
+    "slug": "complex-ac-bubble-cleanser",
+    "name": "Complex AC Bubble Cleanser",
+    "url": "https://skintense.be/product/complex-ac-bubble-cleanser/",
+    "image_url": "https://skintense.be/wp-content/uploads/2025/11/complexacbubblecleanser_1024x1024@2x.jpg-406x406.webp",
+    "price_eur": "51.99"
+  },
+  {
+    "slug": "derma-priming-peel-booster-pad-1-stuk",
+    "name": "Derma Priming Peel Booster Pad 1 stuk",
+    "url": "https://skintense.be/product/derma-priming-peel-booster-pad-1-stuk/",
+    "image_url": "https://skintense.be/wp-content/uploads/2025/11/IMG_8986-406x406.avif",
+    "price_eur": "3.99"
+  },
+  {
+    "slug": "derma-priming-peel-booster-pad-30-stuks",
+    "name": "Derma Priming Peel Booster Pad 30 stuks",
+    "url": "https://skintense.be/product/derma-priming-peel-booster-pad-30-stuks/",
+    "image_url": "https://skintense.be/wp-content/uploads/2025/11/IMG_8986-406x406.avif",
+    "price_eur": "62.99"
+  },
+  {
+    "slug": "derma-revive-triple-action-mask-1-stuk",
+    "name": "Derma Revive Triple Action Mask 1 stuk",
+    "url": "https://skintense.be/product/derma-revive-triple-action-mask-1-stuk/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/producten-dermathod-sibellashop-406x406.avif",
+    "price_eur": "8.99"
+  },
+  {
+    "slug": "derma-revive-triple-action-mask-8-stuks",
+    "name": "Derma Revive Triple Action Mask 8 stuks",
+    "url": "https://skintense.be/product/derma-revive-triple-action-mask-8-stuks/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/producten-dermathod-sibellashop-406x406.avif",
+    "price_eur": "36.99"
+  },
+  {
+    "slug": "dermo-bright-c-ampoule",
+    "name": "Dermo Bright C Ampoule",
+    "url": "https://skintense.be/product/dermo-bright-c-ampoule/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/corthe-dermo-bright-serum-406x406.jpg",
+    "price_eur": "50.50"
+  },
+  {
+    "slug": "dermo-essential-cleansing-milk",
+    "name": "Dermo Essential Cleansing Milk",
+    "url": "https://skintense.be/product/dermo-essential-cleansing-milk/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/dermo-essential-cleansing-milk-600x796-1-406x406.jpg",
+    "price_eur": "0.00"
+  },
+  {
+    "slug": "dermo-essential-cleansing-oil",
+    "name": "Dermo Essential Cleansing Oil",
+    "url": "https://skintense.be/product/dermo-essential-cleansing-oil/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/dermo-essential-cleansing-oil-600x796-1-406x406.jpg",
+    "price_eur": "35.99"
+  },
+  {
+    "slug": "dermo-essential-foaming-gel-cleanser",
+    "name": "Dermo Essential Foaming Gel Cleanser",
+    "url": "https://skintense.be/product/dermo-essential-foaming-gel-cleanser/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/dermo-essential-foaming-gel-cleanser-600x796-1-406x406.jpg",
+    "price_eur": "29.50"
+  },
+  {
+    "slug": "dermo-essential-moisture-rx-recharging",
+    "name": "Dermo Essential Moisture-Rx Recharging",
+    "url": "https://skintense.be/product/dermo-essential-moisture-rx-recharging/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/moisture-rx--406x406.jpg",
+    "price_eur": "37.99"
+  },
+  {
+    "slug": "dermo-essential-point-make-up-remover",
+    "name": "Dermo Essential Point Make-Up Remover",
+    "url": "https://skintense.be/product/dermo-essential-point-make-up-remover/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/point-make-up-remover-600x603-1-406x406.avif",
+    "price_eur": "43.99"
+  },
+  {
+    "slug": "dermo-essential-rich-m-cream",
+    "name": "Dermo Essential Rich M Cream",
+    "url": "https://skintense.be/product/dermo-essential-rich-m-cream/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/05/skintense-product-7841-gmc-1600-406x406.jpg",
+    "price_eur": "49.99"
+  },
+  {
+    "slug": "dermo-essential-rich-m-lotion",
+    "name": "Dermo Essential Rich M Lotion",
+    "url": "https://skintense.be/product/dermo-essential-rich-m-lotion/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/rich-m-lotion-406x406.avif",
+    "price_eur": "40.50"
+  },
+  {
+    "slug": "dermo-essential-soothing-facial-toner",
+    "name": "Dermo Essential Soothing Facial Toner",
+    "url": "https://skintense.be/product/dermo-essential-soothing-facial-toner/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/dermo-essential-soothing-facial-toner-772x1024-1-406x406.avif",
+    "price_eur": "29.50"
+  },
+  {
+    "slug": "dermo-protection-sun-rescue-cream",
+    "name": "Dermo Protection Sun Rescue Cream",
+    "url": "https://skintense.be/product/dermo-protection-sun-rescue-cream/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/05/skintense-product-7866-gmc-1600-406x406.jpg",
+    "price_eur": "36.50"
+  },
+  {
+    "slug": "dermo-protection-ultra-sun-block",
+    "name": "Dermo Protection Ultra Sun Block",
+    "url": "https://skintense.be/product/dermo-protection-ultra-sun-block/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/sun-block-406x406.avif",
+    "price_eur": "36.50"
+  },
+  {
+    "slug": "dermo-pure-cleansing-foam",
+    "name": "Dermo Pure Cleansing Foam",
+    "url": "https://skintense.be/product/dermo-pure-cleansing-foam/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/dermo-pure-cleansing-foam-2-2-600x796-1-406x406.jpg",
+    "price_eur": "26.99"
+  },
+  {
+    "slug": "dermo-pure-spot-for-night",
+    "name": "Dermo Pure Spot For Night",
+    "url": "https://skintense.be/product/dermo-pure-spot-for-night/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/spot-night--406x406.avif",
+    "price_eur": "33.99"
+  },
+  {
+    "slug": "dermo-pure-teatree-ampoule",
+    "name": "Dermo Pure Teatree Ampoule",
+    "url": "https://skintense.be/product/dermo-pure-teatree-ampoule/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/tetrue--406x406.jpg",
+    "price_eur": "50.50"
+  },
+  {
+    "slug": "dermo-rejuvenation-bifida-ampoule",
+    "name": "Dermo Rejuvenation Bifida Ampoule",
+    "url": "https://skintense.be/product/dermo-rejuvenation-bifida-ampoule/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/corthe-reju-serum-406x406.jpg",
+    "price_eur": "50.50"
+  },
+  {
+    "slug": "dermo-rejuvenation-de-aging-care-eyeneck-cream",
+    "name": "Dermo Rejuvenation De-Aging Care Eye&#038;Neck Cream",
+    "url": "https://skintense.be/product/dermo-rejuvenation-de-aging-care-eyeneck-cream/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/corthe-eye-care-406x406.avif",
+    "price_eur": "47.50"
+  },
+  {
+    "slug": "dermo-sensitive-cica-ampoule",
+    "name": "Dermo Sensitive Cica Ampoule",
+    "url": "https://skintense.be/product/dermo-sensitive-cica-ampoule/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/cica-ampoule-1.jpeg",
+    "price_eur": "50.50"
+  },
+  {
+    "slug": "essential-anti-aging-basis",
+    "name": "Essential Anti-Aging Basis",
+    "url": "https://skintense.be/product/essential-anti-aging-basis/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/06/skintense-routine-1f3c1c8b-3b45-43bd-b1f1-346c021777e4-1-406x406.png",
+    "price_eur": "202.04"
+  },
+  {
+    "slug": "hd-serum-premium-edition",
+    "name": "HD Serum Premium Edition",
+    "url": "https://skintense.be/product/hd-serum-premium-edition/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/IMG_8993-406x406.avif",
+    "price_eur": "69.99"
+  },
+  {
+    "slug": "holy-grow-lash-serum",
+    "name": "Holy Grow Lash Serum",
+    "url": "https://skintense.be/product/holy-grow-lash-serum/",
+    "image_url": "https://skintense.be/wp-content/uploads/2025/11/4_320a09b4-4494-4f99-a7a3-6a61869c283b-406x406.png",
+    "price_eur": "49.00"
+  },
+  {
+    "slug": "holy-grow-wimperserum",
+    "name": "Holy Grow Wimperserum",
+    "url": "https://skintense.be/product/holy-grow-wimperserum/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/My-bloss-1-406x406.webp",
+    "price_eur": "0.00"
+  },
+  {
+    "slug": "hormonaal-breakout-basisroutine",
+    "name": "Hormonaal Breakout Basisroutine",
+    "url": "https://skintense.be/product/hormonaal-breakout-basisroutine/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/06/skintense-routine-1b7cc346-3bec-4139-9ecb-71f0c44f6599-1-406x406.png",
+    "price_eur": "169.63"
+  },
+  {
+    "slug": "isov-complex-ac-ampoule",
+    "name": "ISOV Complex AC Ampoule",
+    "url": "https://skintense.be/product/isov-complex-ac-ampoule/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/complex-ac-ampoule-406x406.webp",
+    "price_eur": "79.99"
+  },
+  {
+    "slug": "isov-tc-spot-solution",
+    "name": "ISOV TC Spot Solution",
+    "url": "https://skintense.be/product/isov-tc-spot-solution/",
+    "image_url": "https://skintense.be/wp-content/uploads/2025/11/32-406x406.png",
+    "price_eur": "31.99"
+  },
+  {
+    "slug": "intense-anti-aging-30-50-3",
+    "name": "Intense Anti-Aging 30, 50",
+    "url": "https://skintense.be/product/intense-anti-aging-30-50-3/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/06/skintense-routine-bc1f60d2-4cd7-4ffe-8b63-67d72ebe2920-3-1-406x406.png",
+    "price_eur": "288.97"
+  },
+  {
+    "slug": "intense-anti-aging-30-50-2",
+    "name": "Intense Anti-Aging 30, 50",
+    "url": "https://skintense.be/product/intense-anti-aging-30-50-2/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/06/skintense-routine-bc1f60d2-4cd7-4ffe-8b63-67d72ebe2920-2-1-406x406.png",
+    "price_eur": "288.97"
+  },
+  {
+    "slug": "intense-anti-aging-30-50",
+    "name": "Intense Anti-Aging 30, 50",
+    "url": "https://skintense.be/product/intense-anti-aging-30-50/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/06/skintense-routine-bc1f60d2-4cd7-4ffe-8b63-67d72ebe2920-1-406x406.png",
+    "price_eur": "288.97"
+  },
+  {
+    "slug": "kalmerende-routine-voor-eczeemgevoelige-huid",
+    "name": "Kalmerende routine voor eczeemgevoelige huid",
+    "url": "https://skintense.be/product/kalmerende-routine-voor-eczeemgevoelige-huid/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/04/skintense-routine-771d8d86-33f3-40bd-86a7-53f06249c69f-1-406x406.png",
+    "price_eur": "267.26"
+  },
+  {
+    "slug": "lash-and-brow-therapy-overnight-botox-mask-2",
+    "name": "Lash and Brow Therapy Overnight Botox Mask",
+    "url": "https://skintense.be/product/lash-and-brow-therapy-overnight-botox-mask-2/",
+    "image_url": "https://skintense.be/wp-content/uploads/2025/11/38-406x406.png",
+    "price_eur": "59.00"
+  },
+  {
+    "slug": "mascara-meant-to-be",
+    "name": "Mascara Meant To Be",
+    "url": "https://skintense.be/product/mascara-meant-to-be/",
+    "image_url": "https://skintense.be/wp-content/uploads/2025/11/55-406x406.png",
+    "price_eur": "32.00"
+  },
+  {
+    "slug": "memory-lifting-cream",
+    "name": "Memory Lifting Cream",
+    "url": "https://skintense.be/product/memory-lifting-cream/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/memory-lifting-cream-406x406.png",
+    "price_eur": "74.99"
+  },
+  {
+    "slug": "meso-c-cream",
+    "name": "Meso C Cream",
+    "url": "https://skintense.be/product/meso-c-cream/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/MESO-C-CREAM-1-1-406x406.jpg",
+    "price_eur": "67.99"
+  },
+  {
+    "slug": "meso-calming-ampoule-mask-ii-1-stuk",
+    "name": "Meso Calming Ampoule Mask II 1 stuk",
+    "url": "https://skintense.be/product/meso-calming-ampoule-mask-ii-1-stuk/",
+    "image_url": "https://skintense.be/wp-content/uploads/2025/11/schermC2ADafbeelding-2024-09-24-om-15.29.38-406x406.png",
+    "price_eur": "12.99"
+  },
+  {
+    "slug": "meso-calming-ampoule-mask-ii-10-stuks",
+    "name": "Meso Calming Ampoule Mask II 10 stuks",
+    "url": "https://skintense.be/product/meso-calming-ampoule-mask-ii-10-stuks/",
+    "image_url": "https://skintense.be/wp-content/uploads/2025/11/schermC2ADafbeelding-2024-09-24-om-15.29.38-406x406.png",
+    "price_eur": "102.99"
+  },
+  {
+    "slug": "meso-fills-cream",
+    "name": "Meso Fills Cream",
+    "url": "https://skintense.be/product/meso-fills-cream/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/MESO-FILLS-CREAM-406x406.jpg",
+    "price_eur": "69.99"
+  },
+  {
+    "slug": "meso-hydro-ampoule-mask-1-stuk",
+    "name": "Meso Hydro Ampoule Mask 1 stuk",
+    "url": "https://skintense.be/product/meso-hydro-ampoule-mask-1-stuk/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/meso-ampoule-mask-406x406.webp",
+    "price_eur": "14.99"
+  },
+  {
+    "slug": "meso-hydro-ampoule-mask-10-stuks",
+    "name": "Meso Hydro Ampoule Mask 10 stuks",
+    "url": "https://skintense.be/product/meso-hydro-ampoule-mask-10-stuks/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/meso-ampoule-mask-406x406.webp",
+    "price_eur": "97.99"
+  },
+  {
+    "slug": "meso-hydro-mask",
+    "name": "Meso Hydro Mask",
+    "url": "https://skintense.be/product/meso-hydro-mask/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/MESO-HYDRO-MASK--406x406.jpg",
+    "price_eur": "64.99"
+  },
+  {
+    "slug": "meso-nutrition-cream",
+    "name": "Meso Nutrition Cream",
+    "url": "https://skintense.be/product/meso-nutrition-cream/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/MESO-NUTRITION-CREAM-406x406.jpg",
+    "price_eur": "67.99"
+  },
+  {
+    "slug": "meso-repair-cream",
+    "name": "Meso Repair Cream",
+    "url": "https://skintense.be/product/meso-repair-cream/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/MESO-REPAIR-CREAM-406x406.jpg",
+    "price_eur": "74.99"
+  },
+  {
+    "slug": "meso-repair-cream-mask-2-step-1-stuk",
+    "name": "Meso Repair Cream Mask 2 Step 1 stuk",
+    "url": "https://skintense.be/product/meso-repair-cream-mask-2-step-1-stuk/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/IMG_8990-406x406.png",
+    "price_eur": "14.99"
+  },
+  {
+    "slug": "meso-repair-cream-mask-2-step-10-stuks",
+    "name": "Meso Repair Cream Mask 2 Step 10 stuks",
+    "url": "https://skintense.be/product/meso-repair-cream-mask-2-step-10-stuks/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/IMG_8990-406x406.png",
+    "price_eur": "139.99"
+  },
+  {
+    "slug": "meso-spicule-cream",
+    "name": "Meso Spicule Cream",
+    "url": "https://skintense.be/product/meso-spicule-cream/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/IMG_8992-406x406.png",
+    "price_eur": "77.99"
+  },
+  {
+    "slug": "multi-vitamin-b-hd-serum",
+    "name": "Multi Vitamin B HD Serum",
+    "url": "https://skintense.be/product/multi-vitamin-b-hd-serum/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/MULTI-VITAMIN-B-HD-SERUM-406x406.jpg",
+    "price_eur": "99.50"
+  },
+  {
+    "slug": "multi-vitamin-c-hd-serum",
+    "name": "Multi Vitamin C HD Serum",
+    "url": "https://skintense.be/product/multi-vitamin-c-hd-serum/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/MULTI-VITAMIN-C-HD-SERUM1-406x406.jpg",
+    "price_eur": "99.50"
+  },
+  {
+    "slug": "my-bloss-primer-first-crush",
+    "name": "My Bloss Primer, First Crush",
+    "url": "https://skintense.be/product/my-bloss-primer-first-crush/",
+    "image_url": "https://skintense.be/wp-content/uploads/2025/11/56-406x406.png",
+    "price_eur": "28.00"
+  },
+  {
+    "slug": "night-peel-cream",
+    "name": "Night &#038; Peel Cream",
+    "url": "https://skintense.be/product/night-peel-cream/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/IMG_8991-406x406.png",
+    "price_eur": "80.99"
+  },
+  {
+    "slug": "o2-snow-bubble-activator",
+    "name": "O2 Snow Bubble Activator",
+    "url": "https://skintense.be/product/o2-snow-bubble-activator/",
+    "image_url": "https://skintense.be/wp-content/uploads/2025/11/schermC2ADafbeelding-2024-09-18-om-13.52.42-406x406.png",
+    "price_eur": "51.99"
+  },
+  {
+    "slug": "perfect-lifting-mask",
+    "name": "Perfect Lifting Mask",
+    "url": "https://skintense.be/product/perfect-lifting-mask/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/PERFECT-LIFTING-MASK-406x406.jpg",
+    "price_eur": "64.99"
+  },
+  {
+    "slug": "pink-energy-hd-serum",
+    "name": "Pink Energy HD Serum",
+    "url": "https://skintense.be/product/pink-energy-hd-serum/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/Pink-Energy-1-406x406.jpg",
+    "price_eur": "99.50"
+  },
+  {
+    "slug": "post-acne-egaliteit-herstel",
+    "name": "Post-acne Egaliteit &amp; Herstel",
+    "url": "https://skintense.be/product/post-acne-egaliteit-herstel/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/06/skintense-routine-d1ba5e0d-b63b-4793-a848-db2e18baab6f-1-406x406.png",
+    "price_eur": "163.33"
+  },
+  {
+    "slug": "radiance-lha-peel-pad-1-stuk",
+    "name": "Radiance LHA Peel Pad 1 stuk",
+    "url": "https://skintense.be/product/radiance-lha-peel-pad-1-stuk/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/radiance-peeling-pad-406x406.avif",
+    "price_eur": "2.99"
+  },
+  {
+    "slug": "radiance-lha-peel-pad-30-stuks",
+    "name": "Radiance LHA Peel Pad 30 stuks",
+    "url": "https://skintense.be/product/radiance-lha-peel-pad-30-stuks/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/radiance-peeling-pad-406x406.avif",
+    "price_eur": "52.99"
+  },
+  {
+    "slug": "routine-voor-gevoelige-tienerhuid",
+    "name": "Routine voor gevoelige tienerhuid",
+    "url": "https://skintense.be/product/routine-voor-gevoelige-tienerhuid/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/05/skintense-routine-89194c3d-669c-4753-8275-ca7f106d7f9c-1-406x406.png",
+    "price_eur": "139.04"
+  },
+  {
+    "slug": "s-amino-cream",
+    "name": "S-Amino Cream",
+    "url": "https://skintense.be/product/s-amino-cream/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/S-AMINO-CREAM-406x406.jpg",
+    "price_eur": "74.99"
+  },
+  {
+    "slug": "silk-neck-cream",
+    "name": "Silk Neck Cream",
+    "url": "https://skintense.be/product/silk-neck-cream/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/Silk-neck-cream--406x406.jpg",
+    "price_eur": "55.99"
+  },
+  {
+    "slug": "skin-boosting-act-serum",
+    "name": "Skin Boosting Act Serum",
+    "url": "https://skintense.be/product/skin-boosting-act-serum/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/SKIN-BOOSTING-ACT-SERUM-1-406x406.jpg",
+    "price_eur": "99.50"
+  },
+  {
+    "slug": "skin-brightening-act-serum",
+    "name": "Skin Brightening Act Serum",
+    "url": "https://skintense.be/product/skin-brightening-act-serum/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/SKIN-BRIGHTENING-ACT-SERUM1-406x406.jpg",
+    "price_eur": "99.50"
+  },
+  {
+    "slug": "skin-hydration-anti-aging-emulsion",
+    "name": "Skin Hydration Anti-Aging Emulsion",
+    "url": "https://skintense.be/product/skin-hydration-anti-aging-emulsion/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/SKIN-HYDRATION-ANTI-AGING-EMULSION-406x406.jpg",
+    "price_eur": "57.99"
+  },
+  {
+    "slug": "skin-hydration-anti-aging-oil",
+    "name": "Skin Hydration Anti-Aging Oil",
+    "url": "https://skintense.be/product/skin-hydration-anti-aging-oil/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/skin-hydration-oil-406x406.png",
+    "price_eur": "79.99"
+  },
+  {
+    "slug": "skin-hydration-anti-aging-toner",
+    "name": "Skin Hydration Anti-Aging Toner",
+    "url": "https://skintense.be/product/skin-hydration-anti-aging-toner/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/SKIN-HYDRATION-ANTI-AGING-TONER-406x406.jpg",
+    "price_eur": "44.99"
+  },
+  {
+    "slug": "skin-hydration-azulene-emulsion",
+    "name": "Skin Hydration Azulene Emulsion",
+    "url": "https://skintense.be/product/skin-hydration-azulene-emulsion/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/SKIN-HYDRATION-AZULENE-EMULSION-406x406.jpg",
+    "price_eur": "48.99"
+  },
+  {
+    "slug": "skin-hydration-azulene-toner",
+    "name": "Skin Hydration Azulene Toner",
+    "url": "https://skintense.be/product/skin-hydration-azulene-toner/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/BG_Skin-Hydration-Azulene-Toner-406x406.jpg",
+    "price_eur": "44.99"
+  },
+  {
+    "slug": "skin-hydration-cleansing-gel-150-ml",
+    "name": "Skin Hydration Cleansing Gel 150 ml",
+    "url": "https://skintense.be/product/skin-hydration-cleansing-gel-150-ml/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/skin-hydration-cleansing-gel-1-406x406.png",
+    "price_eur": "48.99"
+  },
+  {
+    "slug": "skin-hydration-essential-kit",
+    "name": "Skin Hydration Essential Kit",
+    "url": "https://skintense.be/product/skin-hydration-essential-kit/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/skin-hydration-kit-1-406x406.avif",
+    "price_eur": "34.99"
+  },
+  {
+    "slug": "skin-hydration-moisture-emulsion",
+    "name": "Skin Hydration Moisture Emulsion",
+    "url": "https://skintense.be/product/skin-hydration-moisture-emulsion/",
+    "image_url": "https://skintense.be/wp-content/uploads/2025/11/schermC2ADafbeelding-2024-09-18-om-14.30.07-406x406.png",
+    "price_eur": "57.99"
+  },
+  {
+    "slug": "skin-hydration-moisture-gel-toner",
+    "name": "Skin Hydration Moisture Gel Toner",
+    "url": "https://skintense.be/product/skin-hydration-moisture-gel-toner/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/SKIN-HYDRATION-MOISTURE-GEL-TONER-406x406.jpg",
+    "price_eur": "44.99"
+  },
+  {
+    "slug": "skin-hydration-tc-toner",
+    "name": "Skin Hydration TC Toner",
+    "url": "https://skintense.be/product/skin-hydration-tc-toner/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/SKIN-HYDRATION-TC-TONER-406x406.jpg",
+    "price_eur": "48.99"
+  },
+  {
+    "slug": "skin-volumizing-ampoule",
+    "name": "Skin Volumizing Ampoule",
+    "url": "https://skintense.be/product/skin-volumizing-ampoule/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/f813ece2fcbf202d391673c3d679ab87-600x600-1-406x406.avif",
+    "price_eur": "87.99"
+  },
+  {
+    "slug": "smart-form-peeling-deep-cleanser",
+    "name": "Smart Form Peeling Deep Cleanser",
+    "url": "https://skintense.be/product/smart-form-peeling-deep-cleanser/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/Smart-Form-1-406x406.jpg",
+    "price_eur": "51.99"
+  },
+  {
+    "slug": "teen-clear-routine",
+    "name": "Teen Clear Routine",
+    "url": "https://skintense.be/product/teen-clear-routine/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/05/skintense-routine-b61677f0-7101-4887-994a-8b9ece0c3dc7-1-406x406.png",
+    "price_eur": "262.68"
+  },
+  {
+    "slug": "teen-sensitive-clear-routine-1",
+    "name": "Teen Sensitive Clear Routine",
+    "url": "https://skintense.be/product/teen-sensitive-clear-routine-1/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/05/skintense-routine-2c44a715-4d34-406b-a755-8f56c12d820e-1-406x406.png",
+    "price_eur": "429.73"
+  },
+  {
+    "slug": "teen-sensitive-clear-routine",
+    "name": "Teen Sensitive Clear Routine",
+    "url": "https://skintense.be/product/teen-sensitive-clear-routine/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/05/skintense-routine-79180bf3-e0d7-4a38-9a8a-ad2169453d36-1-406x406.png",
+    "price_eur": "189.42"
+  },
+  {
+    "slug": "tiener-clear-routine",
+    "name": "Tiener Clear Routine",
+    "url": "https://skintense.be/product/tiener-clear-routine/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/AZULENE-CARE-406x406.jpg",
+    "price_eur": "305.52"
+  },
+  {
+    "slug": "time-reset-hd-serum",
+    "name": "Time Reset HD Serum",
+    "url": "https://skintense.be/product/time-reset-hd-serum/",
+    "image_url": "https://skintense.be/wp-content/uploads/2025/11/schermC2ADafbeelding-2024-09-18-om-15.36.08-406x406.png",
+    "price_eur": "99.50"
+  },
+  {
+    "slug": "uv-block-cream-spf40-pa",
+    "name": "UV Block Cream SPF40 PA++",
+    "url": "https://skintense.be/product/uv-block-cream-spf40-pa/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/UV-BLOCK-SPF-40-PA--406x406.jpg",
+    "price_eur": "47.99"
+  },
+  {
+    "slug": "uv-block-cream-spf50-pa",
+    "name": "UV Block Cream SPF50+ PA++++",
+    "url": "https://skintense.be/product/uv-block-cream-spf50-pa/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/UV-BLOCK-SPF-50-PA--406x406.jpg",
+    "price_eur": "47.99"
+  },
+  {
+    "slug": "v-intensive-effect-cream",
+    "name": "V-Intensive Effect Cream",
+    "url": "https://skintense.be/product/v-intensive-effect-cream/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/V-INTENSIVE-EFFECT-CREAM-406x406.jpg",
+    "price_eur": "74.99"
+  },
+  {
+    "slug": "wrinkle-care-eye-cream",
+    "name": "Wrinkle Care Eye Cream",
+    "url": "https://skintense.be/product/wrinkle-care-eye-cream/",
+    "image_url": "https://skintense.be/wp-content/uploads/2025/11/schermC2ADafbeelding-2024-09-24-om-14.36.48-406x406.png",
+    "price_eur": "58.99"
+  },
+  {
+    "slug": "young-adult-acne-baseline",
+    "name": "Young Adult Acne Baseline",
+    "url": "https://skintense.be/product/young-adult-acne-baseline/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/05/skintense-routine-658db6b7-2a5d-4817-a436-c9f152e501ee-1-406x406.png",
+    "price_eur": "163.33"
+  },
+  {
+    "slug": "young-adult-acne-routine",
+    "name": "Young Adult Acne Routine",
+    "url": "https://skintense.be/product/young-adult-acne-routine/",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/dermo-pure-cleansing-foam-2-2-600x796-1-406x406.jpg",
+    "price_eur": "117.88"
+  },
+  {
+    "slug": "ph-balance-pure-cleansing-oil",
+    "name": "pH Balance Pure Cleansing Oil",
+    "url": "https://skintense.be/product/ph-balance-pure-cleansing-oil/",
+    "image_url": "https://skintense.be/wp-content/uploads/2025/11/Untitleddesign_8_2048x2048-406x406.png",
+    "price_eur": "44.99"
+  }
+]

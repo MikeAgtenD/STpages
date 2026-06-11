@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Koreaanse skincare in België — professioneel advies in je moedertaal | Skintense</title>
+  <meta name="description" content="Skintense is dé Belgische webshop voor Koreaanse skincare. Nederlandstalig advies van een huidtherapeute, snelle levering in België en een curated aanbod van ISOV en Corthe.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    @font-face {
+      font-family: 'Luxia Display';
+      font-weight: 400; font-display: swap;
+      src: url('https://skintense.be/wp-content/uploads/2025/11/luxia-display.woff2') format('woff2'),
+           url('https://skintense.be/wp-content/uploads/2025/11/luxia-display.woff') format('woff');
+    }
+    .sk {
+      --sk-green: #4CAF7C; --sk-green-hover: #48A675; --sk-green-dark: #39B54A;
+      --sk-green-forest: #237A4D; --sk-black: #000000; --sk-body: #555555;
+      --sk-muted: #7B7B7B; --sk-border: #E9E9E9; --sk-bg-light: #F5F5F5;
+      --sk-bg-lighter: #FAFAFA; --sk-bg-mint: #EEF8F3; --sk-white: #FFFFFF;
+      --sk-font-heading: 'Luxia Display', Georgia, serif;
+      --sk-font-body: 'Poppins', -apple-system, sans-serif;
+      --sk-shadow-card: 0 2px 12px rgba(0,0,0,0.08);
+      --sk-shadow-hover: 0 6px 24px rgba(0,0,0,0.14);
+      font-family: var(--sk-font-body); font-size: 16px; line-height: 1.7;
+      color: var(--sk-body); -webkit-font-smoothing: antialiased; margin: 0; padding: 0;
+    }
+    .sk *, .sk *::before, .sk *::after { box-sizing: border-box; }
+    .sk h1, .sk h2, .sk h3, .sk h4 { font-family: var(--sk-font-heading); font-weight: 400; color: var(--sk-black); margin-top: 0; }
+    .sk h1 { font-size: clamp(32px, 4.5vw, 52px); line-height: 1.12; margin-bottom: 16px; }
+    .sk h2 { font-size: clamp(26px, 3.2vw, 38px); line-height: 1.18; margin-bottom: 14px; }
+    .sk h3 { font-size: clamp(18px, 2vw, 22px); line-height: 1.35; color: var(--sk-green); margin-bottom: 8px; }
+    .sk p { margin-top: 0; margin-bottom: 14px; }
+    .sk a { color: var(--sk-green); text-decoration: none; }
+    .sk a:hover { color: var(--sk-green-dark); }
+    .sk-container { max-width: 1200px; margin: 0 auto; padding: 0 24px; width: 100%; }
+    .sk-container--narrow { max-width: 820px; }
+    .sk-section { padding: 64px 0; }
+    .sk-section--gray { background: var(--sk-bg-light); }
+    .sk-section--mint { background: var(--sk-bg-mint); }
+    .sk-section--white { background: var(--sk-white); }
+    .sk-eyebrow { font-size: 12px; font-weight: 500; text-transform: uppercase; letter-spacing: 2px; color: var(--sk-green); display: block; margin-bottom: 10px; }
+    .sk-btn, .sk-btn-outline, .sk-btn-white, .sk-btn-ghost { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font-family: var(--sk-font-body); font-size: 15px; font-weight: 500; height: 48px; padding: 0 28px; border-radius: 3px; cursor: pointer; text-decoration: none; transition: all 0.3s ease; border: 1.5px solid transparent; white-space: nowrap; line-height: 1; }
+    .sk-btn { background: var(--sk-green); color: #fff; border-color: var(--sk-green); }
+    .sk-btn:hover { background: var(--sk-green-hover); color: #fff; }
+    .sk-btn-outline { background: transparent; color: var(--sk-green); border-color: var(--sk-green); }
+    .sk-btn-outline:hover { background: var(--sk-green); color: #fff; }
+    .sk-btn-white { background: #fff; color: var(--sk-green); border-color: #fff; }
+    .sk-btn-group { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+    .sk-grid { display: grid; gap: 24px; }
+    .sk-grid--2 { grid-template-columns: repeat(2, 1fr); }
+    .sk-grid--3 { grid-template-columns: repeat(3, 1fr); }
+    .sk-grid--4 { grid-template-columns: repeat(4, 1fr); }
+    .sk-product-card { background: #fff; border: 1px solid var(--sk-border); border-radius: 5px; overflow: hidden; transition: box-shadow 0.3s, transform 0.3s; display: flex; flex-direction: column; }
+    .sk-product-card:hover { box-shadow: var(--sk-shadow-hover); transform: translateY(-2px); }
+    .sk-product-card__image { aspect-ratio: 1/1; overflow: hidden; background: var(--sk-bg-light); }
+    .sk-product-card__image img { width: 100%; height: 100%; object-fit: cover; }
+    .sk-product-card__body { padding: 16px 16px 10px; flex: 1; }
+    .sk-product-card__brand { font-size: 11px; font-weight: 500; text-transform: uppercase; letter-spacing: 1px; color: var(--sk-muted); display: block; }
+    .sk-product-card__name { font-size: 14px; font-weight: 500; color: var(--sk-black); margin: 4px 0 8px; display: block; }
+    .sk-product-card__name a { color: inherit; }
+    .sk-product-card__name a:hover { color: var(--sk-green); }
+    .sk-product-card__price .current { font-size: 14px; font-weight: 700; color: var(--sk-green); }
+    .sk-product-card__footer { padding: 0 16px 16px; }
+    .sk-product-card__footer .sk-btn { width: 100%; }
+    .sk-info-box { background: var(--sk-bg-mint); border-left: 4px solid var(--sk-green); border-radius: 0 3px 3px 0; padding: 16px 20px; margin: 24px 0; }
+    .sk-info-box p { margin: 0; font-size: 14px; color: var(--sk-black); }
+    .sk-info-box strong { color: var(--sk-green); }
+    .sk-cta-strip { background: var(--sk-green); padding: 56px 24px; text-align: center; }
+    .sk-cta-strip__inner { max-width: 680px; margin: 0 auto; }
+    .sk-cta-strip h2 { color: #fff; margin-bottom: 10px; }
+    .sk-cta-strip p { color: rgba(255,255,255,0.88); font-size: 17px; margin-bottom: 28px; }
+    .sk-page-footer { background: var(--sk-bg-light); border-top: 1px solid var(--sk-border); padding: 18px 24px; text-align: center; }
+    .sk-page-footer p { font-size: 13px; color: var(--sk-muted); margin: 0; }
+    .sk-page-footer a { color: var(--sk-green); text-decoration: underline; }
+    @media (max-width: 1024px) { .sk-grid--4 { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 768px) { .sk h1 { font-size: 32px; } .sk h2 { font-size: 26px; } .sk-grid--2, .sk-grid--3, .sk-grid--4 { grid-template-columns: 1fr; } .sk-section { padding: 40px 0; } .sk-btn-group { flex-direction: column; align-items: stretch; } }
+
+    /* Page-specific */
+    .sk-hero-national { background: linear-gradient(160deg, var(--sk-bg-mint) 0%, var(--sk-white) 60%); padding: 80px 24px; }
+    .sk-hero-national .sk-container { max-width: 820px; }
+    .sk-hero-national h1 { max-width: 720px; }
+    .sk-hero-national p { font-size: 18px; max-width: 580px; }
+
+    .sk-why-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+    .sk-why-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 16px; }
+    .sk-why-list li { display: flex; gap: 14px; align-items: flex-start; }
+    .sk-why-list li .icon { font-size: 24px; flex-shrink: 0; margin-top: 2px; }
+    .sk-why-list li .text h4 { font-family: var(--sk-font-body); font-size: 14px; font-weight: 600; color: var(--sk-black); margin: 0 0 4px; }
+    .sk-why-list li .text p { font-size: 14px; margin: 0; }
+
+    .sk-advantage-card { border-radius: 8px; padding: 28px; height: 100%; display: flex; flex-direction: column; }
+    .sk-advantage-card--lang { background: var(--sk-bg-mint); border: 1px solid rgba(76,175,124,0.25); }
+    .sk-advantage-card--delivery { background: #f0f4ff; border: 1px solid rgba(100,120,200,0.2); }
+    .sk-advantage-card--expert { background: #fff8f0; border: 1px solid rgba(200,150,50,0.2); }
+    .sk-advantage-card__icon { font-size: 40px; margin-bottom: 16px; }
+    .sk-advantage-card h3 { font-size: 18px; color: var(--sk-black); margin-bottom: 10px; }
+    .sk-advantage-card p { font-size: 14px; flex: 1; }
+    .sk-advantage-card a { font-size: 13px; font-weight: 500; color: var(--sk-green); }
+
+    @media (max-width: 900px) { .sk-why-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+<div class="sk">
+
+  <!-- HERO -->
+  <section class="sk-hero-national">
+    <div class="sk-container">
+      <span class="sk-eyebrow">Skintense · België</span>
+      <h1>Koreaanse skincare in België — professioneel advies in je moedertaal.</h1>
+      <p>Geen buitenlandse webshop met gebrekkige klantenservice. Skintense is 100% Belgisch — opgericht door huidtherapeute Eline Bleyen vanuit Pelt, met kennis die je hier nergens anders vindt.</p>
+      <div class="sk-btn-group">
+        <a href="https://skintense.be/shop/" class="sk-btn">Webshop bekijken</a>
+        <a href="https://skintense.be/routine-samensteller/" class="sk-btn-outline">Gratis routine samenstellen</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WAAROM SKINTENSE -->
+  <section class="sk-section sk-section--white">
+    <div class="sk-container">
+      <div class="sk-why-grid">
+        <div>
+          <span class="sk-eyebrow">Waarom Skintense?</span>
+          <h2>Wat Belgische shoppers bij Skintense vinden</h2>
+          <p>De Koreaanse skincaremarkt is overweldigend — honderden merken, duizenden producten, weinig betrouwbaar advies in het Nederlands. Skintense is een filter.</p>
+
+          <ul class="sk-why-list">
+            <li>
+              <span class="icon">🇧🇪</span>
+              <div class="text">
+                <h4>100% Belgisch</h4>
+                <p>Belgisch btw-nummer, Belgische klantenservice en levering van op Belgisch grondgebied. Geen douaneverrassingen, geen lange wachttijden.</p>
+              </div>
+            </li>
+            <li>
+              <span class="icon">🗣️</span>
+              <div class="text">
+                <h4>Advies in het Nederlands</h4>
+                <p>Geen Engelse FAQ's die je zelf moet vertalen. Eline communiceert in het Nederlands — direct, duidelijk en persoonlijk.</p>
+              </div>
+            </li>
+            <li>
+              <span class="icon">🎓</span>
+              <div class="text">
+                <h4>Salon-expertise achter elk product</h4>
+                <p>Elk product is door Eline beoordeeld en opgenomen op basis van haar ervaring als huidtherapeute bij Belleline Beautysalon in Pelt.</p>
+              </div>
+            </li>
+            <li>
+              <span class="icon">🌿</span>
+              <div class="text">
+                <h4>Curated, niet overweldigend</h4>
+                <p>Je vindt bij Skintense geen 500 producten. Je vindt de juiste producten — gefilterd door iemand die huid kent.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <div class="sk-info-box" style="margin-bottom:24px;">
+            <p><strong>Belgische webshop met salonkennis:</strong> Skintense is geen doorgeefluik. Eline heeft elk product persoonlijk getest en geselecteerd op basis van haar dagelijkse praktijkervaring.</p>
+          </div>
+          <div style="background:var(--sk-bg-light);border-radius:8px;padding:24px;">
+            <h3 style="font-size:16px;color:var(--sk-black);margin-bottom:16px;">Onze merken</h3>
+            <div style="display:flex;flex-direction:column;gap:12px;">
+              <div style="display:flex;justify-content:space-between;align-items:center;padding:12px 16px;background:#fff;border-radius:3px;border:1px solid var(--sk-border);">
+                <div>
+                  <strong style="font-size:14px;color:var(--sk-black);">ISOV</strong>
+                  <p style="font-size:12px;color:var(--sk-muted);margin:0;">Koreaans — professionele huidverzorging</p>
+                </div>
+                <a href="https://skintense.be/merk/isov/" class="sk-btn-ghost" style="height:36px;padding:0 14px;font-size:13px;">Bekijk →</a>
+              </div>
+              <div style="display:flex;justify-content:space-between;align-items:center;padding:12px 16px;background:#fff;border-radius:3px;border:1px solid var(--sk-border);">
+                <div>
+                  <strong style="font-size:14px;color:var(--sk-black);">Corthe</strong>
+                  <p style="font-size:12px;color:var(--sk-muted);margin:0;">Dermocosmetisch — gevoelige huid</p>
+                </div>
+                <a href="https://skintense.be/merk/corthe/" class="sk-btn-ghost" style="height:36px;padding:0 14px;font-size:13px;">Bekijk →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 VOORDELEN -->
+  <section class="sk-section sk-section--gray">
+    <div class="sk-container">
+      <span class="sk-eyebrow">Voordelen</span>
+      <h2 style="text-align:center;max-width:560px;margin:0 auto 40px;">3 redenen waarom Belgen voor Skintense kiezen</h2>
+      <div class="sk-grid sk-grid--3">
+        <div class="sk-advantage-card sk-advantage-card--lang">
+          <div class="sk-advantage-card__icon">🗣️</div>
+          <h3>Nederlandstalig advies</h3>
+          <p>Begrepen worden in je eigen taal maakt het verschil bij huidverzorging. Eline adviseert in het Nederlands — via e-mail, routinesamensteller of contact.</p>
+          <a href="https://skintense.be/routine-samensteller/">Routinesamensteller starten →</a>
+        </div>
+        <div class="sk-advantage-card sk-advantage-card--delivery">
+          <div class="sk-advantage-card__icon">📦</div>
+          <h3>Snelle Belgische levering</h3>
+          <p>Geen lange bezorgtijden van buitenlandse webshops. Skintense levert snel door heel België — inclusief DHL trackinglink en zonder douaneformaliteiten.</p>
+          <a href="https://skintense.be/shop/">Bestel vandaag →</a>
+        </div>
+        <div class="sk-advantage-card sk-advantage-card--expert">
+          <div class="sk-advantage-card__icon">🎓</div>
+          <h3>Salon-expertise</h3>
+          <p>Skintense is opgericht vanuit Belleline Beautysalon in Pelt — de kennis van een huidtherapeute zit achter elk product in ons assortiment.</p>
+          <a href="https://skintense.be/skintense-academy/">Skintense Academy →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTEN -->
+  <section class="sk-section sk-section--white">
+    <div class="sk-container">
+      <span class="sk-eyebrow">Populaire producten</span>
+      <h2>Bestsellers van ISOV &amp; Corthe</h2>
+      <p style="max-width:500px;">Professionele Koreaanse en dermocosmetische huidverzorging — beschikbaar voor elke Belg die zijn huid serieus neemt.</p>
+
+      <div class="sk-grid sk-grid--4">
+        <div class="sk-product-card">
+          <div class="sk-product-card__image">
+            <img src="https://skintense.be/wp-content/uploads/2026/06/Mask-Group-34.webp" alt="ISOV Complex AC Bubble Cleanser" loading="lazy">
+          </div>
+          <div class="sk-product-card__body">
+            <span class="sk-product-card__brand">ISOV</span>
+            <span class="sk-product-card__name"><a href="https://skintense.be/product/complex-ac-bubble-cleanser/">Complex AC Bubble Cleanser</a></span>
+            <div class="sk-product-card__price"><span class="current">€51,99</span></div>
+          </div>
+          <div class="sk-product-card__footer">
+            <a href="https://skintense.be/product/complex-ac-bubble-cleanser/" class="sk-btn">Bekijk product</a>
+          </div>
+        </div>
+
+        <div class="sk-product-card">
+          <div class="sk-product-card__image">
+            <img src="https://skintense.be/wp-content/uploads/2026/06/Group-44.webp" alt="ISOV Cleansing Oil" loading="lazy">
+          </div>
+          <div class="sk-product-card__body">
+            <span class="sk-product-card__brand">ISOV</span>
+            <span class="sk-product-card__name"><a href="https://skintense.be/product/cleansing-oil/">Cleansing Oil</a></span>
+            <div class="sk-product-card__price"><span class="current">Zie webshop</span></div>
+          </div>
+          <div class="sk-product-card__footer">
+            <a href="https://skintense.be/product/cleansing-oil/" class="sk-btn">Bekijk product</a>
+          </div>
+        </div>
+
+        <div class="sk-product-card">
+          <div class="sk-product-card__image">
+            <img src="https://skintense.be/wp-content/uploads/2026/06/Mask-Group-32.webp" alt="Corthe Doux Nettoyant" loading="lazy">
+          </div>
+          <div class="sk-product-card__body">
+            <span class="sk-product-card__brand">Corthe</span>
+            <span class="sk-product-card__name"><a href="https://skintense.be/product/doux-nettoyant/">Doux Nettoyant</a></span>
+            <div class="sk-product-card__price"><span class="current">€34,99</span></div>
+          </div>
+          <div class="sk-product-card__footer">
+            <a href="https://skintense.be/product/doux-nettoyant/" class="sk-btn">Bekijk product</a>
+          </div>
+        </div>
+
+        <div class="sk-product-card">
+          <div class="sk-product-card__image">
+            <img src="https://skintense.be/wp-content/uploads/2026/06/Mask-Group-30.webp" alt="Corthe Dermo Pure Cleansing Foam" loading="lazy">
+          </div>
+          <div class="sk-product-card__body">
+            <span class="sk-product-card__brand">Corthe</span>
+            <span class="sk-product-card__name"><a href="https://skintense.be/product/dermo-pure-cleansing-foam/">Dermo Pure Cleansing Foam</a></span>
+            <div class="sk-product-card__price"><span class="current">€26,99</span></div>
+          </div>
+          <div class="sk-product-card__footer">
+            <a href="https://skintense.be/product/dermo-pure-cleansing-foam/" class="sk-btn">Bekijk product</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA STRIP -->
+  <div class="sk-cta-strip">
+    <div class="sk-cta-strip__inner">
+      <h2>Klaar voor professionele Koreaanse skincare in België?</h2>
+      <p>Bezoek de webshop of stel je routine samen met begeleiding van Eline.</p>
+      <div class="sk-btn-group" style="justify-content:center;">
+        <a href="https://skintense.be/shop/" class="sk-btn-white">Naar de webshop</a>
+        <a href="https://skintense.be/routine-samensteller/" class="sk-btn-outline" style="border-color:rgba(255,255,255,0.5);color:#fff;">Routine samenstellen →</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER NAV -->
+  <div class="sk-page-footer">
+    <p>
+      <a href="https://skintense.be/merk/isov/">ISOV</a> ·
+      <a href="https://skintense.be/merk/corthe/">Corthe</a> ·
+      <a href="https://skintense.be/product-category/routines/">Routines</a> ·
+      <a href="https://skintense.be/routine-samensteller/">Routinesamensteller</a> ·
+      <a href="https://skintense.be/skintense-academy/">Academy</a> ·
+      <a href="https://skintense.be/contacteer-ons/">Contact</a>
+    </p>
+  </div>
+
+</div>
+</body>
+</html>

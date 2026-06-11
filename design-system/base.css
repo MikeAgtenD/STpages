@@ -1,0 +1,334 @@
+/*
+ * SKINTENSE DESIGN SYSTEM — BASE STYLES
+ * Requires tokens.css to be loaded first.
+ *
+ * Includes: @font-face, box-model reset, body, headings h1–h6,
+ * paragraphs, links, lists, images, hr.
+ */
+
+/* ─────────────────────────────────────────────
+   FONTS
+───────────────────────────────────────────── */
+
+/* Luxia Display — self-hosted on Skintense WordPress */
+@font-face {
+  font-family: 'Luxia Display';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('https://skintense.be/wp-content/uploads/2025/11/luxia-display.woff2') format('woff2'),
+       url('https://skintense.be/wp-content/uploads/2025/11/luxia-display.woff') format('woff');
+}
+
+/* Poppins — via Google Fonts. In standalone HTML, use the <link> tag:
+   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+*/
+
+/* ─────────────────────────────────────────────
+   BOX-MODEL RESET
+───────────────────────────────────────────── */
+
+.sk-root *,
+.sk-root *::before,
+.sk-root *::after {
+  box-sizing: border-box;
+}
+
+/* When used as a standalone page (not inside Elementor container) */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* ─────────────────────────────────────────────
+   BODY
+───────────────────────────────────────────── */
+
+body {
+  font-family: var(--sk-font-body);
+  font-size: var(--sk-text-base);
+  font-weight: var(--sk-fw-regular);
+  line-height: var(--sk-lh-base);
+  color: var(--sk-body);
+  font-variant-numeric: lining-nums;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ─────────────────────────────────────────────
+   HEADINGS
+───────────────────────────────────────────── */
+
+/* IMPORTANT — Luxia Display font-weight:
+   The font file only contains a single weight (400). Declaring font-weight 500/600/700
+   on a Luxia Display element causes browsers to synthesise fake bold, rendering
+   the font incorrectly. h1–h4 must always use var(--sk-fw-heading) which equals 400.
+   h5–h6 use Poppins and may use 700. */
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--sk-font-heading);
+  font-variant-numeric: lining-nums;
+  word-break: break-word;
+  color: var(--sk-black);
+  margin-top: 0;
+}
+
+h1 {
+  font-size: var(--sk-text-h1);
+  font-weight: var(--sk-fw-heading);   /* 400 — Luxia Display single-weight */
+  line-height: var(--sk-lh-h1);
+  margin-bottom: 16px;
+}
+
+/* H1 display variant — used on hero sections */
+h1.sk-display {
+  font-size: var(--sk-text-hero);
+  line-height: var(--sk-lh-hero);
+  margin-bottom: 24px;
+}
+
+h2 {
+  font-size: var(--sk-text-h1-display);   /* 40px */
+  font-weight: var(--sk-fw-heading);      /* 400 — Luxia Display single-weight */
+  line-height: var(--sk-lh-h1-display);
+  margin-bottom: 16px;
+}
+
+h3 {
+  font-family: var(--sk-font-heading);
+  font-size: var(--sk-text-h3);           /* 24px */
+  font-weight: var(--sk-fw-heading);      /* 400 — Luxia Display single-weight */
+  line-height: var(--sk-lh-h3);           /* 36px */
+  color: var(--sk-green);                 /* Green — brand signature */
+  margin-bottom: 8px;
+}
+
+h4 {
+  font-family: var(--sk-font-heading);
+  font-size: var(--sk-text-h4);           /* 22px */
+  font-weight: var(--sk-fw-heading);      /* 400 — Luxia Display single-weight */
+  line-height: 33px;
+  color: var(--sk-black);
+  margin-bottom: 24px;
+}
+
+h5 {
+  font-family: var(--sk-font-body);
+  font-size: var(--sk-text-h5);           /* 18px */
+  font-weight: var(--sk-fw-bold);
+  line-height: 30px;
+  color: var(--sk-black);
+  margin-bottom: 8px;
+}
+
+h6 {
+  font-family: var(--sk-font-body);
+  font-size: var(--sk-text-base);
+  font-weight: var(--sk-fw-bold);
+  line-height: 24px;
+  color: var(--sk-black);
+  margin-bottom: 8px;
+}
+
+/* ─────────────────────────────────────────────
+   PARAGRAPHS
+───────────────────────────────────────────── */
+
+p {
+  font-family: var(--sk-font-body);
+  font-size: var(--sk-text-base);
+  font-weight: var(--sk-fw-regular);
+  line-height: var(--sk-lh-base);
+  color: var(--sk-body);
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+p.sk-lead {
+  font-size: var(--sk-text-xl);      /* 18px */
+  line-height: var(--sk-lh-xl);      /* 1.6 */
+  color: var(--sk-body);
+}
+
+p.sk-small {
+  font-size: var(--sk-text-sm);      /* 14px */
+  line-height: var(--sk-lh-sm);
+}
+
+p.sk-caption {
+  font-size: var(--sk-text-xs);      /* 12px */
+  line-height: var(--sk-lh-xs);
+  color: var(--sk-muted);
+}
+
+/* ─────────────────────────────────────────────
+   LINKS
+───────────────────────────────────────────── */
+
+a {
+  color: var(--sk-link);
+  text-decoration: none;
+  transition: color var(--sk-transition-fast);
+}
+
+a:hover {
+  color: var(--sk-link-hover);
+}
+
+/* ─────────────────────────────────────────────
+   LISTS
+───────────────────────────────────────────── */
+
+ul, ol {
+  padding-left: 20px;
+  margin-bottom: 16px;
+}
+
+li {
+  font-size: var(--sk-text-base);
+  line-height: var(--sk-lh-base);
+  color: var(--sk-body);
+  margin-bottom: 4px;
+}
+
+ul.sk-list-unstyled {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 0;
+}
+
+/* Checkmark list */
+ul.sk-list-check {
+  list-style: none;
+  padding-left: 0;
+}
+
+ul.sk-list-check li {
+  padding-left: 28px;
+  position: relative;
+  margin-bottom: 12px;
+}
+
+ul.sk-list-check li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--sk-green);
+  font-weight: var(--sk-fw-bold);
+  font-size: 16px;
+  line-height: var(--sk-lh-base);
+}
+
+/* ─────────────────────────────────────────────
+   IMAGES
+───────────────────────────────────────────── */
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ─────────────────────────────────────────────
+   HORIZONTAL RULE
+───────────────────────────────────────────── */
+
+hr {
+  border: none;
+  border-top: var(--sk-border-base);
+  margin: var(--sk-space-lg) 0;
+}
+
+hr.sk-hr-green {
+  border-top-color: var(--sk-green);
+  border-top-width: 2px;
+}
+
+/* ─────────────────────────────────────────────
+   UTILITY TEXT HELPERS
+───────────────────────────────────────────── */
+
+.sk-text-green    { color: var(--sk-green) !important; }
+.sk-text-black    { color: var(--sk-black) !important; }
+.sk-text-muted    { color: var(--sk-muted) !important; }
+.sk-text-white    { color: var(--sk-white) !important; }
+.sk-text-center   { text-align: center; }
+.sk-text-left     { text-align: left; }
+.sk-text-right    { text-align: right; }
+
+.sk-uppercase {
+  text-transform: uppercase;
+  letter-spacing: var(--sk-ls-wide);
+}
+
+.sk-italic { font-style: italic; }
+
+/* Overline / eyebrow label — typically above H1 */
+.sk-eyebrow {
+  font-family: var(--sk-font-body);
+  font-size: var(--sk-text-sm);
+  font-weight: var(--sk-fw-medium);
+  text-transform: uppercase;
+  letter-spacing: var(--sk-ls-wide);
+  color: var(--sk-green);
+  display: block;
+  margin-bottom: 8px;
+}
+
+/* ─────────────────────────────────────────────
+   UTILITY SPACING HELPERS
+───────────────────────────────────────────── */
+
+.sk-mb-xs  { margin-bottom: var(--sk-space-xs); }
+.sk-mb-sm  { margin-bottom: var(--sk-space-sm); }
+.sk-mb-md  { margin-bottom: var(--sk-space-md); }
+.sk-mb-lg  { margin-bottom: var(--sk-space-lg); }
+.sk-mb-xl  { margin-bottom: var(--sk-space-xl); }
+.sk-mb-0   { margin-bottom: 0 !important; }
+
+.sk-mt-xs  { margin-top: var(--sk-space-xs); }
+.sk-mt-sm  { margin-top: var(--sk-space-sm); }
+.sk-mt-md  { margin-top: var(--sk-space-md); }
+.sk-mt-lg  { margin-top: var(--sk-space-lg); }
+.sk-mt-xl  { margin-top: var(--sk-space-xl); }
+
+/* ─────────────────────────────────────────────
+   RESPONSIVE — MOBILE BASE OVERRIDES
+───────────────────────────────────────────── */
+
+@media (max-width: 768px) {
+  body {
+    font-size: 15px;
+    line-height: 28px;
+  }
+
+  h1 {
+    font-size: 32px;
+    line-height: 42px;
+  }
+
+  h1.sk-display {
+    font-size: 36px;
+    line-height: 44px;
+  }
+
+  h2 {
+    font-size: 28px;
+    line-height: 38px;
+  }
+
+  h3 {
+    font-size: 22px;
+    line-height: 32px;
+  }
+
+  h4 {
+    font-size: 20px;
+    line-height: 30px;
+  }
+
+  p.sk-lead {
+    font-size: var(--sk-text-base);
+  }
+}

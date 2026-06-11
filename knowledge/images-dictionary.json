@@ -1,0 +1,144 @@
+[
+  {
+    "id": "logo",
+    "url": "https://skintense.be/wp-content/uploads/2025/10/skintense-logo-by-belleline-var-1-scaled-e1780488262967.png",
+    "description": "Full wordmark 'skintense by belleline' — dark text on transparent background",
+    "type": "logo",
+    "format": "png",
+    "dimensions": "landscape",
+    "used_on": ["all pages header", "navigation", "footer"],
+    "css_token": "--sk-logo",
+    "notes": "Use on white/light backgrounds"
+  },
+  {
+    "id": "favicon",
+    "url": "https://skintense.be/wp-content/uploads/2025/10/cropped-icon-32x32.png",
+    "description": "Simplified brand mark/icon in brand green, 32x32px",
+    "type": "favicon",
+    "format": "png",
+    "dimensions": "32x32",
+    "used_on": ["browser tab", "favicon"],
+    "css_token": null
+  },
+  {
+    "id": "hero-desktop",
+    "url": "https://skintense.be/wp-content/uploads/2026/06/Mask-Group-36.webp",
+    "description": "Primary hero image — lifestyle/botanical aesthetic, green tones. Used as full-width hero background.",
+    "type": "hero",
+    "format": "webp",
+    "dimensions": "landscape-wide",
+    "used_on": ["homepage hero", "_template.html hero", "korean-skincare-routine.html", "multiple pages"],
+    "css_token": "--sk-img-hero-desktop",
+    "notes": "Always apply .sk-hero__overlay (rgba(35,122,77,0.72)) on top"
+  },
+  {
+    "id": "hero-mobile",
+    "url": "https://skintense.be/wp-content/uploads/2026/06/mobile-second.webp",
+    "description": "Mobile-optimised hero image — portrait orientation, botanical/lifestyle aesthetic",
+    "type": "hero-mobile",
+    "format": "webp",
+    "dimensions": "portrait",
+    "used_on": ["homepage hero at mobile breakpoint"],
+    "css_token": "--sk-img-hero-mobile",
+    "notes": "Swap in via CSS @media (max-width: 768px)"
+  },
+  {
+    "id": "hero-leaf-top",
+    "url": "https://skintense.be/wp-content/uploads/2026/06/Mask-Group-34.webp",
+    "description": "Decorative botanical leaf cutout — top-center hero frame element. Semi-transparent WebP. Width 566px, height 162px. ONLY use as .sk-hero-v3__leaf--top. Never use as a product thumbnail or content card image.",
+    "type": "hero-decoration",
+    "format": "webp",
+    "dimensions": "566x162",
+    "used_on": [".sk-hero-v3__leaf--top (all pages)"],
+    "css_token": null,
+    "notes": "aria-hidden=true, alt='' always. Decorative only."
+  },
+  {
+    "id": "hero-leaf-left",
+    "url": "https://skintense.be/wp-content/uploads/2026/06/Mask-Group-30.webp",
+    "description": "Decorative botanical leaf cutout — bottom-left hero frame element. Width 233px, height 208px. ONLY use as .sk-hero-v3__leaf--left.",
+    "type": "hero-decoration",
+    "format": "webp",
+    "dimensions": "233x208",
+    "used_on": [".sk-hero-v3__leaf--left (all pages)"],
+    "css_token": null,
+    "notes": "aria-hidden=true, alt='' always. Decorative only."
+  },
+  {
+    "id": "hero-leaf-right",
+    "url": "https://skintense.be/wp-content/uploads/2026/06/Mask-Group-32.webp",
+    "description": "Decorative botanical leaf cutout — bottom-right hero frame element. Width 337px, height 557px, opacity 0.82. ONLY use as .sk-hero-v3__leaf--right.",
+    "type": "hero-decoration",
+    "format": "webp",
+    "dimensions": "337x557",
+    "used_on": [".sk-hero-v3__leaf--right (all pages)"],
+    "css_token": null,
+    "notes": "aria-hidden=true, alt='' always. Decorative only."
+  },
+  {
+    "id": "hero-slide1-product",
+    "url": "https://skintense.be/wp-content/uploads/2026/06/Mask-Group-28.webp",
+    "description": "Hero slide 1 product/routine lifestyle image — positioned bottom-right of the first slide. Width 791px, height 399px. LCP element — loading=eager, fetchpriority=high.",
+    "type": "hero-product-image",
+    "format": "webp",
+    "dimensions": "791x399",
+    "used_on": [".sk-hero-v3__product--1 (slide 1)"],
+    "css_token": null,
+    "notes": "aria-hidden=true, alt='' always. LCP — load eager."
+  },
+  {
+    "id": "hero-slide2-product",
+    "url": "https://skintense.be/wp-content/uploads/2026/06/Group-44.webp",
+    "description": "Hero slide 2 product image — ISOV serum/booster product group. Width 677px, height 459px. Lazy-loaded via data-src by the slider JS.",
+    "type": "hero-product-image",
+    "format": "webp",
+    "dimensions": "677x459",
+    "used_on": [".sk-hero-v3__product--2 (slide 2)"],
+    "css_token": null,
+    "notes": "Use data-src attribute (not src) — slider JS loads it on demand."
+  },
+  {
+    "id": "academy-bg",
+    "url": "https://skintense.be/wp-content/uploads/2026/02/ChatGPT-Image-13-feb-2026-17_40_47.png",
+    "description": "Academy/blog section background — AI-generated lifestyle skincare image with botanical green feel",
+    "type": "cta-background",
+    "format": "png",
+    "dimensions": "landscape",
+    "used_on": ["CTA strip backgrounds", "Academy section backgrounds"],
+    "css_token": "--sk-img-academy-bg",
+    "notes": "Apply dark or green overlay (rgba) when using as background behind text"
+  },
+  {
+    "id": "font-woff2",
+    "url": "https://skintense.be/wp-content/uploads/2025/11/luxia-display.woff2",
+    "description": "Luxia Display display font file — weight 400 ONLY. Single-weight display font.",
+    "type": "font",
+    "format": "woff2",
+    "dimensions": null,
+    "used_on": ["@font-face declaration in all pages"],
+    "css_token": null,
+    "notes": "ALWAYS use font-weight: 400 with this font. Never 500/600/700."
+  },
+  {
+    "id": "font-woff",
+    "url": "https://skintense.be/wp-content/uploads/2025/11/luxia-display.woff",
+    "description": "Luxia Display display font file — legacy WOFF format fallback",
+    "type": "font",
+    "format": "woff",
+    "dimensions": null,
+    "used_on": ["@font-face declaration in all pages (as fallback)"],
+    "css_token": null,
+    "notes": "Include after woff2 in @font-face src list"
+  },
+  {
+    "id": "product-image-pattern",
+    "url": "https://skintense.be/wp-content/uploads/YYYY/MM/[product-slug]-406x406.jpg",
+    "description": "WooCommerce product thumbnail pattern — 406x406px square crop. Replace YYYY/MM with actual upload date and [product-slug] with product slug.",
+    "type": "product-thumbnail-pattern",
+    "format": "jpg",
+    "dimensions": "406x406",
+    "used_on": ["product cards", "shop listings"],
+    "css_token": null,
+    "notes": "Exact YYYY/MM upload path must be fetched from the product page. Full-size uses same URL without -406x406 suffix."
+  }
+]

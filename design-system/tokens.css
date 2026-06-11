@@ -1,0 +1,175 @@
+/*
+ * SKINTENSE DESIGN SYSTEM — TOKENS
+ * Single source of truth for all design variables.
+ * Extracted directly from skintense.be (Hara/Elementor theme, June 2026).
+ *
+ * Usage: import this file first, then base.css, then components.css.
+ * For standalone HTML pages: paste all three files into a single <style> block.
+ */
+
+:root {
+
+  /* ─────────────────────────────────────────────
+     COLORS — Brand
+  ───────────────────────────────────────────── */
+  --sk-green:          #4CAF7C;   /* Primary brand green — buttons, accents, h3 */
+  --sk-green-hover:    #48A675;   /* Button hover / link hover */
+  --sk-green-light:    #52C462;   /* Light green variant */
+  --sk-green-dark:     #39B54A;   /* Dark green variant */
+  --sk-green-forest:   #237A4D;   /* Hero overlay green (opacity overlays) */
+  --sk-green-teal:     #00766B;   /* Hover teal state */
+  --sk-green-medium:   #3D9268;   /* Search / form button green */
+
+  /* ─────────────────────────────────────────────
+     COLORS — Neutral
+  ───────────────────────────────────────────── */
+  --sk-black:          #000000;   /* Headings (h1, h2, h4, h5, h6) */
+  --sk-near-black:     #0C0D0E;   /* Deep background sections */
+  --sk-body:           #555555;   /* Body paragraph text */
+  --sk-muted:          #7B7B7B;   /* Muted / secondary text */
+  --sk-gray:           #B7B8BA;   /* Mid gray — disabled, placeholders */
+  --sk-border:         #E9E9E9;   /* Default border / divider */
+  --sk-border-woo:     #D9D9D9;   /* WooCommerce-style border */
+  --sk-bg-light:       #F5F5F5;   /* Input backgrounds / light sections */
+  --sk-bg-lighter:     #FAFAFA;   /* Extra light backgrounds / accordion open bg */
+  --sk-bg-mint:        #EEF8F3;   /* Brand mint tint — badge bg, tag bg, icon bg, info box bg */
+  --sk-white:          #FFFFFF;
+
+  /* ─────────────────────────────────────────────
+     COLORS — UI States
+  ───────────────────────────────────────────── */
+  --sk-sale-bg:        #FFCED4;   /* Sale badge background */
+  --sk-sale-text:      #C2151D;   /* Sale badge text / red */
+  --sk-featured-bg:    #C8ECC6;   /* Featured badge background */
+  --sk-featured-text:  #006E00;   /* Featured badge text */
+  --sk-warm-accent:    #C4743F;   /* Warm orange accent (back-to-top) */
+  --sk-strike:         #C4C4C4;   /* Strikethrough / old price */
+
+  /* ─────────────────────────────────────────────
+     COLORS — Secondary
+  ───────────────────────────────────────────── */
+  --sk-secondary:      #404040;   /* Secondary dark text */
+  --sk-link:           #000000;   /* Default link color */
+  --sk-link-hover:     #4CAF7C;   /* Link hover */
+
+  /* ─────────────────────────────────────────────
+     TYPOGRAPHY — Font Families
+     NOTE: Luxia Display is a single-weight display font. Only one woff2/woff
+     file exists (weight 400). NEVER declare font-weight: 500/600/700 with
+     Luxia Display — it causes browser synthetic bold which renders incorrectly.
+     Always use font-weight: 400 for all headings that use Luxia Display.
+     Visual weight comes from the font's design, NOT from CSS font-weight.
+  ───────────────────────────────────────────── */
+  --sk-font-heading:   'Luxia Display', Georgia, serif;
+  --sk-font-body:      'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* ─────────────────────────────────────────────
+     TYPOGRAPHY — Font Sizes
+  ───────────────────────────────────────────── */
+  --sk-text-hero:      56px;   /* Hero display — Luxia Display */
+  --sk-text-h1:        48px;   /* Page H1 */
+  --sk-text-h1-display:40px;   /* H1 display variant */
+  --sk-text-h2:        32px;   /* H2 */
+  --sk-text-h3:        24px;   /* H3 — green */
+  --sk-text-h4:        22px;   /* H4 */
+  --sk-text-h5:        18px;   /* H5 */
+  --sk-text-xl:        18px;   /* Large body */
+  --sk-text-base:      16px;   /* Default body */
+  --sk-text-sm:        14px;   /* Small / labels */
+  --sk-text-xs:        12px;   /* Caption */
+
+  /* ─────────────────────────────────────────────
+     TYPOGRAPHY — Line Heights
+  ───────────────────────────────────────────── */
+  --sk-lh-hero:        1.15;
+  --sk-lh-h1:          58px;
+  --sk-lh-h1-display:  55px;
+  --sk-lh-h3:          36px;
+  --sk-lh-xl:          1.6;
+  --sk-lh-base:        32px;   /* 2rem at 16px base */
+  --sk-lh-sm:          1.4;
+  --sk-lh-xs:          1.3;
+
+  /* ─────────────────────────────────────────────
+     TYPOGRAPHY — Font Weights
+  ───────────────────────────────────────────── */
+  --sk-fw-regular:     400;
+  --sk-fw-medium:      500;
+  --sk-fw-semibold:    600;
+  --sk-fw-bold:        700;   /* Use ONLY with Poppins. Never with Luxia Display. */
+  --sk-fw-heading:     400;   /* ALWAYS use this for Luxia Display headings (h1–h4) */
+
+  /* ─────────────────────────────────────────────
+     TYPOGRAPHY — Letter Spacing
+  ───────────────────────────────────────────── */
+  --sk-ls-wide:        2px;    /* Uppercase labels */
+  --sk-ls-normal:      0;
+
+  /* ─────────────────────────────────────────────
+     SPACING
+  ───────────────────────────────────────────── */
+  --sk-space-xs:       8px;
+  --sk-space-sm:       16px;
+  --sk-space-md:       24px;
+  --sk-space-lg:       40px;
+  --sk-space-xl:       64px;
+  --sk-space-2xl:      96px;
+
+  /* ─────────────────────────────────────────────
+     LAYOUT
+  ───────────────────────────────────────────── */
+  --sk-container-max:  1200px;
+  --sk-container-pad:  24px;
+  --sk-section-y:      64px;   /* Section vertical padding desktop */
+  --sk-section-y-mob:  40px;   /* Section vertical padding mobile */
+  --sk-gutter:         24px;   /* Column gap */
+
+  /* ─────────────────────────────────────────────
+     BORDERS & RADII
+  ───────────────────────────────────────────── */
+  --sk-radius-none:    0;
+  --sk-radius-sm:      3px;    /* Buttons, small elements */
+  --sk-radius-md:      5px;    /* Cards, inputs */
+  --sk-radius-pill:    100px;  /* Pill tags */
+  --sk-radius-circle:  50%;    /* Avatar / icon circles */
+
+  --sk-border-base:    1px solid var(--sk-border);
+  --sk-border-dark:    1px solid var(--sk-border-woo);
+
+  /* ─────────────────────────────────────────────
+     SHADOWS
+  ───────────────────────────────────────────── */
+  --sk-shadow-card:    0 2px 12px rgba(0, 0, 0, 0.08);
+  --sk-shadow-hover:   0 6px 24px rgba(0, 0, 0, 0.14);
+
+  /* ─────────────────────────────────────────────
+     TRANSITIONS
+  ───────────────────────────────────────────── */
+  --sk-transition:     0.4s ease;
+  --sk-transition-fast:0.2s ease;
+
+  /* ─────────────────────────────────────────────
+     BUTTONS
+  ───────────────────────────────────────────── */
+  --sk-btn-bg:         var(--sk-green);
+  --sk-btn-bg-hover:   var(--sk-green-hover);
+  --sk-btn-color:      #ffffff;
+  --sk-btn-radius:     3px;
+  --sk-btn-px:         32px;
+  --sk-btn-height:     48px;
+  --sk-btn-font-size:  16px;
+  --sk-btn-font-weight:var(--sk-fw-regular);
+
+  /* ─────────────────────────────────────────────
+     IMAGES — WordPress CDN
+  ───────────────────────────────────────────── */
+  --sk-img-logo:          url('https://skintense.be/wp-content/uploads/2025/10/skintense-logo-by-belleline-var-1-scaled-e1780488262967.png');
+  --sk-img-hero-desktop:  url('https://skintense.be/wp-content/uploads/2026/06/Mask-Group-36.webp');
+  --sk-img-hero-mobile:   url('https://skintense.be/wp-content/uploads/2026/06/mobile-second.webp');
+  --sk-img-section-1:     url('https://skintense.be/wp-content/uploads/2026/06/Mask-Group-34.webp');
+  --sk-img-section-2:     url('https://skintense.be/wp-content/uploads/2026/06/Mask-Group-30.webp');
+  --sk-img-section-3:     url('https://skintense.be/wp-content/uploads/2026/06/Mask-Group-32.webp');
+  --sk-img-section-4:     url('https://skintense.be/wp-content/uploads/2026/06/Mask-Group-28.webp');
+  --sk-img-academy-bg:    url('https://skintense.be/wp-content/uploads/2026/02/ChatGPT-Image-13-feb-2026-17_40_47.png');
+  --sk-img-brand-group:   url('https://skintense.be/wp-content/uploads/2026/02/Group-37.png');
+}

@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<!--
+  SKINTENSE — MASTER TEMPLATE
+  ════════════════════════════════════════════════════════════════
+  Paste into Elementor: use "HTML" widget on a full-width section.
+  Keep the <style> block + all <div>s. Remove <html>/<head>/<body>
+  if Elementor requires it — the inline styles will still work.
+
+  Sections in this template:
+    1. HERO
+    2. INTRO
+    3. BENEFITS (3-col)
+    4. PRODUCTS (4-col grid)
+    5. SPLIT — Image + text
+    6. ROUTINE STEPS
+    7. TAGS + INFO BOX
+    8. TESTIMONIALS
+    9. ACADEMY CTA STRIP
+   10. FAQ ACCORDION
+   11. PAGE FOOTER NAV
+  ════════════════════════════════════════════════════════════════
+-->
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skintense — Pagina Titel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<style>
+/* ================================================================
+   SKINTENSE DESIGN SYSTEM — INLINE CSS
+   tokens + base + components — all merged for Elementor pasting
+   ================================================================ */
+
+/* — FONTS — */
+@font-face {
+  font-family: 'Luxia Display';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('https://skintense.be/wp-content/uploads/2025/11/luxia-display.woff2') format('woff2'),
+       url('https://skintense.be/wp-content/uploads/2025/11/luxia-display.woff') format('woff');
+}
+
+/* — TOKENS — */
+.sk {
+  --sk-green:          #4CAF7C;
+  --sk-green-hover:    #48A675;
+  --sk-green-light:    #52C462;
+  --sk-green-dark:     #39B54A;
+  --sk-green-forest:   #237A4D;
+  --sk-black:          #000000;
+  --sk-body:           #555555;
+  --sk-muted:          #7B7B7B;
+  --sk-gray:           #B7B8BA;
+  --sk-border:         #E9E9E9;
+  --sk-bg-light:       #F5F5F5;
+  --sk-bg-lighter:     #FAFAFA;
+  --sk-bg-mint:        #EEF8F3;
+  --sk-white:          #FFFFFF;
+  --sk-sale-bg:        #FFCED4;
+  --sk-sale-text:      #C2151D;
+  --sk-featured-bg:    #C8ECC6;
+  --sk-featured-text:  #006E00;
+  --sk-warm-accent:    #C4743F;
+  --sk-strike:         #C4C4C4;
+  --sk-font-heading:   'Luxia Display', Georgia, serif;
+  --sk-font-body:      'Poppins', -apple-system, sans-serif;
+  --sk-space-xs:       8px;
+  --sk-space-sm:       16px;
+  --sk-space-md:       24px;
+  --sk-space-lg:       40px;
+  --sk-space-xl:       64px;
+  --sk-space-2xl:      96px;
+  --sk-radius-sm:      3px;
+  --sk-radius-md:      5px;
+  --sk-radius-pill:    100px;
+  --sk-radius-circle:  50%;
+  --sk-shadow-card:    0 2px 12px rgba(0,0,0,0.08);
+  --sk-shadow-hover:   0 6px 24px rgba(0,0,0,0.14);
+  --sk-transition:     0.4s ease;
+  --sk-transition-fast:0.2s ease;
+}
+
+/* — RESET — */
+.sk *, .sk *::before, .sk *::after { box-sizing: border-box; }
+.sk img { max-width: 100%; height: auto; display: block; }
+.sk a { color: var(--sk-black); text-decoration: none; transition: color var(--sk-transition-fast); }
+.sk a:hover { color: var(--sk-green); }
+
+/* — BODY TEXT — */
+.sk {
+  font-family: var(--sk-font-body);
+  font-size: 16px;
+  line-height: 32px;
+  color: var(--sk-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* — HEADINGS — */
+.sk h1, .sk h2, .sk h3, .sk h4, .sk h5, .sk h6 {
+  font-family: var(--sk-font-heading);
+  color: var(--sk-black);
+  margin-top: 0;
+  word-break: break-word;
+}
+.sk h1 { font-size: 48px; font-weight: 700; line-height: 58px; margin-bottom: 16px; }
+.sk h2 { font-size: 40px; font-weight: 700; line-height: 55px; margin-bottom: 16px; }
+.sk h3 { font-size: 24px; font-weight: 700; line-height: 36px; color: var(--sk-green); margin-bottom: 8px; }
+.sk h4 { font-size: 22px; font-weight: 700; line-height: 33px; margin-bottom: 16px; }
+.sk h5 { font-family: var(--sk-font-body); font-size: 18px; font-weight: 700; line-height: 30px; margin-bottom: 8px; }
+.sk p  { margin-top: 0; margin-bottom: 16px; font-family: var(--sk-font-body); }
+.sk p:last-child { margin-bottom: 0; }
+.sk ul, .sk ol { padding-left: 20px; margin-bottom: 16px; }
+.sk li { font-family: var(--sk-font-body); font-size: 16px; line-height: 32px; color: var(--sk-body); margin-bottom: 4px; }
+
+/* — LAYOUT — */
+.sk-container { max-width: 1200px; margin: 0 auto; padding: 0 24px; width: 100%; }
+.sk-container--narrow { max-width: 800px; }
+.sk-section { padding: 64px 0; }
+.sk-section--sm { padding: 40px 0; }
+.sk-section--xl { padding: 96px 0; }
+.sk-section--gray { background: var(--sk-bg-light); }
+.sk-section--green { background: var(--sk-green); }
+.sk-section--dark { background: #0C0D0E; color: var(--sk-white); }
+.sk-section--white { background: var(--sk-white); }
+.sk-section--mint { background: var(--sk-bg-mint); }
+.sk-section-header--center { text-align: center; max-width: 720px; margin: 0 auto 64px; }
+
+/* — GRID — */
+.sk-grid { display: grid; gap: 24px; }
+.sk-grid--2 { grid-template-columns: repeat(2, 1fr); }
+.sk-grid--3 { grid-template-columns: repeat(3, 1fr); }
+.sk-grid--4 { grid-template-columns: repeat(4, 1fr); }
+.sk-grid--auto { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+
+/* — EYEBROW — */
+.sk-eyebrow {
+  font-family: var(--sk-font-body);
+  font-size: 13px; font-weight: 500;
+  text-transform: uppercase; letter-spacing: 2px;
+  color: var(--sk-green); display: block; margin-bottom: 10px;
+}
+.sk-eyebrow--white { color: rgba(255,255,255,0.8); }
+
+/* — BUTTONS — */
+.sk-btn, .sk-btn-outline, .sk-btn-white, .sk-btn-outline-white {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  font-family: var(--sk-font-body); font-size: 16px; font-weight: 400;
+  height: 48px; padding: 0 32px; border-radius: 3px; cursor: pointer;
+  text-decoration: none; transition: background 0.4s, color 0.4s, border-color 0.4s, box-shadow 0.4s;
+  border: 1.5px solid transparent; white-space: nowrap; line-height: 1;
+}
+.sk-btn { background: var(--sk-green); color: #fff; border-color: var(--sk-green); }
+.sk-btn:hover { background: var(--sk-green-hover); border-color: var(--sk-green-hover); color: #fff; }
+.sk-btn-outline { background: transparent; color: var(--sk-green); border-color: var(--sk-green); }
+.sk-btn-outline:hover { background: var(--sk-green); color: #fff; }
+.sk-btn-white { background: #fff; color: var(--sk-green); border-color: #fff; }
+.sk-btn-white:hover { box-shadow: var(--sk-shadow-hover); color: var(--sk-green-dark); }
+.sk-btn-outline-white { background: transparent; color: #fff; border-color: #fff; }
+.sk-btn-outline-white:hover { background: #fff; color: var(--sk-green); }
+.sk-btn--sm { height: 36px; padding: 0 20px; font-size: 14px; }
+.sk-btn--lg { height: 56px; padding: 0 40px; font-size: 18px; }
+.sk-btn-group { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+
+/* — HERO — */
+.sk-hero {
+  position: relative; min-height: clamp(470px, 50vw, 640px);
+  background-size: cover; background-position: center; background-repeat: no-repeat;
+  display: flex; align-items: center; overflow: hidden; width: 100%;
+}
+.sk-hero__overlay { position: absolute; inset: 0; background: rgba(35,122,77,0.72); z-index: 1; }
+.sk-hero__overlay--light { background: rgba(0,0,0,0.38); }
+.sk-hero__overlay--gradient { background: linear-gradient(90deg, rgba(35,122,77,0.90) 0%, rgba(35,122,77,0.55) 55%, rgba(35,122,77,0.10) 100%); }
+.sk-hero__content { position: relative; z-index: 2; width: 100%; }
+.sk-hero__inner { max-width: 1200px; margin: 0 auto; padding: 64px 24px; }
+.sk-hero__inner--center { text-align: center; max-width: 760px; margin: 0 auto; padding: 64px 24px; }
+.sk-hero .sk { color: inherit; }
+.sk-hero h1, .sk-hero h2 { color: #fff; }
+.sk-hero p { color: rgba(255,255,255,0.9); font-size: 18px; line-height: 1.65; margin-bottom: 32px; max-width: 560px; }
+.sk-hero--center p { margin-left: auto; margin-right: auto; }
+.sk-hero--mint { background-color: #EEF8F3; min-height: 320px; }
+.sk-hero--mint h1, .sk-hero--mint h2 { color: var(--sk-black); }
+.sk-hero--mint p { color: var(--sk-body); }
+
+/* — BADGES — */
+.sk-badge { display: inline-block; padding: 2px 10px; font-family: var(--sk-font-body); font-size: 10px; font-weight: 500; line-height: 20px; text-transform: uppercase; letter-spacing: 0.5px; border-radius: 3px; }
+.sk-badge--green { background: var(--sk-featured-bg); color: var(--sk-featured-text); }
+.sk-badge--sale { background: var(--sk-sale-bg); color: var(--sk-sale-text); }
+.sk-badge--brand { background: var(--sk-bg-mint); color: var(--sk-green); border: 1px solid var(--sk-green-light); }
+.sk-badge--dark { background: var(--sk-black); color: #fff; }
+
+/* — TAGS — */
+.sk-tag { display: inline-block; padding: 4px 14px; border-radius: 100px; background: var(--sk-bg-mint); color: var(--sk-green); border: 1px solid var(--sk-green-light); font-family: var(--sk-font-body); font-size: 14px; font-weight: 500; line-height: 24px; text-decoration: none; transition: background 0.2s, color 0.2s; cursor: pointer; white-space: nowrap; }
+.sk-tag:hover, .sk-tag--active { background: var(--sk-green); color: #fff; border-color: var(--sk-green); }
+.sk-tag-group { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+
+/* — PRODUCT CARD — */
+.sk-product-card { background: #fff; border: 1px solid var(--sk-border); border-radius: 5px; overflow: hidden; transition: box-shadow 0.4s, transform 0.4s; display: flex; flex-direction: column; }
+.sk-product-card:hover { box-shadow: var(--sk-shadow-hover); transform: translateY(-2px); }
+.sk-product-card__image { position: relative; aspect-ratio: 1/1; overflow: hidden; background: var(--sk-bg-light); }
+.sk-product-card__image img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s; }
+.sk-product-card:hover .sk-product-card__image img { transform: scale(1.04); }
+.sk-product-card__badges { position: absolute; top: 12px; left: 12px; display: flex; flex-direction: column; gap: 4px; z-index: 2; }
+.sk-product-card__body { padding: 16px 16px 12px; display: flex; flex-direction: column; flex: 1; gap: 6px; }
+.sk-product-card__brand { font-size: 11px; font-weight: 500; text-transform: uppercase; letter-spacing: 1px; color: var(--sk-muted); }
+.sk-product-card__name { font-family: var(--sk-font-body); font-size: 14px; font-weight: 500; line-height: 1.5; color: var(--sk-black); margin: 0; flex: 1; }
+.sk-product-card__name a { color: inherit; text-decoration: none; }
+.sk-product-card__name a:hover { color: var(--sk-green); }
+.sk-product-card__price { display: flex; align-items: baseline; gap: 8px; }
+.sk-product-card__price .current { font-size: 14px; font-weight: 700; color: var(--sk-green); }
+.sk-product-card__price .original { font-size: 12px; color: var(--sk-strike); text-decoration: line-through; }
+.sk-product-card__footer { padding: 0 16px 16px; }
+.sk-product-card__footer .sk-btn { width: 100%; }
+
+/* — BENEFIT CARD — */
+.sk-benefit-card { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; padding: 24px; background: #fff; border-radius: 5px; border: 1px solid var(--sk-border); transition: box-shadow 0.4s; }
+.sk-benefit-card:hover { box-shadow: var(--sk-shadow-card); }
+.sk-benefit-card--center { align-items: center; text-align: center; }
+.sk-benefit-card--transparent { background: transparent; border-color: transparent; }
+.sk-benefit-card__icon { width: 56px; height: 56px; border-radius: 50%; background: var(--sk-bg-mint); display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 26px; }
+.sk-benefit-card h3 { font-size: 18px; line-height: 1.4; color: var(--sk-black); margin-bottom: 4px; }
+.sk-benefit-card p { font-size: 14px; line-height: 1.5; color: var(--sk-body); margin: 0; }
+
+/* — ROUTINE STEPS — */
+.sk-steps { display: flex; flex-direction: column; gap: 32px; }
+.sk-step { display: flex; gap: 24px; align-items: flex-start; }
+.sk-step__number { flex-shrink: 0; width: 52px; height: 52px; border-radius: 50%; background: var(--sk-green); color: #fff; font-family: var(--sk-font-heading); font-size: 22px; font-weight: 700; display: flex; align-items: center; justify-content: center; line-height: 1; }
+.sk-step__body { flex: 1; padding-top: 4px; }
+.sk-step__label { font-family: var(--sk-font-body); font-size: 11px; font-weight: 500; text-transform: uppercase; letter-spacing: 2px; color: var(--sk-green); display: block; margin-bottom: 4px; }
+.sk-step h3 { font-size: 20px; line-height: 28px; color: var(--sk-black); margin-bottom: 8px; }
+.sk-step p { font-size: 15px; line-height: 1.55; color: var(--sk-body); margin: 0; }
+
+/* — CTA STRIP — */
+.sk-cta-strip { background: var(--sk-green); padding: 64px 24px; text-align: center; }
+.sk-cta-strip--dark { background: #0C0D0E; }
+.sk-cta-strip__inner { max-width: 720px; margin: 0 auto; }
+.sk-cta-strip h2 { color: #fff; margin-bottom: 12px; }
+.sk-cta-strip p { color: rgba(255,255,255,0.88); font-size: 18px; margin-bottom: 32px; }
+
+/* — SPLIT SECTION — */
+.sk-split { display: grid; grid-template-columns: 1fr 1fr; align-items: stretch; }
+.sk-split__image { background-size: cover; background-position: center; min-height: 420px; }
+.sk-split__image img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.sk-split__body { padding: 64px 48px; display: flex; flex-direction: column; justify-content: center; }
+.sk-split__body--green { background: var(--sk-green); }
+.sk-split__body--green h2, .sk-split__body--green h3, .sk-split__body--green p, .sk-split__body--green .sk-eyebrow { color: #fff; }
+.sk-split__body--gray { background: var(--sk-bg-light); }
+
+/* — FAQ ACCORDION — */
+.sk-accordion { display: flex; flex-direction: column; border: 1px solid var(--sk-border); border-radius: 5px; overflow: hidden; }
+.sk-accordion__item { border-bottom: 1px solid var(--sk-border); }
+.sk-accordion__item:last-child { border-bottom: none; }
+.sk-accordion__toggle { display: none; }
+.sk-accordion__label { display: flex; align-items: center; justify-content: space-between; padding: 20px 24px; cursor: pointer; font-family: var(--sk-font-body); font-size: 16px; font-weight: 500; color: var(--sk-black); background: #fff; transition: background 0.2s, color 0.2s; user-select: none; gap: 16px; }
+.sk-accordion__label:hover { background: var(--sk-bg-light); color: var(--sk-green); }
+.sk-accordion__label::after { content: '+'; font-size: 24px; font-weight: 300; color: var(--sk-green); flex-shrink: 0; line-height: 1; }
+.sk-accordion__content { max-height: 0; overflow: hidden; transition: max-height 0.35s ease; background: var(--sk-bg-lighter); }
+.sk-accordion__content-inner { padding: 20px 24px; }
+.sk-accordion__content-inner p { font-size: 15px; line-height: 1.6; color: var(--sk-body); margin: 0; }
+.sk-accordion__toggle:checked + .sk-accordion__label { background: var(--sk-bg-mint); color: var(--sk-green); }
+.sk-accordion__toggle:checked + .sk-accordion__label::after { content: '−'; }
+.sk-accordion__toggle:checked ~ .sk-accordion__content { max-height: 600px; }
+
+/* — TESTIMONIAL — */
+.sk-testimonial { background: #fff; border: 1px solid var(--sk-border); border-radius: 5px; padding: 24px; display: flex; flex-direction: column; gap: 12px; }
+.sk-testimonial__stars { color: #F5A623; font-size: 18px; letter-spacing: 2px; }
+.sk-testimonial__quote { font-size: 14px; line-height: 1.6; color: var(--sk-body); margin: 0; font-style: italic; }
+.sk-testimonial__author { font-size: 12px; font-weight: 600; color: var(--sk-black); margin: 0; }
+
+/* — INFO BOX — */
+.sk-info-box { background: var(--sk-bg-mint); border-left: 4px solid var(--sk-green); border-radius: 0 5px 5px 0; padding: 20px 24px; margin: 24px 0; }
+.sk-info-box p { margin: 0; font-size: 15px; color: var(--sk-black); line-height: 1.6; }
+.sk-info-box strong { color: var(--sk-green); }
+
+/* — PAGE FOOTER NAV — */
+.sk-page-footer { background: var(--sk-bg-light); border-top: 1px solid var(--sk-border); padding: 20px 24px; text-align: center; }
+.sk-page-footer p { font-size: 14px; color: var(--sk-muted); margin: 0; }
+.sk-page-footer a { color: var(--sk-green); text-decoration: underline; text-underline-offset: 2px; }
+
+/* — UTILITIES — */
+.sk-text-center { text-align: center; }
+.sk-text-green { color: var(--sk-green) !important; }
+.sk-text-white { color: #fff !important; }
+.sk-text-muted { color: var(--sk-muted) !important; }
+.sk-mb-0 { margin-bottom: 0 !important; }
+.sk-mb-sm { margin-bottom: 16px; }
+.sk-mb-md { margin-bottom: 24px; }
+.sk-mb-lg { margin-bottom: 40px; }
+.sk-mt-md { margin-top: 24px; }
+.sk-mt-lg { margin-top: 40px; }
+
+/* — RESPONSIVE — */
+@media (max-width: 1024px) {
+  .sk-grid--4 { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 768px) {
+  .sk h1 { font-size: 32px; line-height: 42px; }
+  .sk h2 { font-size: 28px; line-height: 38px; }
+  .sk h3 { font-size: 22px; line-height: 32px; }
+  .sk-grid--2, .sk-grid--3, .sk-grid--4 { grid-template-columns: 1fr; }
+  .sk-section { padding: 40px 0; }
+  .sk-section--xl { padding: 64px 0; }
+  .sk-hero { min-height: 420px; }
+  .sk-hero p { font-size: 16px; }
+  .sk-hero__inner, .sk-hero__inner--center { padding: 48px 20px; }
+  .sk-split { grid-template-columns: 1fr; }
+  .sk-split__body { padding: 40px 24px; }
+  .sk-cta-strip { padding: 48px 20px; }
+  .sk-btn-group { flex-direction: column; align-items: stretch; }
+  .sk-btn, .sk-btn-outline, .sk-btn-white, .sk-btn-outline-white { width: 100%; justify-content: center; }
+  .sk-section-header--center { margin-bottom: 40px; }
+}
+</style>
+
+<!-- ══════════════════════════════════════════════════════════════
+     All content below lives inside .sk for scoped CSS variables
+     ══════════════════════════════════════════════════════════════ -->
+<div class="sk">
+
+<!-- ── 1. HERO ────────────────────────────────────────────────── -->
+<div class="sk-hero" style="background-image: url('https://skintense.be/wp-content/uploads/2026/06/Mask-Group-36.webp');">
+  <div class="sk-hero__overlay sk-hero__overlay--gradient"></div>
+  <div class="sk-hero__content">
+    <div class="sk-hero__inner">
+      <span class="sk-eyebrow sk-eyebrow--white">Dagelijkse verzorging</span>
+      <h1>Routines die uw huid<br>doen stralen.</h1>
+      <p>'s Nachts vernieuwen, overdag hydrateren: twee zachte stappen voor een gladdere, frissere huid en een natuurlijke glow.</p>
+      <div class="sk-btn-group">
+        <a href="https://skintense.be/shop/" class="sk-btn">Bezoek de winkel</a>
+        <a href="https://skintense.be/routines/" class="sk-btn-outline-white">Ontdek routines</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── 2. TAG STRIP ───────────────────────────────────────────── -->
+<div class="sk-section sk-section--white sk-section--sm">
+  <div class="sk-container">
+    <div class="sk-tag-group" style="justify-content: center;">
+      <a href="#" class="sk-tag sk-tag--active">Korean Skincare</a>
+      <a href="#" class="sk-tag">Gevoelige huid</a>
+      <a href="#" class="sk-tag">Anti-aging</a>
+      <a href="#" class="sk-tag">Acne</a>
+      <a href="#" class="sk-tag">Huidbarrière</a>
+      <a href="#" class="sk-tag">Beginners</a>
+    </div>
+  </div>
+</div>
+
+<!-- ── 3. INTRO ───────────────────────────────────────────────── -->
+<div class="sk-section sk-section--white">
+  <div class="sk-container sk-container--narrow" style="text-align: center;">
+    <span class="sk-eyebrow">Onze expertise</span>
+    <h2>Salonkennis, vertaald<br>naar jouw routine</h2>
+    <p class="sk-lead" style="font-size: 18px; line-height: 1.65; color: var(--sk-body); margin-bottom: 24px;">
+      Bij Skintense combineren we jaren salon-ervaring met de beste Korean skincare-formules. Elke routine is samengesteld zodat je zeker bent van het resultaat — simpel, effectief en vol te houden.
+    </p>
+    <a href="https://skintense.be/routines/" class="sk-btn">Ontdek alle routines</a>
+  </div>
+</div>
+
+<!-- ── 4. BENEFITS (3-col) ────────────────────────────────────── -->
+<div class="sk-section sk-section--gray">
+  <div class="sk-container">
+    <div class="sk-section-header--center">
+      <span class="sk-eyebrow">Waarom Skintense</span>
+      <h2>Drie redenen om te<br>vertrouwen op Skintense</h2>
+    </div>
+    <div class="sk-grid sk-grid--3">
+
+      <div class="sk-benefit-card sk-benefit-card--center">
+        <div class="sk-benefit-card__icon">🌿</div>
+        <div>
+          <h3>Expertise-gedreven routines</h3>
+          <p>Samengesteld op basis van salon-ervaring, mét duidelijke stappen zodat je zeker bent dat je het juist doet.</p>
+        </div>
+      </div>
+
+      <div class="sk-benefit-card sk-benefit-card--center">
+        <div class="sk-benefit-card__icon">✅</div>
+        <div>
+          <h3>Zorgvuldig geselecteerde formules</h3>
+          <p>We kiezen enkel producten die we zelf zouden aanraden en gebruiken. Betrouwbaar, effectief en geschikt voor dagelijks gebruik.</p>
+        </div>
+      </div>
+
+      <div class="sk-benefit-card sk-benefit-card--center">
+        <div class="sk-benefit-card__icon">🇧🇪</div>
+        <div>
+          <h3>Belgische service & snelle levering</h3>
+          <p>Een lokaal Belgisch bedrijf dat met je meedenkt. Vlot bereikbaar en altijd klaar om je verder te helpen.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- ── 5. PRODUCTS (4-col) ────────────────────────────────────── -->
+<div class="sk-section sk-section--white">
+  <div class="sk-container">
+    <div class="sk-section-header--center">
+      <span class="sk-eyebrow">Producten in de kijker</span>
+      <h2>Onze bestsellers</h2>
+    </div>
+    <div class="sk-grid sk-grid--4">
+
+      <div class="sk-product-card">
+        <div class="sk-product-card__image">
+          <div class="sk-product-card__badges">
+            <span class="sk-badge sk-badge--green">Uitgelicht</span>
+          </div>
+          <img src="https://skintense.be/wp-content/uploads/2026/06/Mask-Group-34.webp" alt="Complex AC Bubble Cleanser">
+        </div>
+        <div class="sk-product-card__body">
+          <span class="sk-product-card__brand">ISOV</span>
+          <p class="sk-product-card__name"><a href="https://skintense.be/product/complex-ac-bubble-cleanser/">Complex AC Bubble Cleanser</a></p>
+          <div class="sk-product-card__price"><span class="current">€ 51,99</span></div>
+        </div>
+        <div class="sk-product-card__footer">
+          <a href="https://skintense.be/product/complex-ac-bubble-cleanser/" class="sk-btn sk-btn--sm">Bekijk product</a>
+        </div>
+      </div>
+
+      <div class="sk-product-card">
+        <div class="sk-product-card__image">
+          <div class="sk-product-card__badges">
+            <span class="sk-badge sk-badge--green">Uitgelicht</span>
+          </div>
+          <img src="https://skintense.be/wp-content/uploads/2026/06/Mask-Group-30.webp" alt="Meso Repair Cream">
+        </div>
+        <div class="sk-product-card__body">
+          <span class="sk-product-card__brand">ISOV</span>
+          <p class="sk-product-card__name"><a href="https://skintense.be/product/meso-repair-cream/">Meso Repair Cream</a></p>
+          <div class="sk-product-card__price"><span class="current">€ 74,99</span></div>
+        </div>
+        <div class="sk-product-card__footer">
+          <a href="https://skintense.be/product/meso-repair-cream/" class="sk-btn sk-btn--sm">Bekijk product</a>
+        </div>
+      </div>
+
+      <div class="sk-product-card">
+        <div class="sk-product-card__image">
+          <div class="sk-product-card__badges">
+            <span class="sk-badge sk-badge--green">Uitgelicht</span>
+          </div>
+          <img src="https://skintense.be/wp-content/uploads/2026/06/Mask-Group-32.webp" alt="Dermo Pure Cleansing Foam">
+        </div>
+        <div class="sk-product-card__body">
+          <span class="sk-product-card__brand">Corthe</span>
+          <p class="sk-product-card__name"><a href="https://skintense.be/product/dermo-pure-cleansing-foam/">Dermo Pure Cleansing Foam</a></p>
+          <div class="sk-product-card__price"><span class="current">€ 26,99</span></div>
+        </div>
+        <div class="sk-product-card__footer">
+          <a href="https://skintense.be/product/dermo-pure-cleansing-foam/" class="sk-btn sk-btn--sm">Bekijk product</a>
+        </div>
+      </div>
+
+      <div class="sk-product-card">
+        <div class="sk-product-card__image">
+          <div class="sk-product-card__badges">
+            <span class="sk-badge sk-badge--green">Uitgelicht</span>
+          </div>
+          <img src="https://skintense.be/wp-content/uploads/2026/06/Mask-Group-28.webp" alt="Dermo Essential Cleansing Oil">
+        </div>
+        <div class="sk-product-card__body">
+          <span class="sk-product-card__brand">Corthe</span>
+          <p class="sk-product-card__name"><a href="https://skintense.be/product/dermo-essential-cleansing-oil/">Dermo Essential Cleansing Oil</a></p>
+          <div class="sk-product-card__price"><span class="current">€ 35,99</span></div>
+        </div>
+        <div class="sk-product-card__footer">
+          <a href="https://skintense.be/product/dermo-essential-cleansing-oil/" class="sk-btn sk-btn--sm">Bekijk product</a>
+        </div>
+      </div>
+
+    </div>
+    <div style="text-align: center; margin-top: 40px;">
+      <a href="https://skintense.be/shop/" class="sk-btn-outline">Bekijk alle producten</a>
+    </div>
+  </div>
+</div>
+
+<!-- ── 6. SPLIT — Image + Text ───────────────────────────────── -->
+<div class="sk-split">
+  <div class="sk-split__image" style="background-image: url('https://skintense.be/wp-content/uploads/2026/06/Mask-Group-34.webp');"></div>
+  <div class="sk-split__body sk-split__body--green">
+    <span class="sk-eyebrow sk-eyebrow--white">Skintense Academy</span>
+    <h2>Leer meer over<br>jouw huid</h2>
+    <p style="color: rgba(255,255,255,0.88); margin-bottom: 32px;">Ontdek gratis skincare-guides, routines en tips van een erkende beauty-experte. Zodat je precies weet wat jouw huid nodig heeft.</p>
+    <a href="https://skintense.be/skintense-academy/" class="sk-btn-white">Bezoek de Academy</a>
+  </div>
+</div>
+
+<!-- ── 7. ROUTINE STEPS ───────────────────────────────────────── -->
+<div class="sk-section sk-section--white">
+  <div class="sk-container">
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start;">
+      <div>
+        <span class="sk-eyebrow">Hoe werkt het</span>
+        <h2>Jouw dagelijkse routine<br>in 4 stappen</h2>
+        <p style="font-size: 17px; color: var(--sk-body); line-height: 1.65; margin-bottom: 32px;">Een effectieve Korean skincare-routine hoeft niet ingewikkeld te zijn. Vier gerichte stappen zijn genoeg voor een gezonde, stralende huid.</p>
+        <a href="https://skintense.be/routines/" class="sk-btn">Bekijk alle routines</a>
+      </div>
+      <div class="sk-steps">
+        <div class="sk-step">
+          <div class="sk-step__number">1</div>
+          <div class="sk-step__body">
+            <span class="sk-step__label">Avond & ochtend</span>
+            <h3>Double Cleansing</h3>
+            <p>Start met een cleansing oil voor make-up en SPF, gevolgd door een water-based cleanser voor een diepe reiniging zonder de huid uit te drogen.</p>
+          </div>
+        </div>
+        <div class="sk-step">
+          <div class="sk-step__number">2</div>
+          <div class="sk-step__body">
+            <span class="sk-step__label">Toning</span>
+            <h3>Toner of Essence</h3>
+            <p>Herstel de pH-balans en bereid de huid voor op de volgende stappen. Een goede toner verhoogt de absorptie van serum en crème.</p>
+          </div>
+        </div>
+        <div class="sk-step">
+          <div class="sk-step__number">3</div>
+          <div class="sk-step__body">
+            <span class="sk-step__label">Behandeling</span>
+            <h3>Serum of Ampoule</h3>
+            <p>Gericht behandelen: hydratie, anti-aging, egalisering of acne. Enkele druppels voor een zichtbaar resultaat.</p>
+          </div>
+        </div>
+        <div class="sk-step">
+          <div class="sk-step__number">4</div>
+          <div class="sk-step__body">
+            <span class="sk-step__label">Bescherming</span>
+            <h3>Dagcrème + SPF</h3>
+            <p>Hydrateer en bescherm overdag met een lichte dagcrème en zonbescherming. 's Avonds gebruik je een voedende nachtcrème.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── 8. TESTIMONIALS ────────────────────────────────────────── -->
+<div class="sk-section sk-section--gray">
+  <div class="sk-container">
+    <div class="sk-section-header--center">
+      <span class="sk-eyebrow">Wat klanten zeggen</span>
+      <h2>Echte resultaten,<br>echte mensen</h2>
+    </div>
+    <div class="sk-grid sk-grid--3">
+
+      <div class="sk-testimonial">
+        <div class="sk-testimonial__stars">★★★★★</div>
+        <p class="sk-testimonial__quote">"Na twee weken mijn huid zichtbaar rustiger en egaler. De routine van Skintense is echt een aanrader!"</p>
+        <p class="sk-testimonial__author">— Sarah V., Hasselt</p>
+        <p class="sk-testimonial__product">Korean Routine voor gevoelige huid</p>
+      </div>
+
+      <div class="sk-testimonial">
+        <div class="sk-testimonial__stars">★★★★★</div>
+        <p class="sk-testimonial__quote">"Eindelijk producten die écht werken op mijn acne-huid. Geen irritatie, gewoon resultaat."</p>
+        <p class="sk-testimonial__author">— Thomas M., Antwerpen</p>
+        <p class="sk-testimonial__product">Acne Routine — ISOV Complex AC</p>
+      </div>
+
+      <div class="sk-testimonial">
+        <div class="sk-testimonial__stars">★★★★★</div>
+        <p class="sk-testimonial__quote">"De service van Skintense is top. Snel antwoord en perfect advies op maat van mijn huid."</p>
+        <p class="sk-testimonial__author">— Lien D., Gent</p>
+        <p class="sk-testimonial__product">Anti-aging routine</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- ── 9. ACADEMY CTA STRIP ───────────────────────────────────── -->
+<div class="sk-cta-strip" style="background-image: url('https://skintense.be/wp-content/uploads/2026/02/ChatGPT-Image-13-feb-2026-17_40_47.png'); background-size: cover; background-position: center; position: relative;">
+  <div style="position: absolute; inset: 0; background: rgba(35,122,77,0.85);"></div>
+  <div class="sk-cta-strip__inner" style="position: relative; z-index: 1;">
+    <span class="sk-eyebrow sk-eyebrow--white">Skintense Academy</span>
+    <h2>Meer weten over je huid?</h2>
+    <p>Ontdek gratis guides, routines en expert-tips. Zodat jij precies weet wat jouw huid nodig heeft.</p>
+    <a href="https://skintense.be/skintense-academy/" class="sk-btn-white">Bezoek de Academy →</a>
+  </div>
+</div>
+
+<!-- ── 10. FAQ ACCORDION ──────────────────────────────────────── -->
+<div class="sk-section sk-section--white">
+  <div class="sk-container sk-container--narrow">
+    <div class="sk-section-header--center">
+      <span class="sk-eyebrow">Veelgestelde vragen</span>
+      <h2>Alles wat je wil weten</h2>
+    </div>
+    <div class="sk-accordion">
+
+      <div class="sk-accordion__item">
+        <input type="checkbox" id="faq-1" class="sk-accordion__toggle">
+        <label for="faq-1" class="sk-accordion__label">Wat is Korean skincare en waarom werkt het?</label>
+        <div class="sk-accordion__content">
+          <div class="sk-accordion__content-inner">
+            <p>Korean skincare focust op preventie en hydratatie in plaats van correctie. Door gelaagde, lichte formules te gebruiken — toner, essence, serum, crème — behandelt de huid op meerdere niveaus tegelijk. Het resultaat is een gladdere, vochtrijkere en gezondere huid op lange termijn.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="sk-accordion__item">
+        <input type="checkbox" id="faq-2" class="sk-accordion__toggle">
+        <label for="faq-2" class="sk-accordion__label">Voor welk huidtype is Korean skincare geschikt?</label>
+        <div class="sk-accordion__content">
+          <div class="sk-accordion__content-inner">
+            <p>Korean skincare is geschikt voor elk huidtype. Of je nu een droge, vette, gecombineerde of gevoelige huid hebt — er bestaat altijd een aangepaste routine. Bij Skintense helpen we je graag de juiste producten kiezen voor jouw specifieke huid.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="sk-accordion__item">
+        <input type="checkbox" id="faq-3" class="sk-accordion__toggle">
+        <label for="faq-3" class="sk-accordion__label">Hoe snel zie ik resultaat?</label>
+        <div class="sk-accordion__content">
+          <div class="sk-accordion__content-inner">
+            <p>De eerste verbeteringen in hydratatie en textuur zijn vaak al na 1–2 weken zichtbaar. Voor diepere resultaten zoals egalere teint of verminderde lijntjes reken je best op 4–8 weken consistent gebruik. Consistency is de sleutel bij Korean skincare.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="sk-accordion__item">
+        <input type="checkbox" id="faq-4" class="sk-accordion__toggle">
+        <label for="faq-4" class="sk-accordion__label">Levert Skintense ook buiten België?</label>
+        <div class="sk-accordion__content">
+          <div class="sk-accordion__content-inner">
+            <p>Ja, Skintense levert door heel België en naar Nederland. Bestellingen worden snel verwerkt en geleverd. Neem contact op via info@skintense.be voor specifieke vragen over levering.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="sk-accordion__item">
+        <input type="checkbox" id="faq-5" class="sk-accordion__toggle">
+        <label for="faq-5" class="sk-accordion__label">Kan ik advies krijgen over welke routine bij mij past?</label>
+        <div class="sk-accordion__content">
+          <div class="sk-accordion__content-inner">
+            <p>Absoluut! Je kunt ons bereiken via info@skintense.be of telefonisch op +32 471 19 60 73. We helpen je graag een routine samenstellen die perfect aansluit bij jouw huidtype en doelen.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- ── 11. PAGE FOOTER NAV ────────────────────────────────────── -->
+<div class="sk-page-footer">
+  <p>
+    <a href="https://skintense.be/shop/">Shop</a> ·
+    <a href="https://skintense.be/routines/">Routines</a> ·
+    <a href="https://skintense.be/skintense-academy/">Skintense Academy</a> ·
+    <a href="https://skintense.be/contacteer-ons/">Contact</a> ·
+    <a href="https://skintense.be/privacy-policy/">Privacy Policy</a>
+  </p>
+</div>
+
+</div><!-- /.sk -->
+
+</body>
+</html>

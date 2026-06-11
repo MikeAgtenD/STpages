@@ -1,0 +1,15 @@
+{
+  "name": "skintense-pages",
+  "version": "1.0.0",
+  "description": "Skintense landing pages — push to WordPress via REST API",
+  "type": "module",
+  "scripts": {
+    "push": "node push-to-wordpress.js",
+    "push:dry": "node push-to-wordpress.js --dry-run",
+    "preview": "npm run dev --prefix preview",
+    "preview:build": "npm run build --prefix preview"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

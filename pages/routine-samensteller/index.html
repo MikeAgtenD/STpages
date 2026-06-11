@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<!--
+  SKINTENSE — ROUTINESAMENSTELLER
+  URL: /routine-samensteller/
+  Doel: bezoeker matchen met bestaande Skintense routine via 7-stappen quiz
+  Paste in Elementor HTML-widget
+-->
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Routinesamensteller | Vind jouw Skintense routine | Skintense België</title>
+  <meta name="description" content="Ontdek welke Korean skincare routine bij jou past. Beantwoord 7 korte vragen en krijg een persoonlijk advies van Skintense — Belgische expertise vanuit Belleline Beautysalon.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<style>
+@font-face {
+  font-family: 'Luxia Display';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('https://skintense.be/wp-content/uploads/2025/11/luxia-display.woff2') format('woff2'),
+       url('https://skintense.be/wp-content/uploads/2025/11/luxia-display.woff') format('woff');
+}
+.sk {
+  --sk-green:          #4CAF7C;
+  --sk-green-hover:    #48A675;
+  --sk-green-dark:     #39B54A;
+  --sk-green-forest:   #237A4D;
+  --sk-black:          #000000;
+  --sk-body:           #555555;
+  --sk-muted:          #7B7B7B;
+  --sk-border:         #E9E9E9;
+  --sk-bg-light:       #F5F5F5;
+  --sk-bg-lighter:     #FAFAFA;
+  --sk-bg-mint:        #EEF8F3;
+  --sk-white:          #FFFFFF;
+  --sk-font-heading:   'Luxia Display', Georgia, serif;
+  --sk-font-body:      'Poppins', -apple-system, sans-serif;
+  --sk-shadow-card:    0 2px 12px rgba(0,0,0,0.08);
+  --sk-shadow-hover:   0 6px 24px rgba(0,0,0,0.14);
+  font-family: var(--sk-font-body);
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--sk-body);
+  -webkit-font-smoothing: antialiased;
+}
+.sk *, .sk *::before, .sk *::after { box-sizing: border-box; }
+.sk img { max-width: 100%; height: auto; display: block; }
+.sk a { color: var(--sk-green); text-decoration: none; transition: color 0.2s; }
+.sk a:hover { color: var(--sk-green-dark); }
+.sk h1, .sk h2, .sk h3, .sk h4 {
+  font-family: var(--sk-font-heading);
+  font-weight: 400;
+  color: var(--sk-black);
+  margin-top: 0;
+}
+.sk h1 { font-size: clamp(32px, 4.5vw, 52px); line-height: 1.12; margin-bottom: 16px; }
+.sk h2 { font-size: clamp(26px, 3.2vw, 38px); line-height: 1.18; margin-bottom: 14px; }
+.sk h3 { font-size: clamp(18px, 2vw, 22px); line-height: 1.35; color: var(--sk-green); margin-bottom: 8px; }
+.sk p { margin-top: 0; margin-bottom: 14px; }
+.sk p:last-child { margin-bottom: 0; }
+
+.sk-container { max-width: 1200px; margin: 0 auto; padding: 0 24px; width: 100%; }
+.sk-container--narrow { max-width: 820px; }
+.sk-section { padding: 64px 0; }
+.sk-section--sm { padding: 40px 0; }
+.sk-section--gray { background: var(--sk-bg-light); }
+.sk-section--mint { background: var(--sk-bg-mint); }
+.sk-section--white { background: var(--sk-white); }
+
+.sk-eyebrow {
+  font-family: var(--sk-font-body);
+  font-size: 12px; font-weight: 500;
+  text-transform: uppercase; letter-spacing: 2px;
+  color: var(--sk-green); display: block; margin-bottom: 10px;
+}
+.sk-eyebrow--white { color: rgba(255,255,255,0.85); }
+
+.sk-btn, .sk-btn-outline, .sk-btn-white, .sk-btn-ghost {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  font-family: var(--sk-font-body); font-size: 15px; font-weight: 500;
+  height: 48px; padding: 0 28px; border-radius: 3px; cursor: pointer;
+  text-decoration: none; transition: all 0.3s ease;
+  border: 1.5px solid transparent; white-space: nowrap; line-height: 1;
+}
+.sk-btn { background: var(--sk-green); color: #fff; border-color: var(--sk-green); }
+.sk-btn:hover { background: var(--sk-green-hover); border-color: var(--sk-green-hover); color: #fff; }
+.sk-btn:disabled { background: #c9d8d0; border-color: #c9d8d0; cursor: not-allowed; }
+.sk-btn-outline { background: transparent; color: var(--sk-green); border-color: var(--sk-green); }
+.sk-btn-outline:hover { background: var(--sk-green); color: #fff; }
+.sk-btn-white { background: #fff; color: var(--sk-green); border-color: #fff; }
+.sk-btn-white:hover { box-shadow: var(--sk-shadow-hover); }
+.sk-btn-ghost { background: transparent; color: var(--sk-muted); border-color: var(--sk-border); }
+.sk-btn-ghost:hover { color: var(--sk-black); border-color: var(--sk-muted); }
+.sk-btn-group { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+
+/* HERO */
+.sk-hero {
+  background: var(--sk-bg-mint);
+  padding: clamp(48px, 7vw, 96px) 24px;
+  text-align: center;
+}
+.sk-hero-meta {
+  display: flex; flex-wrap: wrap; gap: 10px 24px;
+  justify-content: center;
+  margin: 20px 0 32px;
+  font-size: 14px; color: var(--sk-muted);
+}
+.sk-hero-meta span { display: inline-flex; align-items: center; gap: 6px; }
+.sk-hero-meta span::before {
+  content: ""; width: 6px; height: 6px; border-radius: 50%;
+  background: var(--sk-green); display: inline-block; flex-shrink: 0;
+}
+.sk-hero p { font-size: clamp(16px, 1.6vw, 18px); color: var(--sk-body); max-width: 580px; margin: 0 auto 28px; }
+
+/* QUIZ CARD */
+.sk-quiz-card {
+  background: #fff;
+  border: 1px solid var(--sk-border);
+  border-radius: 5px;
+  box-shadow: var(--sk-shadow-card);
+  padding: clamp(24px, 4vw, 44px);
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.sk-quiz-progress {
+  display: flex; align-items: center; gap: 14px; margin-bottom: 28px;
+}
+.sk-quiz-progress-bar {
+  flex: 1; height: 5px; background: var(--sk-border);
+  border-radius: 99px; overflow: hidden;
+}
+.sk-quiz-progress-fill {
+  height: 100%; width: 0%; background: var(--sk-green);
+  border-radius: 99px; transition: width 0.35s ease;
+}
+.sk-quiz-progress-label {
+  font-size: 13px; color: var(--sk-muted);
+  font-variant-numeric: tabular-nums; white-space: nowrap;
+}
+
+.sk-quiz-step { display: none; animation: skFadeUp 0.3s ease both; }
+.sk-quiz-step.is-active { display: block; }
+@keyframes skFadeUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.sk-quiz-q {
+  font-family: var(--sk-font-heading);
+  font-size: clamp(20px, 2.5vw, 26px);
+  font-weight: 400;
+  color: var(--sk-black);
+  margin: 0 0 6px;
+}
+.sk-quiz-sub {
+  font-size: 15px; color: var(--sk-muted); margin: 0 0 22px;
+}
+
+.sk-quiz-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(172px, 1fr));
+  gap: 10px;
+  margin-bottom: 28px;
+}
+.sk-quiz-option {
+  appearance: none; -webkit-appearance: none;
+  border: 1.5px solid var(--sk-border);
+  background: #fff; color: var(--sk-black);
+  padding: 13px 16px; border-radius: 3px;
+  text-align: left; font: inherit; font-size: 15px;
+  cursor: pointer; line-height: 1.35;
+  transition: border-color 0.2s, background 0.2s;
+}
+.sk-quiz-option:hover { border-color: var(--sk-green); background: var(--sk-bg-mint); }
+.sk-quiz-option.is-selected {
+  border-color: var(--sk-green); background: var(--sk-bg-mint);
+  box-shadow: 0 0 0 3px rgba(76,175,124,0.18);
+}
+
+.sk-quiz-nav {
+  display: flex; justify-content: space-between; align-items: center;
+  gap: 12px; flex-wrap: wrap; margin-top: 10px;
+}
+
+/* TIP BOX */
+.sk-info-box {
+  background: var(--sk-bg-mint);
+  border-left: 4px solid var(--sk-green);
+  border-radius: 0 3px 3px 0;
+  padding: 16px 20px;
+  margin-top: 24px;
+}
+.sk-info-box p { margin: 0; font-size: 14px; color: var(--sk-black); }
+.sk-info-box strong { color: var(--sk-green); }
+
+/* RESULT */
+.sk-result { display: none; }
+.sk-result.is-active { display: block; animation: skFadeUp 0.4s ease both; }
+
+.sk-result-head { text-align: center; margin-bottom: 32px; }
+.sk-result-head h2 { font-size: clamp(24px, 3vw, 34px); }
+.sk-result-head p { color: var(--sk-muted); max-width: 540px; margin: 0 auto; }
+
+.sk-result-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 24px;
+}
+@media (max-width: 720px) {
+  .sk-result-grid { grid-template-columns: 1fr; }
+}
+
+.sk-result-main, .sk-result-side {
+  background: #fff;
+  border: 1px solid var(--sk-border);
+  border-radius: 5px;
+  padding: 26px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+.sk-result-main .match-label {
+  font-size: 12px; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 1.5px;
+  color: var(--sk-green); display: block; margin-bottom: 10px;
+}
+.sk-result-main h3 { font-size: clamp(20px, 2.2vw, 24px); color: var(--sk-black); margin-bottom: 10px; }
+.sk-result-main .why { color: var(--sk-muted); font-size: 15px; margin-bottom: 20px; }
+
+.sk-steps-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; counter-reset: skstep; }
+.sk-steps-list li {
+  display: flex; align-items: flex-start; gap: 12px;
+  padding: 12px 14px;
+  background: var(--sk-bg-lighter);
+  border: 1px solid var(--sk-border);
+  border-radius: 3px;
+  counter-increment: skstep;
+}
+.sk-steps-list li::before {
+  content: counter(skstep);
+  width: 28px; height: 28px; border-radius: 50%;
+  background: var(--sk-green); color: #fff;
+  font-size: 13px; font-weight: 600;
+  display: inline-flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.sk-steps-list li b { font-weight: 600; color: var(--sk-black); display: block; font-size: 14px; }
+.sk-steps-list li span { color: var(--sk-muted); font-size: 13px; display: block; }
+
+.sk-result-side h4 { font-family: var(--sk-font-body); font-size: 14px; font-weight: 600; color: var(--sk-black); margin: 0 0 14px; text-transform: uppercase; letter-spacing: 1px; }
+.sk-cat-links { list-style: none; padding: 0; margin: 0 0 22px; display: grid; gap: 8px; }
+.sk-cat-links a {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 10px 14px;
+  border: 1px solid var(--sk-border);
+  border-radius: 3px;
+  text-decoration: none;
+  color: var(--sk-black);
+  font-size: 14px;
+  transition: all 0.2s;
+}
+.sk-cat-links a:hover { border-color: var(--sk-green); background: var(--sk-bg-mint); color: var(--sk-green); }
+.sk-cat-links a::after { content: "→"; color: var(--sk-green); font-size: 15px; }
+
+.sk-result-actions { display: grid; gap: 10px; }
+.sk-result-actions .sk-btn,
+.sk-result-actions .sk-btn-outline,
+.sk-result-actions .sk-btn-ghost { justify-content: center; width: 100%; }
+
+.sk-related-links { margin-top: 28px; padding: 20px 24px; background: var(--sk-bg-light); border: 1px dashed var(--sk-border); border-radius: 3px; }
+.sk-related-links h4 { font-family: var(--sk-font-body); font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 1.2px; color: var(--sk-muted); margin: 0 0 12px; }
+.sk-related-links ul { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px 16px; }
+.sk-related-links a { color: var(--sk-body); font-size: 14px; border-bottom: 1px solid rgba(76,175,124,0.3); padding-bottom: 1px; transition: color 0.2s; }
+.sk-related-links a:hover { color: var(--sk-green); }
+
+.sk-restart { text-align: center; margin-top: 20px; }
+.sk-restart button { background: none; border: none; color: var(--sk-muted); font: inherit; font-size: 14px; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+.sk-restart button:hover { color: var(--sk-green); }
+
+/* CTA STRIP */
+.sk-cta-strip { background: var(--sk-green); padding: 56px 24px; text-align: center; }
+.sk-cta-strip__inner { max-width: 680px; margin: 0 auto; }
+.sk-cta-strip h2 { color: #fff; margin-bottom: 10px; }
+.sk-cta-strip p { color: rgba(255,255,255,0.88); font-size: 17px; margin-bottom: 28px; }
+
+/* PAGE FOOTER */
+.sk-page-footer { background: var(--sk-bg-light); border-top: 1px solid var(--sk-border); padding: 18px 24px; text-align: center; }
+.sk-page-footer p { font-size: 13px; color: var(--sk-muted); margin: 0; }
+.sk-page-footer a { color: var(--sk-green); text-decoration: underline; text-underline-offset: 2px; }
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .sk-section { padding: 40px 0; }
+  .sk-quiz-options { grid-template-columns: 1fr 1fr; }
+  .sk-btn-group { flex-direction: column; align-items: stretch; }
+  .sk-btn, .sk-btn-outline, .sk-btn-white { width: 100%; justify-content: center; }
+}
+@media (max-width: 480px) {
+  .sk-quiz-options { grid-template-columns: 1fr; }
+}
+</style>
+
+<div class="sk">
+
+<!-- HERO -->
+<div class="sk-hero">
+  <div class="sk-container">
+    <span class="sk-eyebrow">Routinesamensteller</span>
+    <h1>Vind in 7 stappen<br>jouw Skintense routine.</h1>
+    <p>Beantwoord een paar korte vragen en we matchen je met een routine die past bij jouw huid, doel en ervaring — samengesteld vanuit Belgische salon-expertise.</p>
+    <div class="sk-hero-meta">
+      <span>Circa 1 minuut</span>
+      <span>Belgisch advies vanuit Belleline Beautysalon</span>
+      <span>Geen account nodig</span>
+    </div>
+  </div>
+</div>
+
+<!-- QUIZ SECTIE -->
+<div class="sk-section sk-section--white">
+  <div class="sk-container">
+
+    <div class="sk-quiz-card" id="sk-quiz-card" data-event="routine_quiz_start">
+      <div class="sk-quiz-progress" aria-hidden="true">
+        <div class="sk-quiz-progress-bar">
+          <div class="sk-quiz-progress-fill" id="sk-progress-fill"></div>
+        </div>
+        <div class="sk-quiz-progress-label" id="sk-progress-label">Vraag 1 van 7</div>
+      </div>
+      <form id="sk-quiz-form" novalidate></form>
+      <div class="sk-info-box" id="sk-tip">
+        <p><strong>Tip van Eline:</strong> kies wat het meest herkenbaar voelt op een gewone dag. Je huid kan veranderen door seizoen of stress — dat is normaal.</p>
+      </div>
+      <div class="sk-quiz-nav" style="margin-top: 22px;">
+        <button type="button" class="sk-btn-ghost" id="sk-back" style="visibility:hidden;">← Terug</button>
+        <button type="button" class="sk-btn" id="sk-next" disabled>Volgende →</button>
+      </div>
+    </div>
+
+    <div class="sk-quiz-card sk-result" id="sk-result" aria-live="polite">
+      <div class="sk-result-head">
+        <span class="sk-eyebrow" id="sk-result-eyebrow">Jouw match</span>
+        <h2 id="sk-result-title">We hebben jouw routine gevonden.</h2>
+        <p id="sk-result-intro">Op basis van je antwoorden raden we de onderstaande routine aan. Je kan ze meteen shoppen of vrijblijvend advies vragen.</p>
+      </div>
+      <div class="sk-result-grid">
+        <div class="sk-result-main">
+          <span class="match-label" id="sk-match-label">Aanbevolen routine</span>
+          <h3 id="sk-routine-name">—</h3>
+          <p class="why" id="sk-routine-why">—</p>
+          <ol class="sk-steps-list" id="sk-routine-steps"></ol>
+        </div>
+        <div class="sk-result-side">
+          <h4>Productcategorieën</h4>
+          <ul class="sk-cat-links" id="sk-routine-cats"></ul>
+          <div class="sk-result-actions">
+            <a href="https://skintense.be/product-category/routines/" class="sk-btn" data-event="routine_shop_click" id="sk-cta-shop">Shop deze routine</a>
+            <a href="https://skintense.be/shop/" class="sk-btn-outline" id="sk-cta-products">Bekijk losse producten</a>
+            <a href="https://skintense.be/contacteer-ons/" class="sk-btn-ghost">Vraag persoonlijk advies</a>
+          </div>
+        </div>
+      </div>
+      <div class="sk-related-links">
+        <h4>Handig om verder te lezen</h4>
+        <ul id="sk-related-links"></ul>
+      </div>
+      <div class="sk-restart">
+        <button type="button" id="sk-restart">Opnieuw beginnen</button>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- CTA STRIP -->
+<div class="sk-cta-strip">
+  <div class="sk-cta-strip__inner">
+    <span class="sk-eyebrow sk-eyebrow--white">Niet zeker?</span>
+    <h2>Laat Eline je persoonlijk begeleiden.</h2>
+    <p>Twijfel je over je huidtype of wil je meer uitleg bij je routine? Neem gerust contact op — je krijgt altijd een concreet antwoord.</p>
+    <div class="sk-btn-group" style="justify-content:center;">
+      <a href="https://skintense.be/contacteer-ons/" class="sk-btn-white">Contacteer Skintense</a>
+      <a href="https://skintense.be/skintense-academy/" class="sk-btn-outline-white" style="color:#fff;border-color:rgba(255,255,255,0.6);">Lees de Academy</a>
+    </div>
+  </div>
+</div>
+
+<!-- PAGE FOOTER NAV -->
+<div class="sk-page-footer">
+  <p>
+    <a href="https://skintense.be/shop/">Alle producten</a> ·
+    <a href="https://skintense.be/product-category/routines/">Routines</a> ·
+    <a href="https://skintense.be/merk/isov/">ISOV</a> ·
+    <a href="https://skintense.be/merk/corthe/">Corthe</a> ·
+    <a href="https://skintense.be/skintense-academy/">Skintense Academy</a> ·
+    <a href="https://skintense.be/contacteer-ons/">Contact</a>
+  </p>
+</div>
+
+</div><!-- /.sk -->
+
+<script>
+(function(){
+  var root = document.querySelector('.sk');
+  if (!root) return;
+
+  var questions = [
+    {
+      key: 'huidtype',
+      title: 'Wat is je huidtype?',
+      sub: 'Kies wat het meest herkenbaar voelt op een gewone dag.',
+      options: [
+        { v: 'droog',    label: 'Droog' },
+        { v: 'vet',      label: 'Vet' },
+        { v: 'gemengd',  label: 'Gemengd' },
+        { v: 'gevoelig', label: 'Gevoelig' },
+        { v: 'normaal',  label: 'Normaal' },
+        { v: 'onbekend', label: 'Ik weet het niet' }
+      ]
+    },
+    {
+      key: 'doel',
+      title: 'Wat is je grootste huiddoel?',
+      sub: 'Het ene ding waar je écht resultaat op wil zien.',
+      options: [
+        { v: 'acne',       label: 'Acne of puistjes' },
+        { v: 'pigment',    label: 'Pigment of vlekjes' },
+        { v: 'roodheid',   label: 'Roodheid of gevoeligheid' },
+        { v: 'antiaging',  label: 'Anti-aging / fijne lijntjes' },
+        { v: 'hydratatie', label: 'Hydratatie' },
+        { v: 'glow',       label: 'Glow / doffe huid' },
+        { v: 'porien',     label: 'Poriën / talg' }
+      ]
+    },
+    {
+      key: 'omvang',
+      title: 'Hoe uitgebreid mag je routine zijn?',
+      sub: 'Kies wat je realistisch kan volhouden.',
+      options: [
+        { v: 'basis',     label: 'Basisroutine' },
+        { v: 'compleet',  label: 'Complete routine' },
+        { v: 'minimal',   label: 'Zo weinig mogelijk stappen' },
+        { v: 'resultaat', label: 'Resultaatgericht werken' }
+      ]
+    },
+    {
+      key: 'ervaring',
+      title: 'Wat is je ervaring met skincare?',
+      sub: 'Zo bouwen we je routine in het juiste tempo op.',
+      options: [
+        { v: 'beginner',  label: 'Beginner' },
+        { v: 'gemiddeld', label: 'Ik gebruik al skincare' },
+        { v: 'gevorderd', label: 'Gevorderd' }
+      ]
+    },
+    {
+      key: 'moment',
+      title: 'Wanneer gebruik je vooral skincare?',
+      sub: '',
+      options: [
+        { v: 'ochtend', label: 'Ochtend' },
+        { v: 'avond',   label: 'Avond' },
+        { v: 'beide',   label: 'Beide' }
+      ]
+    },
+    {
+      key: 'gevoeligheden',
+      title: 'Zijn er gevoeligheden?',
+      sub: 'We passen het advies hierop aan.',
+      options: [
+        { v: 'parfum', label: 'Parfum vermijden' },
+        { v: 'rustig', label: 'Actieve ingrediënten rustig opbouwen' },
+        { v: 'geen',   label: 'Geen voorkeur' }
+      ]
+    },
+    {
+      key: 'budget',
+      title: 'Wat is je budgetvoorkeur?',
+      sub: 'We tonen je routines die binnen dit kader passen.',
+      options: [
+        { v: 'starter',      label: 'Starter' },
+        { v: 'gebalanceerd', label: 'Gebalanceerd' },
+        { v: 'premium',      label: 'Premium' }
+      ]
+    }
+  ];
+
+  var routines = {
+    starter_gevoelig: {
+      name: 'Starter routine voor gevoelige huid',
+      why: 'Een rustige, kalmerende opbouw met milde texturen. Ideaal om vertrouwen op te bouwen zonder de huid te overprikkelen.',
+      steps: [
+        { t: 'Milde reiniger', d: 'Parfumvrij, zonder agressieve sulfaten.' },
+        { t: 'Hydraterende toner', d: 'Herstelt het vochtgehalte zacht.' },
+        { t: 'Kalmerende moisturizer', d: 'Met centella- of panthenol-achtige ingrediënten.' },
+        { t: 'SPF (ochtend)', d: 'Lichte, niet-comedogene zonbescherming.' }
+      ],
+      cats: [
+        { l: 'Reinigers', h: 'https://skintense.be/product-category/huidverzorging/reinigers/' },
+        { l: 'Toners', h: 'https://skintense.be/product-category/huidverzorging/toners/' },
+        { l: 'Dag- & nachtcrème', h: 'https://skintense.be/product-category/huidverzorging/dag-nachtcreme/' },
+        { l: 'Zonbescherming', h: 'https://skintense.be/product-category/huidverzorging/zonbescherming/' }
+      ],
+      shopUrl: 'https://skintense.be/product/gevoelige-huid-routine/',
+      related: [
+        { l: 'Skincare voor gevoelige huid', h: '/skincare-gevoelige-huid/' },
+        { l: 'Roodheid en gevoeligheid', h: '/skincare-roodheid-gevoelige-huid/' },
+        { l: 'Lees meer in Skintense Academy', h: 'https://skintense.be/skintense-academy/' }
+      ]
+    },
+    acne: {
+      name: 'Acne routine',
+      why: 'Mild en geruststellend opgebouwd. Te agressief scrubben werkt vaak averechts — deze routine kalmeert en ondersteunt bij onzuiverheden.',
+      steps: [
+        { t: 'Zachte gel cleanser', d: 'Reinigt zonder de barrière te beschadigen.' },
+        { t: 'Lichte toner', d: 'Brengt rust en ondersteunt het vochtgehalte.' },
+        { t: 'Serum gericht op talg', d: 'Met niacinamide-achtige ingrediënten.' },
+        { t: 'Lichte moisturizer', d: 'Hydrateert zonder een vet gevoel.' },
+        { t: 'SPF (ochtend)', d: 'Helpt pigmentvlekjes na puistjes voorkomen.' }
+      ],
+      cats: [
+        { l: 'Reinigers voor onzuivere huid', h: 'https://skintense.be/product-category/huidverzorging/reinigers/' },
+        { l: 'Serums', h: 'https://skintense.be/product-category/huidverzorging/serums/' },
+        { l: 'Peelings & Exfolianten', h: 'https://skintense.be/product-category/huidverzorging/peelings-exfolianten/' },
+        { l: 'Zonbescherming', h: 'https://skintense.be/product-category/huidverzorging/zonbescherming/' }
+      ],
+      shopUrl: 'https://skintense.be/product/acne-routine/',
+      related: [
+        { l: 'Korean skincare bij acne', h: '/korean-skincare-acne/' },
+        { l: 'Skincare voor tieners', h: '/skincare-tieners/' },
+        { l: 'Skincare voor vette huid', h: '/skincare-vette-huid/' }
+      ]
+    },
+    hydratatie_droog: {
+      name: 'Hydratatie routine voor droge huid',
+      why: 'Diepe hydratatie en comfort als hoofddoel. Ideaal wanneer je huid trekkerig of dof aanvoelt.',
+      steps: [
+        { t: 'Crème reiniger', d: 'Zacht en voedend — geen schuimende formule.' },
+        { t: 'Hydraterende toner of essence', d: 'Bouwt een vochtreserve op.' },
+        { t: 'Hydraterend serum', d: 'Met hyaluronzuur-achtige ingrediënten.' },
+        { t: 'Rijke moisturizer', d: 'Sluit hydratatie en lipiden in.' },
+        { t: 'SPF (ochtend)', d: 'Hydraterende SPF voor extra comfort.' }
+      ],
+      cats: [
+        { l: 'Hydraterende serums', h: 'https://skintense.be/product-category/huidverzorging/serums/' },
+        { l: 'Rijke moisturizers', h: 'https://skintense.be/product-category/huidverzorging/dag-nachtcreme/' },
+        { l: 'Toners & Essences', h: 'https://skintense.be/product-category/huidverzorging/toners/' }
+      ],
+      shopUrl: 'https://skintense.be/product/droge-huid-routine/',
+      related: [
+        { l: 'Skincare voor droge huid', h: '/skincare-droge-huid/' },
+        { l: 'Winter skincare routine', h: '/winter-skincare-routine/' },
+        { l: 'Huidbarrière herstellen', h: '/skincare-droge-gedehydrateerde-huid/' }
+      ]
+    },
+    glow: {
+      name: 'Glow routine voor doffe huid',
+      why: 'Gericht op een frissere uitstraling via zachte exfoliatie, brightening en goede hydratatie.',
+      steps: [
+        { t: 'Reiniger', d: 'Verwijdert dode huidcellen en make-up grondig.' },
+        { t: 'Brightening toner', d: 'Frist het huidtinttje op.' },
+        { t: 'Vitamine C-achtig serum', d: 'Voor een egaler en lichter beeld.' },
+        { t: 'Lichte moisturizer', d: 'Houdt de glow zichtbaar.' },
+        { t: 'SPF (ochtend)', d: 'Onmisbaar bij brightening — beschermt je resultaat.' }
+      ],
+      cats: [
+        { l: 'Brightening serums', h: 'https://skintense.be/product-category/huidverzorging/serums/' },
+        { l: 'Toners', h: 'https://skintense.be/product-category/huidverzorging/toners/' },
+        { l: 'Zonbescherming', h: 'https://skintense.be/product-category/huidverzorging/zonbescherming/' }
+      ],
+      shopUrl: 'https://skintense.be/product/brightening-routine/',
+      related: [
+        { l: 'Skincare voor doffe huid', h: '/skincare-doffe-huid-glow/' },
+        { l: 'Pigmentvlekken aanpakken', h: '/skincare-pigmentvlekken/' },
+        { l: 'Lente skincare glow', h: '/lente-skincare-glow/' }
+      ]
+    },
+    antiaging: {
+      name: 'Anti-aging routine voor 30+',
+      why: 'Focus op huidkwaliteit, preventie en hydratatie. Geen overdreven beloftes, wél een consistente opbouw die zichtbaar is na weken.',
+      steps: [
+        { t: 'Zachte reiniger', d: 'Behoudt de huidbarrière.' },
+        { t: 'Toner of essence', d: 'Voor extra hydratatie en absorptie.' },
+        { t: 'Anti-aging serum', d: 'Met peptiden of antioxidanten.' },
+        { t: 'Voedende moisturizer', d: 'Voor comfort en stevigheid.' },
+        { t: 'SPF (ochtend)', d: 'De belangrijkste anti-aging stap die bestaat.' }
+      ],
+      cats: [
+        { l: 'Anti-aging serums', h: 'https://skintense.be/product-category/huidverzorging/serums/' },
+        { l: 'Boosters & Ampoules', h: 'https://skintense.be/product-category/huidverzorging/boosters-ampoules/' },
+        { l: 'Dag- & nachtcrème', h: 'https://skintense.be/product-category/huidverzorging/dag-nachtcreme/' }
+      ],
+      shopUrl: 'https://skintense.be/product/anti-aging-routine/',
+      related: [
+        { l: 'Anti-aging skincare routine', h: '/anti-aging-skincare-routine/' },
+        { l: 'Skincare voor 30+', h: '/skincare-30-plus/' },
+        { l: 'Pigmentvlekken', h: '/skincare-pigmentvlekken/' }
+      ]
+    },
+    barriere: {
+      name: 'Huidbarrière herstel routine',
+      why: 'Wanneer de huid reactief, rood of overprikkeld aanvoelt. Een korte, zachte routine om de huidbarrière opnieuw rust te geven.',
+      steps: [
+        { t: 'Milde reiniger', d: 'Geen parfum, geen scrub.' },
+        { t: 'Kalmerende essence', d: 'Voor rust en vocht.' },
+        { t: 'Barrière crème', d: 'Met ceramides of panthenol-achtigen.' },
+        { t: 'SPF (ochtend)', d: 'Bescherming is extra belangrijk tijdens herstel.' }
+      ],
+      cats: [
+        { l: 'Kalmerende maskers', h: 'https://skintense.be/product-category/huidverzorging/maskers/' },
+        { l: 'Dag- & nachtcrème', h: 'https://skintense.be/product-category/huidverzorging/dag-nachtcreme/' },
+        { l: 'Reinigers', h: 'https://skintense.be/product-category/huidverzorging/reinigers/' }
+      ],
+      shopUrl: 'https://skintense.be/product/huidbarriere-routine/',
+      related: [
+        { l: 'Roodheid en gevoeligheid', h: '/skincare-roodheid-gevoelige-huid/' },
+        { l: 'Droge en gedehydrateerde huid', h: '/skincare-droge-gedehydrateerde-huid/' },
+        { l: 'Herfst barrière herstel', h: '/herfst-skincare-barriere-herstel/' }
+      ]
+    },
+    olie_vet: {
+      name: 'Oliecontrole routine voor vette huid',
+      why: 'Lichte texturen, talgregulatie en toch voldoende hydratatie. Vette huid heeft ook vocht nodig.',
+      steps: [
+        { t: 'Schuimende reiniger', d: 'Zacht maar grondig.' },
+        { t: 'Balancerende toner', d: 'Verfijnt het huidbeeld.' },
+        { t: 'Niacinamide-achtig serum', d: 'Helpt talgproductie te ondersteunen.' },
+        { t: 'Lichte gel-moisturizer', d: 'Hydrateert zonder vet gevoel.' },
+        { t: 'Matterende SPF', d: 'Lichte finish, geen glans overdag.' }
+      ],
+      cats: [
+        { l: 'Reinigers', h: 'https://skintense.be/product-category/huidverzorging/reinigers/' },
+        { l: 'Serums', h: 'https://skintense.be/product-category/huidverzorging/serums/' },
+        { l: 'Lichte moisturizers', h: 'https://skintense.be/product-category/huidverzorging/dag-nachtcreme/' }
+      ],
+      shopUrl: 'https://skintense.be/product/acne-routine/',
+      related: [
+        { l: 'Skincare voor vette huid', h: '/skincare-vette-huid/' },
+        { l: 'Grove poriën aanpakken', h: '/skincare-grove-porien/' },
+        { l: 'Korean skincare bij acne', h: '/korean-skincare-acne/' }
+      ]
+    },
+    winter: {
+      name: 'Winter comfort routine',
+      why: 'Warmere binnenlucht en koude buiten vragen om extra hydratatie en bescherming van de huidbarrière.',
+      steps: [
+        { t: 'Crème reiniger', d: 'Behoudt de natuurlijke lipiden.' },
+        { t: 'Hydraterende essence', d: 'Bouwt een vochtreserve op.' },
+        { t: 'Voedend serum', d: 'Extra comfort in droge periodes.' },
+        { t: 'Rijke moisturizer', d: 'Beschermt tegen droge winterlucht.' },
+        { t: 'SPF (ochtend)', d: 'Ook in de winter essentieel.' }
+      ],
+      cats: [
+        { l: 'Rijke moisturizers', h: 'https://skintense.be/product-category/huidverzorging/dag-nachtcreme/' },
+        { l: 'Serums', h: 'https://skintense.be/product-category/huidverzorging/serums/' },
+        { l: 'Maskers', h: 'https://skintense.be/product-category/huidverzorging/maskers/' }
+      ],
+      shopUrl: 'https://skintense.be/product/droge-huid-routine/',
+      related: [
+        { l: 'Winter skincare routine', h: '/winter-skincare-routine/' },
+        { l: 'Skincare voor droge huid', h: '/skincare-droge-huid/' },
+        { l: 'Herfst barrière herstel', h: '/herfst-skincare-barriere-herstel/' }
+      ]
+    },
+    zomer: {
+      name: 'Zomer SPF routine',
+      why: 'Lichte texturen, extra reiniging na zon en zweet, en stevige bescherming. Voor een huid die fris blijft.',
+      steps: [
+        { t: 'Lichte reiniger', d: 'Verwijdert SPF en zweet \'s avonds grondig.' },
+        { t: 'Frisse toner', d: 'Verkoelend en balancerend.' },
+        { t: 'Hydraterend serum', d: 'Houdt de huid in balans bij warmte.' },
+        { t: 'Lichte moisturizer', d: 'Ideaal onder SPF.' },
+        { t: 'SPF (ochtend)', d: 'De meest belangrijke stap van het seizoen.' }
+      ],
+      cats: [
+        { l: 'Zonbescherming SPF', h: 'https://skintense.be/product-category/huidverzorging/zonbescherming/' },
+        { l: 'Reinigers', h: 'https://skintense.be/product-category/huidverzorging/reinigers/' },
+        { l: 'Lichte moisturizers', h: 'https://skintense.be/product-category/huidverzorging/dag-nachtcreme/' }
+      ],
+      shopUrl: 'https://skintense.be/product-category/routines/',
+      related: [
+        { l: 'Zomer skincare routine', h: '/zomer-skincare-routine/' },
+        { l: 'SPF kiezen', h: '/spf-koreaanse-skincare/' },
+        { l: 'Pigmentvlekken', h: '/skincare-pigmentvlekken/' }
+      ]
+    }
+  };
+
+  function pickRoutine(a) {
+    var scores = { starter_gevoelig:0, acne:0, hydratatie_droog:0, glow:0, antiaging:0, barriere:0, olie_vet:0, winter:0, zomer:0 };
+    switch (a.doel) {
+      case 'acne':       scores.acne += 5; scores.olie_vet += 2; break;
+      case 'pigment':    scores.glow += 3; scores.antiaging += 2; break;
+      case 'roodheid':   scores.starter_gevoelig += 4; scores.barriere += 4; break;
+      case 'antiaging':  scores.antiaging += 5; break;
+      case 'hydratatie': scores.hydratatie_droog += 5; scores.winter += 2; break;
+      case 'glow':       scores.glow += 5; break;
+      case 'porien':     scores.olie_vet += 5; break;
+    }
+    switch (a.huidtype) {
+      case 'droog':    scores.hydratatie_droog += 3; scores.winter += 2; break;
+      case 'vet':      scores.olie_vet += 3; scores.acne += 1; break;
+      case 'gemengd':  scores.olie_vet += 1; scores.glow += 1; break;
+      case 'gevoelig': scores.starter_gevoelig += 3; scores.barriere += 2; break;
+      case 'normaal':  scores.glow += 1; scores.antiaging += 1; break;
+      case 'onbekend': scores.starter_gevoelig += 2; break;
+    }
+    if (a.gevoeligheden === 'parfum' || a.gevoeligheden === 'rustig') {
+      scores.starter_gevoelig += 2; scores.barriere += 1;
+    }
+    if (a.ervaring === 'beginner' || a.omvang === 'basis' || a.omvang === 'minimal') {
+      scores.starter_gevoelig += 1;
+    }
+    if (a.ervaring === 'gevorderd' && a.omvang === 'resultaat') {
+      scores.antiaging += 1; scores.glow += 1;
+    }
+    var best = null, bestScore = -1;
+    Object.keys(scores).forEach(function(k){ if (scores[k] > bestScore) { bestScore = scores[k]; best = k; } });
+    return { key: best || 'starter_gevoelig', score: bestScore };
+  }
+
+  var answers = {}, current = 0;
+  var form = root.querySelector('#sk-quiz-form');
+  var progressFill = root.querySelector('#sk-progress-fill');
+  var progressLabel = root.querySelector('#sk-progress-label');
+  var btnNext = root.querySelector('#sk-next');
+  var btnBack = root.querySelector('#sk-back');
+  var quizCard = root.querySelector('#sk-quiz-card');
+  var resultEl = root.querySelector('#sk-result');
+
+  questions.forEach(function(q, i) {
+    var step = document.createElement('div');
+    step.className = 'sk-quiz-step' + (i === 0 ? ' is-active' : '');
+    step.setAttribute('data-step', String(i));
+    step.innerHTML = '<h2 class="sk-quiz-q">' + q.title + '</h2>' +
+      (q.sub ? '<p class="sk-quiz-sub">' + q.sub + '</p>' : '') +
+      '<div class="sk-quiz-options" role="radiogroup"></div>';
+    var opts = step.querySelector('.sk-quiz-options');
+    q.options.forEach(function(o) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'sk-quiz-option';
+      b.setAttribute('data-key', q.key); b.setAttribute('data-value', o.v);
+      b.setAttribute('role', 'radio'); b.setAttribute('aria-checked', 'false');
+      b.textContent = o.label;
+      opts.appendChild(b);
+    });
+    form.appendChild(step);
+  });
+
+  function updateProgress() {
+    var pct = (current / questions.length) * 100;
+    progressFill.style.width = pct + '%';
+    progressLabel.textContent = 'Vraag ' + (current + 1) + ' van ' + questions.length;
+    btnBack.style.visibility = current === 0 ? 'hidden' : 'visible';
+    btnNext.textContent = current === questions.length - 1 ? 'Toon mijn routine →' : 'Volgende →';
+    btnNext.disabled = !answers[questions[current].key];
+  }
+
+  function showStep(i) {
+    form.querySelectorAll('.sk-quiz-step').forEach(function(s) { s.classList.remove('is-active'); });
+    form.querySelectorAll('.sk-quiz-step')[i].classList.add('is-active');
+    current = i; updateProgress();
+  }
+
+  form.addEventListener('click', function(e) {
+    var btn = e.target.closest('.sk-quiz-option');
+    if (!btn) return;
+    var key = btn.getAttribute('data-key');
+    answers[key] = btn.getAttribute('data-value');
+    btn.parentNode.querySelectorAll('.sk-quiz-option').forEach(function(s) {
+      s.classList.remove('is-selected'); s.setAttribute('aria-checked', 'false');
+    });
+    btn.classList.add('is-selected'); btn.setAttribute('aria-checked', 'true');
+    btnNext.disabled = false;
+  });
+
+  btnNext.addEventListener('click', function() {
+    if (btnNext.disabled) return;
+    if (current < questions.length - 1) showStep(current + 1);
+    else finish();
+  });
+
+  btnBack.addEventListener('click', function() { if (current > 0) showStep(current - 1); });
+
+  function finish() {
+    var match = pickRoutine(answers);
+    var r = routines[match.key];
+
+    root.querySelector('#sk-routine-name').textContent = r.name;
+    root.querySelector('#sk-routine-why').textContent = r.why;
+
+    var stepsEl = root.querySelector('#sk-routine-steps');
+    stepsEl.innerHTML = '';
+    r.steps.forEach(function(s) {
+      var li = document.createElement('li');
+      li.innerHTML = '<div><b>' + s.t + '</b><span>' + s.d + '</span></div>';
+      stepsEl.appendChild(li);
+    });
+
+    var catsEl = root.querySelector('#sk-routine-cats');
+    catsEl.innerHTML = '';
+    r.cats.forEach(function(c) {
+      var li = document.createElement('li');
+      li.innerHTML = '<a href="' + c.h + '">' + c.l + '</a>';
+      catsEl.appendChild(li);
+    });
+
+    var relEl = root.querySelector('#sk-related-links');
+    relEl.innerHTML = '';
+    r.related.forEach(function(c) {
+      var li = document.createElement('li');
+      li.innerHTML = '<a href="' + c.h + '">' + c.l + '</a>';
+      relEl.appendChild(li);
+    });
+
+    var shopBtn = root.querySelector('#sk-cta-shop');
+    if (shopBtn) shopBtn.href = r.shopUrl || 'https://skintense.be/product-category/routines/';
+
+    if (match.score < 4) {
+      root.querySelector('#sk-result-eyebrow').textContent = 'Beste match';
+      root.querySelector('#sk-match-label').textContent = 'Beste match op basis van je antwoorden';
+      root.querySelector('#sk-result-intro').textContent = 'Je antwoorden passen bij meerdere routines. Dit is de beste match — twijfel je? Vraag gerust persoonlijk advies.';
+    }
+
+    quizCard.style.display = 'none';
+    resultEl.classList.add('is-active');
+    try { resultEl.setAttribute('data-event', 'routine_quiz_complete'); resultEl.setAttribute('data-routine', match.key); } catch(e){}
+
+    setTimeout(function() {
+      var top = resultEl.getBoundingClientRect().top + window.pageYOffset - 20;
+      window.scrollTo({ top: top, behavior: 'smooth' });
+    }, 60);
+  }
+
+  root.querySelector('#sk-restart').addEventListener('click', function() {
+    answers = {}; current = 0;
+    form.querySelectorAll('.sk-quiz-option').forEach(function(s) {
+      s.classList.remove('is-selected'); s.setAttribute('aria-checked', 'false');
+    });
+    resultEl.classList.remove('is-active');
+    quizCard.style.display = '';
+    root.querySelector('#sk-result-eyebrow').textContent = 'Jouw match';
+    root.querySelector('#sk-match-label').textContent = 'Aanbevolen routine';
+    root.querySelector('#sk-result-intro').textContent = 'Op basis van je antwoorden raden we de onderstaande routine aan. Je kan ze meteen shoppen of vrijblijvend advies vragen.';
+    showStep(0);
+    var top = quizCard.getBoundingClientRect().top + window.pageYOffset - 20;
+    window.scrollTo({ top: top, behavior: 'smooth' });
+  });
+
+  updateProgress();
+})();
+</script>
+
+</body>
+</html>

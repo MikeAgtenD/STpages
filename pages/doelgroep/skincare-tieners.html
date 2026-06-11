@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skincare voor tieners – Zo begin je eenvoudig | Skintense</title>
+  <meta name="description" content="Skincare voor tieners hoeft niet ingewikkeld te zijn. 3 stappen, milde producten en je huid is gelukkig. Ontdek de starter-aanpak van Skintense.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    @font-face {
+      font-family: 'Luxia Display';
+      font-weight: 400; font-display: swap;
+      src: url('https://skintense.be/wp-content/uploads/2025/11/luxia-display.woff2') format('woff2'),
+           url('https://skintense.be/wp-content/uploads/2025/11/luxia-display.woff') format('woff');
+    }
+    .sk {
+      --sk-green: #4CAF7C; --sk-green-hover: #48A675; --sk-green-dark: #39B54A;
+      --sk-green-forest: #237A4D; --sk-black: #000000; --sk-body: #555555;
+      --sk-muted: #7B7B7B; --sk-border: #E9E9E9; --sk-bg-light: #F5F5F5;
+      --sk-bg-lighter: #FAFAFA; --sk-bg-mint: #EEF8F3; --sk-white: #FFFFFF;
+      --sk-font-heading: 'Luxia Display', Georgia, serif;
+      --sk-font-body: 'Poppins', -apple-system, sans-serif;
+      --sk-shadow-card: 0 2px 12px rgba(0,0,0,0.08);
+      --sk-shadow-hover: 0 6px 24px rgba(0,0,0,0.14);
+      font-family: var(--sk-font-body); font-size: 16px; line-height: 1.7;
+      color: var(--sk-body); -webkit-font-smoothing: antialiased;
+    }
+    .sk *, .sk *::before, .sk *::after { box-sizing: border-box; }
+    .sk h1, .sk h2, .sk h3, .sk h4 {
+      font-family: var(--sk-font-heading); font-weight: 400;
+      color: var(--sk-black); margin-top: 0;
+    }
+    .sk h1 { font-size: clamp(32px, 4.5vw, 52px); line-height: 1.12; margin-bottom: 16px; }
+    .sk h2 { font-size: clamp(26px, 3.2vw, 38px); line-height: 1.18; margin-bottom: 14px; }
+    .sk h3 { font-size: clamp(18px, 2vw, 22px); line-height: 1.35; color: var(--sk-green); margin-bottom: 8px; }
+    .sk p { margin-top: 0; margin-bottom: 14px; }
+    .sk a { color: var(--sk-green); text-decoration: none; }
+    .sk a:hover { color: var(--sk-green-dark); }
+    .sk-container { max-width: 1200px; margin: 0 auto; padding: 0 24px; width: 100%; }
+    .sk-container--narrow { max-width: 820px; }
+    .sk-section { padding: 64px 0; }
+    .sk-section--sm { padding: 40px 0; }
+    .sk-section--gray { background: var(--sk-bg-light); }
+    .sk-section--mint { background: var(--sk-bg-mint); }
+    .sk-section--white { background: var(--sk-white); }
+    .sk-eyebrow { font-size: 12px; font-weight: 500; text-transform: uppercase; letter-spacing: 2px; color: var(--sk-green); display: block; margin-bottom: 10px; }
+    .sk-eyebrow--white { color: rgba(255,255,255,0.85); }
+    .sk-btn, .sk-btn-outline, .sk-btn-white, .sk-btn-ghost {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      font-family: var(--sk-font-body); font-size: 15px; font-weight: 500;
+      height: 48px; padding: 0 28px; border-radius: 3px; cursor: pointer;
+      text-decoration: none; transition: all 0.3s ease;
+      border: 1.5px solid transparent; white-space: nowrap; line-height: 1;
+    }
+    .sk-btn { background: var(--sk-green); color: #fff; border-color: var(--sk-green); }
+    .sk-btn:hover { background: var(--sk-green-hover); color: #fff; }
+    .sk-btn-outline { background: transparent; color: var(--sk-green); border-color: var(--sk-green); }
+    .sk-btn-outline:hover { background: var(--sk-green); color: #fff; }
+    .sk-btn-white { background: #fff; color: var(--sk-green); border-color: #fff; }
+    .sk-btn-ghost { background: transparent; color: var(--sk-muted); border-color: var(--sk-border); }
+    .sk-btn-group { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+    .sk-grid { display: grid; gap: 24px; }
+    .sk-grid--2 { grid-template-columns: repeat(2, 1fr); }
+    .sk-grid--3 { grid-template-columns: repeat(3, 1fr); }
+    .sk-grid--4 { grid-template-columns: repeat(4, 1fr); }
+    .sk-product-card { background: #fff; border: 1px solid var(--sk-border); border-radius: 5px; overflow: hidden; transition: box-shadow 0.3s, transform 0.3s; display: flex; flex-direction: column; }
+    .sk-product-card:hover { box-shadow: var(--sk-shadow-hover); transform: translateY(-2px); }
+    .sk-product-card__image { aspect-ratio: 1/1; overflow: hidden; background: var(--sk-bg-light); }
+    .sk-product-card__image img { width: 100%; height: 100%; object-fit: cover; }
+    .sk-product-card__body { padding: 16px 16px 10px; flex: 1; }
+    .sk-product-card__brand { font-size: 11px; font-weight: 500; text-transform: uppercase; letter-spacing: 1px; color: var(--sk-muted); display: block; }
+    .sk-product-card__name { font-size: 14px; font-weight: 500; color: var(--sk-black); margin: 4px 0 8px; display: block; }
+    .sk-product-card__name a { color: inherit; }
+    .sk-product-card__name a:hover { color: var(--sk-green); }
+    .sk-product-card__price .current { font-size: 14px; font-weight: 700; color: var(--sk-green); }
+    .sk-product-card__footer { padding: 0 16px 16px; }
+    .sk-product-card__footer .sk-btn { width: 100%; }
+    .sk-info-box { background: var(--sk-bg-mint); border-left: 4px solid var(--sk-green); border-radius: 0 3px 3px 0; padding: 16px 20px; margin: 24px 0; }
+    .sk-info-box p { margin: 0; font-size: 14px; color: var(--sk-black); }
+    .sk-info-box strong { color: var(--sk-green); }
+    .sk-cta-strip { background: var(--sk-green); padding: 56px 24px; text-align: center; }
+    .sk-cta-strip__inner { max-width: 680px; margin: 0 auto; }
+    .sk-cta-strip h2 { color: #fff; margin-bottom: 10px; }
+    .sk-cta-strip p { color: rgba(255,255,255,0.88); font-size: 17px; margin-bottom: 28px; }
+    .sk-page-footer { background: var(--sk-bg-light); border-top: 1px solid var(--sk-border); padding: 18px 24px; text-align: center; }
+    .sk-page-footer p { font-size: 13px; color: var(--sk-muted); margin: 0; }
+    .sk-page-footer a { color: var(--sk-green); text-decoration: underline; }
+
+    /* Page-specific */
+    .sk-hero-teen {
+      background: linear-gradient(135deg, #EEF8F3 0%, #F5FAF7 50%, #FFFFFF 100%);
+      padding: 80px 0 64px;
+    }
+    .sk-hero-teen__inner { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+    .sk-hero-teen__badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--sk-white); border: 1px solid var(--sk-border);
+      border-radius: 24px; padding: 6px 14px; font-size: 13px;
+      color: var(--sk-body); margin-bottom: 24px;
+    }
+    .sk-hero-teen__badge span { width: 8px; height: 8px; background: var(--sk-green); border-radius: 50%; display: inline-block; }
+    .sk-hero-teen__visual { position: relative; }
+    .sk-hero-teen__blob {
+      width: 100%; aspect-ratio: 1/1; max-width: 400px; margin: 0 auto;
+      background: linear-gradient(135deg, var(--sk-bg-mint) 0%, #D4EFE1 100%);
+      border-radius: 50% 40% 60% 30% / 40% 60% 30% 50%;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .sk-hero-teen__blob-emoji { font-size: 80px; }
+    .sk-steps { display: grid; gap: 0; }
+    .sk-step { display: flex; gap: 20px; padding: 24px 0; border-bottom: 1px solid var(--sk-border); }
+    .sk-step:last-child { border-bottom: none; }
+    .sk-step__number {
+      width: 44px; height: 44px; flex-shrink: 0;
+      background: var(--sk-green); color: #fff;
+      border-radius: 50%; display: flex; align-items: center; justify-content: center;
+      font-family: var(--sk-font-heading); font-size: 20px; font-weight: 400;
+    }
+    .sk-step__content { flex: 1; }
+    .sk-step__title { font-family: var(--sk-font-heading); font-size: 18px; color: var(--sk-black); margin-bottom: 4px; }
+    .sk-step__desc { font-size: 14px; color: var(--sk-body); margin: 0; }
+    .sk-changes-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .sk-change-card {
+      background: var(--sk-white); border: 1px solid var(--sk-border);
+      border-radius: 5px; padding: 24px 20px; text-align: center;
+    }
+    .sk-change-card__icon { font-size: 32px; margin-bottom: 12px; }
+    .sk-change-card__title { font-family: var(--sk-font-heading); font-size: 17px; color: var(--sk-black); margin-bottom: 6px; }
+    .sk-change-card__desc { font-size: 13px; color: var(--sk-body); margin: 0; }
+    .sk-nav-links { display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; padding: 20px 0; }
+    .sk-nav-links a { font-size: 14px; color: var(--sk-green); text-decoration: underline; }
+
+    @media (max-width: 1024px) { .sk-grid--4 { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 768px) {
+      .sk h1 { font-size: 32px; } .sk h2 { font-size: 26px; }
+      .sk-grid--2, .sk-grid--3, .sk-grid--4 { grid-template-columns: 1fr; }
+      .sk-section { padding: 40px 0; }
+      .sk-btn-group { flex-direction: column; align-items: stretch; }
+      .sk-hero-teen__inner { grid-template-columns: 1fr; }
+      .sk-hero-teen__visual { order: -1; }
+      .sk-hero-teen__blob { max-width: 240px; }
+      .sk-changes-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+<div class="sk">
+
+  <!-- HERO -->
+  <section class="sk-hero-teen">
+    <div class="sk-container">
+      <div class="sk-hero-teen__inner">
+        <div>
+          <div class="sk-hero-teen__badge">
+            <span></span> Voor tieners van 13 tot 19 jaar
+          </div>
+          <span class="sk-eyebrow">Skincare voor tieners</span>
+          <h1>Gewoon beginnen<br>is al de helft.</h1>
+          <p style="font-size:18px; color:var(--sk-body); margin-bottom:28px;">
+            Skincare hoeft niet ingewikkeld te zijn op je leeftijd. Drie stappen, milde producten, en je huid voelt zich al een stuk beter. Beloofd.
+          </p>
+          <div class="sk-btn-group">
+            <a href="https://skintense.be/product/dagelijkse-basisroutine/" class="sk-btn">Ontdek de starterroutine</a>
+            <a href="https://skintense.be/routine-samensteller/" class="sk-btn-outline">Doe de routine quiz</a>
+          </div>
+        </div>
+        <div class="sk-hero-teen__visual">
+          <div class="sk-hero-teen__blob">
+            <span class="sk-hero-teen__blob-emoji">🌿</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WAT VERANDERT IN JE HUID -->
+  <section class="sk-section sk-section--white">
+    <div class="sk-container">
+      <div class="sk-container--narrow" style="margin:0 auto;">
+        <span class="sk-eyebrow">Jouw huid begrijpen</span>
+        <h2>Wat verandert er in je huid als tiener?</h2>
+        <p>In de puberteit gaan je hormonen op en neer — en je huid merkt dat. Dat is volkomen normaal. Weten wat er precies gebeurt, helpt je om beter voor je huid te zorgen.</p>
+      </div>
+      <div class="sk-changes-grid" style="margin-top:32px;">
+        <div class="sk-change-card">
+          <div class="sk-change-card__icon">💧</div>
+          <div class="sk-change-card__title">Meer talg</div>
+          <p class="sk-change-card__desc">Hormonen zorgen voor meer talgproductie. Je huid kan daardoor vetter aanvoelen, zeker in de T-zone (neus, voorhoofd, kin).</p>
+        </div>
+        <div class="sk-change-card">
+          <div class="sk-change-card__icon">⚡</div>
+          <div class="sk-change-card__title">Poriën die zichtbaarder worden</div>
+          <p class="sk-change-card__desc">Vergrote poriën kunnen verstopt raken, wat mee-eters of puistjes veroorzaakt. Mild reinigen helpt dit te verminderen.</p>
+        </div>
+        <div class="sk-change-card">
+          <div class="sk-change-card__icon">🛡️</div>
+          <div class="sk-change-card__title">Gevoeliger voor prikkels</div>
+          <p class="sk-change-card__desc">Puberale huid reageert sneller op verkeerde producten. Kies daarom voor milde, huidvriendelijke formules zonder agressieve ingrediënten.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 STAPPEN STARTERKIT -->
+  <section class="sk-section sk-section--mint">
+    <div class="sk-container">
+      <div class="sk-container--narrow" style="margin:0 auto;">
+        <span class="sk-eyebrow">De starteraanpak</span>
+        <h2>Drie stappen. Meer heb je niet nodig.</h2>
+        <p>Geen tien-stappen Koreaanse routine, geen dure serums. Gewoon drie basisstappen die écht werken voor een tienerhuid.</p>
+
+        <div class="sk-info-box">
+          <p><strong>Eline zegt:</strong> "Je hebt als tiener écht niet veel nodig. Een zachte reiniger, wat hydratatie en zonnebescherming overdag — meer is dat niet. Geef je huid even de tijd om te wennen en wissel niet elke week van producten."</p>
+        </div>
+
+        <div class="sk-steps">
+          <div class="sk-step">
+            <div class="sk-step__number">1</div>
+            <div class="sk-step__content">
+              <div class="sk-step__title">Mild reinigen — 's ochtends en 's avonds</div>
+              <p class="sk-step__desc">Was je gezicht met een zachte reiniger, nooit met zeep. Overdreven reinigen beschadigt je huidbarrière en maakt het juist erger. Eén keer 's ochtends en één keer 's avonds is genoeg.</p>
+            </div>
+          </div>
+          <div class="sk-step">
+            <div class="sk-step__number">2</div>
+            <div class="sk-step__content">
+              <div class="sk-step__title">Hydrateren — ook bij vette huid</div>
+              <p class="sk-step__desc">Zelfs een vette huid heeft vocht nodig. Kies een lichte, niet-comedogene moisturizer. Uitgedroogde huid gaat net méér talg aanmaken als compensatie.</p>
+            </div>
+          </div>
+          <div class="sk-step">
+            <div class="sk-step__number">3</div>
+            <div class="sk-step__content">
+              <div class="sk-step__title">SPF overdag — ook in de winter</div>
+              <p class="sk-step__desc">Zonnebescherming is de beste anti-aging die bestaat. Gebruik elke ochtend een lichte SPF 30 of 50, ook als het bewolkt is. Je toekomstige zelf zal je dankbaar zijn.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTEN -->
+  <section class="sk-section sk-section--white">
+    <div class="sk-container">
+      <span class="sk-eyebrow">Aangeraden voor tieners</span>
+      <h2>Milde producten die passen bij jouw huid</h2>
+      <p style="max-width:560px; margin-bottom:32px;">Geselecteerd door Eline: zachte formules zonder agressieve ingrediënten, geschikt voor jonge en gevoelige huid.</p>
+      <div class="sk-grid sk-grid--4">
+        <div class="sk-product-card">
+          <div class="sk-product-card__image">
+            <img src="https://skintense.be/wp-content/uploads/2026/06/Mask-Group-28.webp" alt="ISOV Low pH Foam Cleanser" loading="lazy">
+          </div>
+          <div class="sk-product-card__body">
+            <span class="sk-product-card__brand">ISOV</span>
+            <span class="sk-product-card__name"><a href="https://skintense.be/product/low-ph-foam-cleanser/">Low pH Foam Cleanser</a></span>
+            <div class="sk-product-card__price"><span class="current">Bekijk prijs</span></div>
+          </div>
+          <div class="sk-product-card__footer">
+            <a href="https://skintense.be/product/low-ph-foam-cleanser/" class="sk-btn">Bekijken</a>
+          </div>
+        </div>
+        <div class="sk-product-card">
+          <div class="sk-product-card__image">
+            <img src="https://skintense.be/wp-content/uploads/2026/06/Mask-Group-34.webp" alt="ISOV Complex AC Bubble Cleanser" loading="lazy">
+          </div>
+          <div class="sk-product-card__body">
+            <span class="sk-product-card__brand">ISOV</span>
+            <span class="sk-product-card__name"><a href="https://skintense.be/product/complex-ac-bubble-cleanser/">Complex AC Bubble Cleanser</a></span>
+            <div class="sk-product-card__price"><span class="current">€51,99</span></div>
+          </div>
+          <div class="sk-product-card__footer">
+            <a href="https://skintense.be/product/complex-ac-bubble-cleanser/" class="sk-btn">Bekijken</a>
+          </div>
+        </div>
+        <div class="sk-product-card">
+          <div class="sk-product-card__image">
+            <img src="https://skintense.be/wp-content/uploads/2026/06/Mask-Group-36.webp" alt="ISOV Creamy Wash" loading="lazy">
+          </div>
+          <div class="sk-product-card__body">
+            <span class="sk-product-card__brand">ISOV</span>
+            <span class="sk-product-card__name"><a href="https://skintense.be/product/creamy-wash/">Creamy Wash</a></span>
+            <div class="sk-product-card__price"><span class="current">Bekijk prijs</span></div>
+          </div>
+          <div class="sk-product-card__footer">
+            <a href="https://skintense.be/product/creamy-wash/" class="sk-btn">Bekijken</a>
+          </div>
+        </div>
+        <div class="sk-product-card">
+          <div class="sk-product-card__image">
+            <img src="https://skintense.be/wp-content/uploads/2026/06/Mask-Group-30.webp" alt="Corthe Dermo Pure Cleansing Foam" loading="lazy">
+          </div>
+          <div class="sk-product-card__body">
+            <span class="sk-product-card__brand">Corthe</span>
+            <span class="sk-product-card__name"><a href="https://skintense.be/product/dermo-pure-cleansing-foam/">Dermo Pure Cleansing Foam</a></span>
+            <div class="sk-product-card__price"><span class="current">€26,99</span></div>
+          </div>
+          <div class="sk-product-card__footer">
+            <a href="https://skintense.be/product/dermo-pure-cleansing-foam/" class="sk-btn">Bekijken</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA STRIP -->
+  <div class="sk-cta-strip">
+    <div class="sk-cta-strip__inner">
+      <h2>Klaar om te beginnen?</h2>
+      <p>De dagelijkse basisroutine van Skintense is perfect voor beginners. Eenvoudig, mild en effectief — ook voor jonge huid.</p>
+      <a href="https://skintense.be/product/dagelijkse-basisroutine/" class="sk-btn-white">Bekijk de basisroutine</a>
+    </div>
+  </div>
+
+  <!-- FOOTER NAV -->
+  <div class="sk-page-footer">
+    <p>
+      Meer lezen:
+      <a href="/pages/doelgroep/skincare-tieners-acne.html">Tieners met acne</a> ·
+      <a href="https://skintense.be/product-category/huidverzorging/reinigers/">Alle reinigers</a> ·
+      <a href="https://skintense.be/routine-samensteller/">Routinesamensteller</a> ·
+      <a href="https://skintense.be/contacteer-ons/">Stel een vraag aan Eline</a>
+    </p>
+  </div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,1839 @@
+[
+  {
+    "id": 6169,
+    "name": "Complex AC Bubble Cleanser",
+    "brand": "ISOV",
+    "slug": "complex-ac-bubble-cleanser",
+    "url": "https://skintense.be/product/complex-ac-bubble-cleanser/",
+    "categories": [
+      "reinigers",
+      "acne"
+    ],
+    "price_known": "51.99",
+    "rating": "4.79",
+    "reviews": 14,
+    "best_for": [
+      "vette huid",
+      "acne-gevoelige huid",
+      "gecombineerde huid"
+    ],
+    "key_ingredients": [
+      "oxygenating bubble formula",
+      "salicylic acid complex"
+    ],
+    "used_in_routines": [
+      "acne-routine"
+    ],
+    "blog_mentions": [
+      "3-Stappen Avondroutine voor Acne-Gevoelige Huid",
+      "Complex AC Bubble Cleanser: Reinigen met Zuurstof"
+    ],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/complex-ac-bubble-cleanser-406x406.jpg",
+    "image_url": "https://skintense.be/wp-content/uploads/2025/11/complexacbubblecleanser_1024x1024@2x.jpg-406x406.webp"
+  },
+  {
+    "id": null,
+    "name": "Low pH Foam Cleanser",
+    "brand": "ISOV",
+    "slug": "low-ph-foam-cleanser",
+    "url": "https://skintense.be/product/low-ph-foam-cleanser/",
+    "categories": [
+      "reinigers"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "alle huidtypen",
+      "dagelijks gebruik"
+    ],
+    "key_ingredients": [
+      "low pH formula",
+      "gentle surfactants"
+    ],
+    "used_in_routines": [
+      "korean-skincare-routine",
+      "dagelijkse-basisroutine"
+    ],
+    "blog_mentions": [
+      "Low pH Cleanser: Waarom Is de pH van Je Reiniger Belangrijk?",
+      "Dagroutine voor Vette en Gecombineerde Huid"
+    ],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/low-ph-foam-cleanser-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Cleansing Oil",
+    "brand": "ISOV",
+    "slug": "cleansing-oil",
+    "url": "https://skintense.be/product/cleansing-oil/",
+    "categories": [
+      "reinigers"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "alle huidtypen",
+      "make-up verwijdering",
+      "SPF verwijdering"
+    ],
+    "key_ingredients": [
+      "plant oils",
+      "emulsifying cleansing agents"
+    ],
+    "used_in_routines": [
+      "korean-skincare-routine"
+    ],
+    "blog_mentions": [
+      "Double Cleansing: De Juiste Methode"
+    ],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/cleansing-oil-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Creamy Wash",
+    "brand": "ISOV",
+    "slug": "creamy-wash",
+    "url": "https://skintense.be/product/creamy-wash/",
+    "categories": [
+      "reinigers"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "droge huid",
+      "normale huid"
+    ],
+    "key_ingredients": [
+      "cream-based cleansing"
+    ],
+    "used_in_routines": [],
+    "blog_mentions": [],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/creamy-wash-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "AC Foam Cleanser",
+    "brand": "ISOV",
+    "slug": "ac-foam-cleanser",
+    "url": "https://skintense.be/product/ac-foam-cleanser/",
+    "categories": [
+      "reinigers",
+      "acne"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "acne-gevoelige huid",
+      "vette huid"
+    ],
+    "key_ingredients": [
+      "anti-acne formula"
+    ],
+    "used_in_routines": [],
+    "blog_mentions": [],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/ac-foam-cleanser-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Enzyme Powder Wash",
+    "brand": "ISOV",
+    "slug": "enzyme-powder-wash",
+    "url": "https://skintense.be/product/enzyme-powder-wash/",
+    "categories": [
+      "reinigers",
+      "peelings-exfolianten"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "alle huidtypen",
+      "zachte exfoliatie"
+    ],
+    "key_ingredients": [
+      "papain",
+      "bromelain"
+    ],
+    "used_in_routines": [],
+    "blog_mentions": [],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/enzyme-powder-wash-406x406.jpg"
+  },
+  {
+    "id": 5896,
+    "name": "Azulene Care Mist",
+    "brand": "ISOV",
+    "slug": "azulene-care-mist",
+    "url": "https://skintense.be/product/azulene-care-mist/",
+    "categories": [
+      "toners",
+      "gevoelige-huid"
+    ],
+    "price_known": "59.99",
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "gevoelige huid",
+      "reactieve huid",
+      "rode huid",
+      "geïrriteerde huid"
+    ],
+    "key_ingredients": [
+      "azulene",
+      "chamomile extract",
+      "calming botanicals"
+    ],
+    "used_in_routines": [
+      "gevoelige-huid-routine",
+      "kalmerende-routine"
+    ],
+    "blog_mentions": [
+      "Azulene Care Mist: Het Kalmerend Wonder voor Gevoelige Huid",
+      "Routine voor een Gevoelige en Reactieve Huid"
+    ],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/azulene-care-mist-406x406.jpg",
+    "notes": "Hero product for sensitive skin — one of the most cross-referenced products on the site",
+    "image_url": "https://skintense.be/wp-content/uploads/2026/02/BG_Azulene-Care-Mist-120ml-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Hydrating Toner",
+    "brand": "ISOV",
+    "slug": "hydrating-toner",
+    "url": "https://skintense.be/product/hydrating-toner/",
+    "categories": [
+      "toners"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "droge huid",
+      "normale huid",
+      "hydratatie"
+    ],
+    "key_ingredients": [
+      "humectants",
+      "hyaluronic acid"
+    ],
+    "used_in_routines": [
+      "droge-huid-routine",
+      "huidbarriere-routine"
+    ],
+    "blog_mentions": [
+      "Toner: Waarvoor Gebruik Je Het en Hoe?"
+    ],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/hydrating-toner-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Balancing Toner",
+    "brand": "ISOV",
+    "slug": "balancing-toner",
+    "url": "https://skintense.be/product/balancing-toner/",
+    "categories": [
+      "toners"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "vette huid",
+      "gecombineerde huid"
+    ],
+    "key_ingredients": [
+      "pore-refining actives",
+      "sebum-balancing"
+    ],
+    "used_in_routines": [
+      "gecombineerde-huid-routine"
+    ],
+    "blog_mentions": [],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/balancing-toner-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Exfoliating Toner",
+    "brand": "ISOV",
+    "slug": "exfoliating-toner",
+    "url": "https://skintense.be/product/exfoliating-toner/",
+    "categories": [
+      "toners",
+      "peelings-exfolianten"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "vette huid",
+      "zachte exfoliatie"
+    ],
+    "key_ingredients": [
+      "AHA/BHA blend"
+    ],
+    "used_in_routines": [],
+    "blog_mentions": [
+      "Hydraterende Toner vs Exfoliërende Toner: Wat Kies Je?"
+    ],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/exfoliating-toner-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Vitamin C Serum",
+    "brand": "ISOV",
+    "slug": "vitamin-c-serum",
+    "url": "https://skintense.be/product/vitamin-c-serum/",
+    "categories": [
+      "serums",
+      "brightening"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "hyperpigmentatie",
+      "vlekjes",
+      "verouderende huid",
+      "dofheid"
+    ],
+    "key_ingredients": [
+      "ascorbic acid (Vitamin C)",
+      "antioxidants"
+    ],
+    "used_in_routines": [
+      "anti-aging-routine",
+      "brightening-routine"
+    ],
+    "blog_mentions": [
+      "Vitamine C Serum: Hoe Gebruik Je Het Correct?"
+    ],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/vitamin-c-serum-406x406.jpg",
+    "notes": "Use in morning routine only; always followed by SPF"
+  },
+  {
+    "id": null,
+    "name": "Hyaluronic Acid Serum",
+    "brand": "ISOV",
+    "slug": "hyaluronic-acid-serum",
+    "url": "https://skintense.be/product/hyaluronic-acid-serum/",
+    "categories": [
+      "serums"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "droge huid",
+      "alle huidtypen",
+      "hydratatie"
+    ],
+    "key_ingredients": [
+      "hyaluronic acid (multi-molecular weight)"
+    ],
+    "used_in_routines": [
+      "droge-huid-routine",
+      "hydratatie-routine"
+    ],
+    "blog_mentions": [
+      "Hyaluronzuur: De Sleutel tot Gehydrateerde Huid"
+    ],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/hyaluronic-acid-serum-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Niacinamide Serum",
+    "brand": "ISOV",
+    "slug": "niacinamide-serum",
+    "url": "https://skintense.be/product/niacinamide-serum/",
+    "categories": [
+      "serums"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "vette huid",
+      "gecombineerde huid",
+      "grote poriën",
+      "roodheid"
+    ],
+    "key_ingredients": [
+      "niacinamide (Vitamin B3)"
+    ],
+    "used_in_routines": [
+      "gecombineerde-huid-routine"
+    ],
+    "blog_mentions": [
+      "Niacinamide Serum: Alles Wat Je Moet Weten"
+    ],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/niacinamide-serum-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Retinol Serum",
+    "brand": "ISOV",
+    "slug": "retinol-serum",
+    "url": "https://skintense.be/product/retinol-serum/",
+    "categories": [
+      "serums",
+      "anti-aging"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "verouderende huid",
+      "rimpels",
+      "ongelijkmatige textuur"
+    ],
+    "key_ingredients": [
+      "retinol (Vitamin A)"
+    ],
+    "used_in_routines": [
+      "anti-aging-routine"
+    ],
+    "blog_mentions": [
+      "Retinol Routine Opbouwen: Zo Begin Je Veilig"
+    ],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/retinol-serum-406x406.jpg",
+    "notes": "Evening use only. Introduce 1x/week, build up slowly. Never combine with AHA/BHA on same night. Always use SPF."
+  },
+  {
+    "id": null,
+    "name": "Peptide Serum",
+    "brand": "ISOV",
+    "slug": "peptide-serum",
+    "url": "https://skintense.be/product/peptide-serum/",
+    "categories": [
+      "serums",
+      "anti-aging"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "verouderende huid",
+      "slappe huid",
+      "fijne lijntjes"
+    ],
+    "key_ingredients": [
+      "peptides",
+      "collagen-stimulating actives"
+    ],
+    "used_in_routines": [
+      "anti-aging-routine"
+    ],
+    "blog_mentions": [
+      "Peptiden in Skincare: Wat Doen Ze voor Je Huid?"
+    ],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/peptide-serum-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "AC Serum",
+    "brand": "ISOV",
+    "slug": "ac-serum",
+    "url": "https://skintense.be/product/ac-serum/",
+    "categories": [
+      "serums",
+      "acne"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "acne-gevoelige huid",
+      "ontstekingen"
+    ],
+    "key_ingredients": [
+      "anti-acne actives",
+      "salicylic acid complex"
+    ],
+    "used_in_routines": [
+      "acne-routine"
+    ],
+    "blog_mentions": [
+      "3-Stappen Avondroutine voor Acne-Gevoelige Huid"
+    ],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/ac-serum-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Brightening Serum",
+    "brand": "ISOV",
+    "slug": "brightening-serum",
+    "url": "https://skintense.be/product/brightening-serum/",
+    "categories": [
+      "serums",
+      "brightening"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "vlekjes",
+      "ongelijkmatige teint",
+      "hyperpigmentatie"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [
+      "brightening-routine"
+    ],
+    "blog_mentions": [],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/brightening-serum-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Soothing Serum",
+    "brand": "ISOV",
+    "slug": "soothing-serum",
+    "url": "https://skintense.be/product/soothing-serum/",
+    "categories": [
+      "serums",
+      "gevoelige-huid"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "gevoelige huid",
+      "geïrriteerde huid"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [
+      "gevoelige-huid-routine"
+    ],
+    "blog_mentions": [],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/soothing-serum-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Anti-Aging Intensive Serum",
+    "brand": "ISOV",
+    "slug": "anti-aging-intensive-serum",
+    "url": "https://skintense.be/product/anti-aging-intensive-serum/",
+    "categories": [
+      "serums",
+      "anti-aging"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "rijpe huid",
+      "diepere rimpels",
+      "verlies van stevigheid"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [
+      "anti-aging-routine",
+      "rijpe-huid-routine"
+    ],
+    "blog_mentions": [],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/anti-aging-intensive-serum-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "LHA Ampoule",
+    "brand": "ISOV",
+    "slug": "lha-ampoule",
+    "url": "https://skintense.be/product/lha-ampoule/",
+    "categories": [
+      "boosters-ampoules",
+      "acne"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "acne-gevoelige huid",
+      "vette huid",
+      "verstopte poriën"
+    ],
+    "key_ingredients": [
+      "LHA (Lipo-Hydroxy Acid)",
+      "salicylic acid derivative"
+    ],
+    "used_in_routines": [
+      "acne-routine"
+    ],
+    "blog_mentions": [
+      "LHA Pads: Milde Exfoliatie voor Acne-Gevoelige Huid",
+      "Veilig Starten met een Salicylzuur Ampoule"
+    ],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/lha-ampoule-406x406.jpg",
+    "notes": "Use 2-3x per week max; start with 1x/week. Patch-test first."
+  },
+  {
+    "id": null,
+    "name": "Salicylic Acid Ampoule",
+    "brand": "ISOV",
+    "slug": "salicylic-acid-ampoule",
+    "url": "https://skintense.be/product/salicylic-acid-ampoule/",
+    "categories": [
+      "boosters-ampoules",
+      "acne"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "acne",
+      "verstopte poriën",
+      "mee-eters"
+    ],
+    "key_ingredients": [
+      "salicylic acid (BHA)"
+    ],
+    "used_in_routines": [
+      "acne-routine"
+    ],
+    "blog_mentions": [
+      "Veilig Starten met een Salicylzuur Ampoule"
+    ],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/salicylic-acid-ampoule-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Hyaluronic Booster",
+    "brand": "ISOV",
+    "slug": "hyaluronic-booster",
+    "url": "https://skintense.be/product/hyaluronic-booster/",
+    "categories": [
+      "boosters-ampoules"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "droge huid",
+      "dehydrated huid",
+      "hydratatie boost"
+    ],
+    "key_ingredients": [
+      "hyaluronic acid"
+    ],
+    "used_in_routines": [
+      "hydratatie-routine"
+    ],
+    "blog_mentions": [],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/hyaluronic-booster-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Vitamin C Ampoule",
+    "brand": "ISOV",
+    "slug": "vitamin-c-ampoule",
+    "url": "https://skintense.be/product/vitamin-c-ampoule/",
+    "categories": [
+      "boosters-ampoules",
+      "brightening"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "hyperpigmentatie",
+      "dofheid",
+      "anti-aging"
+    ],
+    "key_ingredients": [
+      "vitamin C"
+    ],
+    "used_in_routines": [
+      "brightening-routine"
+    ],
+    "blog_mentions": [],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/vitamin-c-ampoule-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Retinol Ampoule",
+    "brand": "ISOV",
+    "slug": "retinol-ampoule",
+    "url": "https://skintense.be/product/retinol-ampoule/",
+    "categories": [
+      "boosters-ampoules",
+      "anti-aging"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "verouderende huid"
+    ],
+    "key_ingredients": [
+      "retinol"
+    ],
+    "used_in_routines": [
+      "anti-aging-routine"
+    ],
+    "blog_mentions": [],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/retinol-ampoule-406x406.jpg",
+    "notes": "Evening use only. Always SPF next morning."
+  },
+  {
+    "id": null,
+    "name": "Hydrating Sheet Mask",
+    "brand": "ISOV",
+    "slug": "hydrating-sheet-mask",
+    "url": "https://skintense.be/product/hydrating-sheet-mask/",
+    "categories": [
+      "maskers"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "droge huid",
+      "normale huid",
+      "snelle hydratatieboost"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [],
+    "blog_mentions": [
+      "Sheet Mask vs Clay Mask: Welk Masker Past bij Jou?"
+    ],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/hydrating-sheet-mask-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Purifying Clay Mask",
+    "brand": "ISOV",
+    "slug": "purifying-clay-mask",
+    "url": "https://skintense.be/product/purifying-clay-mask/",
+    "categories": [
+      "maskers"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "vette huid",
+      "gecombineerde huid",
+      "poriënreiniging"
+    ],
+    "key_ingredients": [
+      "clay"
+    ],
+    "used_in_routines": [],
+    "blog_mentions": [
+      "Sheet Mask vs Clay Mask: Welk Masker Past bij Jou?"
+    ],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/purifying-clay-mask-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "AC Healing Mask",
+    "brand": "ISOV",
+    "slug": "ac-healing-mask",
+    "url": "https://skintense.be/product/ac-healing-mask/",
+    "categories": [
+      "maskers",
+      "acne"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "acne-gevoelige huid",
+      "ontstekingen",
+      "poriënreiniging"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [],
+    "blog_mentions": [],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/ac-healing-mask-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Soothing Mask",
+    "brand": "ISOV",
+    "slug": "soothing-mask",
+    "url": "https://skintense.be/product/soothing-mask/",
+    "categories": [
+      "maskers",
+      "gevoelige-huid"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "gevoelige huid",
+      "geïrriteerde huid"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [],
+    "blog_mentions": [],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/soothing-mask-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Brightening Mask",
+    "brand": "ISOV",
+    "slug": "brightening-mask",
+    "url": "https://skintense.be/product/brightening-mask/",
+    "categories": [
+      "maskers",
+      "brightening"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "dofheid",
+      "pigmentatie",
+      "egale teint"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [
+      "brightening-routine"
+    ],
+    "blog_mentions": [
+      "ISOV Maskers: Overzicht van de Beste Formules"
+    ],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/brightening-mask-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Anti-Aging Mask",
+    "brand": "ISOV",
+    "slug": "anti-aging-mask",
+    "url": "https://skintense.be/product/anti-aging-mask/",
+    "categories": [
+      "maskers",
+      "anti-aging"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "rijpe huid",
+      "rimpels",
+      "stevigheid"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [
+      "anti-aging-routine"
+    ],
+    "blog_mentions": [],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/anti-aging-mask-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "LHA Pads",
+    "brand": "ISOV",
+    "slug": "lha-pads",
+    "url": "https://skintense.be/product/lha-pads/",
+    "categories": [
+      "peelings-exfolianten",
+      "acne"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "acne-gevoelige huid",
+      "vette huid",
+      "mee-eters"
+    ],
+    "key_ingredients": [
+      "LHA (lipophilic salicylic acid derivative)"
+    ],
+    "used_in_routines": [
+      "acne-routine"
+    ],
+    "blog_mentions": [
+      "LHA Pads: Milde Exfoliatie voor Acne-Gevoelige Huid"
+    ],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/lha-pads-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "AHA Peeling",
+    "brand": "ISOV",
+    "slug": "aha-peeling",
+    "url": "https://skintense.be/product/aha-peeling/",
+    "categories": [
+      "peelings-exfolianten"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "ongelijkmatige textuur",
+      "dofheid",
+      "normale tot droge huid"
+    ],
+    "key_ingredients": [
+      "glycolic acid",
+      "lactic acid (AHAs)"
+    ],
+    "used_in_routines": [],
+    "blog_mentions": [
+      "AHA Peeling: Zo Exfolieer Je Correct"
+    ],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/aha-peeling-406x406.jpg",
+    "notes": "Evening use only. Always SPF next morning."
+  },
+  {
+    "id": null,
+    "name": "Enzyme Peeling",
+    "brand": "ISOV",
+    "slug": "enzyme-peeling",
+    "url": "https://skintense.be/product/enzyme-peeling/",
+    "categories": [
+      "peelings-exfolianten",
+      "gevoelige-huid"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "gevoelige huid",
+      "zachte exfoliatie"
+    ],
+    "key_ingredients": [
+      "enzymes"
+    ],
+    "used_in_routines": [],
+    "blog_mentions": [],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/enzyme-peeling-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Daily Moisturizer",
+    "brand": "ISOV",
+    "slug": "daily-moisturizer",
+    "url": "https://skintense.be/product/daily-moisturizer/",
+    "categories": [
+      "dag-nachtcreme"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "normale huid",
+      "gecombineerde huid"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [
+      "dagelijkse-basisroutine"
+    ],
+    "blog_mentions": [
+      "Dagcrème vs Nachtcrème: Heb Je Beide Nodig?"
+    ],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/daily-moisturizer-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "AC Moisturizer",
+    "brand": "ISOV",
+    "slug": "ac-moisturizer",
+    "url": "https://skintense.be/product/ac-moisturizer/",
+    "categories": [
+      "dag-nachtcreme",
+      "acne"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "acne-gevoelige huid",
+      "vette huid"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [
+      "acne-routine"
+    ],
+    "blog_mentions": [],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/ac-moisturizer-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Rich Moisturizer",
+    "brand": "ISOV",
+    "slug": "rich-moisturizer",
+    "url": "https://skintense.be/product/rich-moisturizer/",
+    "categories": [
+      "dag-nachtcreme"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "droge huid",
+      "rijpe huid"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [
+      "droge-huid-routine"
+    ],
+    "blog_mentions": [
+      "De Beste Moisturizer voor Droge Huid"
+    ],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/rich-moisturizer-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Night Cream",
+    "brand": "ISOV",
+    "slug": "night-cream",
+    "url": "https://skintense.be/product/night-cream/",
+    "categories": [
+      "dag-nachtcreme"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "alle huidtypen",
+      "nachtelijk herstel"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [
+      "avond-routine"
+    ],
+    "blog_mentions": [
+      "Dagcrème vs Nachtcrème: Heb Je Beide Nodig?"
+    ],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/night-cream-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Anti-Aging Day Cream",
+    "brand": "ISOV",
+    "slug": "anti-aging-day-cream",
+    "url": "https://skintense.be/product/anti-aging-day-cream/",
+    "categories": [
+      "dag-nachtcreme",
+      "anti-aging"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "verouderende huid"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [
+      "anti-aging-routine"
+    ],
+    "blog_mentions": [],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/anti-aging-day-cream-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Anti-Aging Night Cream",
+    "brand": "ISOV",
+    "slug": "anti-aging-night-cream",
+    "url": "https://skintense.be/product/anti-aging-night-cream/",
+    "categories": [
+      "dag-nachtcreme",
+      "anti-aging"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "verouderende huid"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [
+      "anti-aging-routine"
+    ],
+    "blog_mentions": [],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/anti-aging-night-cream-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Barrier Cream",
+    "brand": "ISOV",
+    "slug": "barrier-cream",
+    "url": "https://skintense.be/product/barrier-cream/",
+    "categories": [
+      "dag-nachtcreme"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "droge huid",
+      "beschadigde huidbarrière"
+    ],
+    "key_ingredients": [
+      "ceramides",
+      "fatty acids"
+    ],
+    "used_in_routines": [
+      "huidbarriere-routine"
+    ],
+    "blog_mentions": [
+      "Huidbarrière Herstellen: Dit Doe Je Zo"
+    ],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/barrier-cream-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Soothing Moisturizer",
+    "brand": "ISOV",
+    "slug": "soothing-moisturizer",
+    "url": "https://skintense.be/product/soothing-moisturizer/",
+    "categories": [
+      "dag-nachtcreme",
+      "gevoelige-huid"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "gevoelige huid",
+      "reactieve huid"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [
+      "kalmerende-routine"
+    ],
+    "blog_mentions": [],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/soothing-moisturizer-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "SPF 50 Sunscreen",
+    "brand": "ISOV",
+    "slug": "spf-50-sunscreen",
+    "url": "https://skintense.be/product/spf-50-sunscreen/",
+    "categories": [
+      "zonbescherming"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "alle huidtypen",
+      "dagelijkse bescherming"
+    ],
+    "key_ingredients": [
+      "SPF50 UV filters"
+    ],
+    "used_in_routines": [
+      "korean-skincare-routine",
+      "dagelijkse-basisroutine",
+      "acne-routine",
+      "anti-aging-routine"
+    ],
+    "blog_mentions": [
+      "SPF in Je Skincare Routine: Waarom Het Onmisbaar Is"
+    ],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/spf-50-sunscreen-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Tinted SPF",
+    "brand": "ISOV",
+    "slug": "tinted-spf",
+    "url": "https://skintense.be/product/tinted-spf/",
+    "categories": [
+      "zonbescherming"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "alle huidtypen",
+      "lichte coverage + bescherming"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [],
+    "blog_mentions": [
+      "Zonnebrandcrème Kiezen: Mineraal vs Chemisch"
+    ],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/tinted-spf-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Mineral SPF",
+    "brand": "ISOV",
+    "slug": "mineral-spf",
+    "url": "https://skintense.be/product/mineral-spf/",
+    "categories": [
+      "zonbescherming"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "gevoelige huid",
+      "minerale voorkeur"
+    ],
+    "key_ingredients": [
+      "titanium dioxide",
+      "zinc oxide"
+    ],
+    "used_in_routines": [
+      "gevoelige-huid-routine"
+    ],
+    "blog_mentions": [
+      "Zonnebrandcrème Kiezen: Mineraal vs Chemisch"
+    ],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/mineral-spf-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Eye Cream",
+    "brand": "ISOV",
+    "slug": "eye-cream",
+    "url": "https://skintense.be/product/eye-cream/",
+    "categories": [
+      "oogverzorging"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "wallen",
+      "donkere kringen",
+      "fijne rimpeltjes rondom ogen"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [],
+    "blog_mentions": [
+      "Oogcontour Crème: Waarom Je Je Ogen Moet Verzorgen"
+    ],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/eye-cream-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Eye Serum",
+    "brand": "ISOV",
+    "slug": "eye-serum",
+    "url": "https://skintense.be/product/eye-serum/",
+    "categories": [
+      "oogverzorging"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "fijne lijntjes",
+      "vermoeid uitziende ogen"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [],
+    "blog_mentions": [],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/eye-serum-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Doux Nettoyant Creamy Wash",
+    "brand": "Corthe",
+    "slug": "doux-nettoyant-creamy-wash",
+    "url": "https://skintense.be/product/doux-nettoyant-creamy-wash/",
+    "categories": [
+      "reinigers",
+      "gevoelige-huid"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "gevoelige huid",
+      "droge huid",
+      "dagelijks gebruik"
+    ],
+    "key_ingredients": [
+      "cream formula",
+      "gentle non-stripping cleansers"
+    ],
+    "used_in_routines": [
+      "gevoelige-huid-routine",
+      "kalmerende-routine"
+    ],
+    "blog_mentions": [
+      "Welke Reiniger Past Bij Jouw Huidtype?",
+      "Routine voor een Gevoelige en Reactieve Huid"
+    ],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/doux-nettoyant-creamy-wash-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Gel Nettoyant Purifiant",
+    "brand": "Corthe",
+    "slug": "gel-nettoyant-purifiant",
+    "url": "https://skintense.be/product/gel-nettoyant-purifiant/",
+    "categories": [
+      "reinigers",
+      "acne"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "acne-gevoelige huid",
+      "vette huid"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [],
+    "blog_mentions": [],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/gel-nettoyant-purifiant-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Mousse Purifiante",
+    "brand": "Corthe",
+    "slug": "mousse-purifiante",
+    "url": "https://skintense.be/product/mousse-purifiante/",
+    "categories": [
+      "reinigers"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "gecombineerde huid",
+      "normale huid"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [],
+    "blog_mentions": [],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/mousse-purifiante-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Lait Démaquillant",
+    "brand": "Corthe",
+    "slug": "lait-demaquillant",
+    "url": "https://skintense.be/product/lait-demaquillant/",
+    "categories": [
+      "reinigers"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "alle huidtypen",
+      "zachte make-up verwijdering"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [],
+    "blog_mentions": [],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/lait-demaquillant-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Lotion Tonique Apaisante",
+    "brand": "Corthe",
+    "slug": "lotion-tonique-apaisante",
+    "url": "https://skintense.be/product/lotion-tonique-apaisante/",
+    "categories": [
+      "toners",
+      "gevoelige-huid"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "gevoelige huid",
+      "geïrriteerde huid"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [
+      "gevoelige-huid-routine"
+    ],
+    "blog_mentions": [],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/lotion-tonique-apaisante-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Lotion Tonique Purifiante",
+    "brand": "Corthe",
+    "slug": "lotion-tonique-purifiante",
+    "url": "https://skintense.be/product/lotion-tonique-purifiante/",
+    "categories": [
+      "toners",
+      "acne"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "vette huid",
+      "acne-gevoelige huid"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [],
+    "blog_mentions": [],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/lotion-tonique-purifiante-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Crème Hydratante Apaisante",
+    "brand": "Corthe",
+    "slug": "creme-hydratante-apaisante",
+    "url": "https://skintense.be/product/creme-hydratante-apaisante/",
+    "categories": [
+      "dag-nachtcreme",
+      "gevoelige-huid"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "gevoelige huid",
+      "reactieve huid",
+      "rode huid"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [
+      "gevoelige-huid-routine"
+    ],
+    "blog_mentions": [
+      "Routine voor een Gevoelige en Reactieve Huid"
+    ],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/creme-hydratante-apaisante-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Crème Purifiante",
+    "brand": "Corthe",
+    "slug": "creme-purifiante",
+    "url": "https://skintense.be/product/creme-purifiante/",
+    "categories": [
+      "dag-nachtcreme",
+      "acne"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "acne-gevoelige huid",
+      "vette huid"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [],
+    "blog_mentions": [],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/creme-purifiante-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Sérum Anti-Âge",
+    "brand": "Corthe",
+    "slug": "serum-anti-age",
+    "url": "https://skintense.be/product/serum-anti-age/",
+    "categories": [
+      "serums",
+      "anti-aging"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "rijpe huid",
+      "rimpels"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [],
+    "blog_mentions": [],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/serum-anti-age-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Sérum Éclat",
+    "brand": "Corthe",
+    "slug": "serum-eclat",
+    "url": "https://skintense.be/product/serum-eclat/",
+    "categories": [
+      "serums",
+      "brightening"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "dofheid",
+      "ongelijkmatige teint",
+      "vlekjes"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [],
+    "blog_mentions": [],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/serum-eclat-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Masque Purifiant",
+    "brand": "Corthe",
+    "slug": "masque-purifiant",
+    "url": "https://skintense.be/product/masque-purifiant/",
+    "categories": [
+      "maskers",
+      "acne"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "acne-gevoelige huid",
+      "poriënreiniging"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [],
+    "blog_mentions": [],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/masque-purifiant-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Masque Hydratant",
+    "brand": "Corthe",
+    "slug": "masque-hydratant",
+    "url": "https://skintense.be/product/masque-hydratant/",
+    "categories": [
+      "maskers"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "droge huid",
+      "normale huid"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [],
+    "blog_mentions": [],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/masque-hydratant-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Crème Solaire SPF50",
+    "brand": "Corthe",
+    "slug": "creme-solaire-spf50",
+    "url": "https://skintense.be/product/creme-solaire-spf50/",
+    "categories": [
+      "zonbescherming",
+      "gevoelige-huid"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "gevoelige huid",
+      "dagelijkse bescherming"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [
+      "gevoelige-huid-routine"
+    ],
+    "blog_mentions": [],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/creme-solaire-spf50-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Contour des Yeux",
+    "brand": "Corthe",
+    "slug": "contour-des-yeux",
+    "url": "https://skintense.be/product/contour-des-yeux/",
+    "categories": [
+      "oogverzorging"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "wallen",
+      "donkere kringen",
+      "oogcontour"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [],
+    "blog_mentions": [],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/contour-des-yeux-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Peeling Enzymatique",
+    "brand": "Corthe",
+    "slug": "peeling-enzymatique",
+    "url": "https://skintense.be/product/peeling-enzymatique/",
+    "categories": [
+      "peelings-exfolianten",
+      "gevoelige-huid"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "gevoelige huid",
+      "zachte enzymatische exfoliatie"
+    ],
+    "key_ingredients": [
+      "enzymes"
+    ],
+    "used_in_routines": [],
+    "blog_mentions": [],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/peeling-enzymatique-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Gel Apaisant",
+    "brand": "Corthe",
+    "slug": "gel-apaisant",
+    "url": "https://skintense.be/product/gel-apaisant/",
+    "categories": [
+      "serums",
+      "gevoelige-huid"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "acute roodheid",
+      "geïrriteerde huid",
+      "after-sun"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [
+      "kalmerende-routine"
+    ],
+    "blog_mentions": [],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/gel-apaisant-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Huile Sèche",
+    "brand": "Corthe",
+    "slug": "huile-seche",
+    "url": "https://skintense.be/product/huile-seche/",
+    "categories": [
+      "dag-nachtcreme"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "droge huid",
+      "nourishing oil treatment"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [],
+    "blog_mentions": [],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/huile-seche-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Dermathod Product 1",
+    "brand": "Dermathod",
+    "slug": "verify-at-brand-page",
+    "url": "https://skintense.be/merk/dermathod/",
+    "categories": [
+      "serums"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "targeted medical treatment"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [],
+    "blog_mentions": [],
+    "notes": "Verify actual product name and slug at https://skintense.be/merk/dermathod/ — Dermathod details are incompletely documented"
+  },
+  {
+    "id": null,
+    "name": "Dermathod Product 2",
+    "brand": "Dermathod",
+    "slug": "verify-at-brand-page",
+    "url": "https://skintense.be/merk/dermathod/",
+    "categories": [
+      "peelings-exfolianten"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "medical-grade resurfacing"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [],
+    "blog_mentions": [],
+    "notes": "Verify at brand page"
+  },
+  {
+    "id": null,
+    "name": "Dermathod Product 3",
+    "brand": "Dermathod",
+    "slug": "verify-at-brand-page",
+    "url": "https://skintense.be/merk/dermathod/",
+    "categories": [
+      "dag-nachtcreme"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "post-treatment repair"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [],
+    "blog_mentions": [],
+    "notes": "Verify at brand page"
+  },
+  {
+    "id": null,
+    "name": "Dermathod Product 4",
+    "brand": "Dermathod",
+    "slug": "verify-at-brand-page",
+    "url": "https://skintense.be/merk/dermathod/",
+    "categories": [
+      "serums",
+      "brightening"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "hyperpigmentation",
+      "brightening"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [],
+    "blog_mentions": [],
+    "notes": "Verify at brand page"
+  },
+  {
+    "id": null,
+    "name": "Dermathod Product 5",
+    "brand": "Dermathod",
+    "slug": "verify-at-brand-page",
+    "url": "https://skintense.be/merk/dermathod/",
+    "categories": [
+      "oogverzorging"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "targeted eye treatment"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [],
+    "blog_mentions": [],
+    "notes": "Verify at brand page"
+  },
+  {
+    "id": null,
+    "name": "Blossco Wimperserum",
+    "brand": "Blossco",
+    "slug": "blossco-wimperserum",
+    "url": "https://skintense.be/product/blossco-wimperserum/",
+    "categories": [
+      "wimpers"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "dunne wimpers",
+      "korte wimpers",
+      "wimpergroei"
+    ],
+    "key_ingredients": [
+      "growth peptides",
+      "nourishing lash complex"
+    ],
+    "used_in_routines": [],
+    "blog_mentions": [
+      "Blossco Wimperserum: Meer Volume en Lengte"
+    ],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/blossco-wimperserum-406x406.jpg",
+    "notes": "Cross-sold on nearly every skincare post — 'vergeet ook je wimpers niet'"
+  },
+  {
+    "id": null,
+    "name": "Blossco Wimperverzorging",
+    "brand": "Blossco",
+    "slug": "blossco-wimperverzorging",
+    "url": "https://skintense.be/product/blossco-wimperverzorging/",
+    "categories": [
+      "wimpers"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "voeden wimpers",
+      "versterken wimpers"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [],
+    "blog_mentions": [],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/blossco-wimperverzorging-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Blossco Mascara",
+    "brand": "Blossco",
+    "slug": "blossco-mascara",
+    "url": "https://skintense.be/product/blossco-mascara/",
+    "categories": [
+      "make-up"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "volume",
+      "lengte",
+      "professionele make-up"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [],
+    "blog_mentions": [],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/blossco-mascara-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Blossco Oogmake-up Remover",
+    "brand": "Blossco",
+    "slug": "blossco-oogmakeup-remover",
+    "url": "https://skintense.be/product/blossco-oogmakeup-remover/",
+    "categories": [
+      "make-up"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "zachte verwijdering oog make-up",
+      "waterproof formulas"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [],
+    "blog_mentions": [],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/blossco-oogmakeup-remover-406x406.jpg"
+  },
+  {
+    "id": null,
+    "name": "Blossco Eyeliner",
+    "brand": "Blossco",
+    "slug": "blossco-eyeliner",
+    "url": "https://skintense.be/product/blossco-eyeliner/",
+    "categories": [
+      "make-up"
+    ],
+    "price_known": null,
+    "rating": null,
+    "reviews": null,
+    "best_for": [
+      "precieze lijn",
+      "lange houdbaarheid"
+    ],
+    "key_ingredients": [],
+    "used_in_routines": [],
+    "blog_mentions": [],
+    "image_url_pattern": "https://skintense.be/wp-content/uploads/[date]/blossco-eyeliner-406x406.jpg"
+  }
+]
